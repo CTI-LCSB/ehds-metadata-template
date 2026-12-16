@@ -1,0 +1,3489 @@
+{
+ "retrieved": "2026-12-11",
+ "source": "https://acceptance.data.health.europa.eu/healthdata-central-platform/metadataModelExplorer",
+ "shape": "dcatap:Dataset_Shape",
+ "note": "English-only extract of the Dataset shape embedded in the explorer front-end bundle (healthdcat-ap-schema chunk). Controlled-vocabulary option lists are fetched at runtime by the explorer; see vocabularies.json.",
+ "prefixes": {
+  "access": "http://publications.europa.eu/resource/authority/access-right/",
+  "adms": "http://www.w3.org/ns/adms#",
+  "availability": "http://publications.europa.eu/resource/authority/planned-availability/",
+  "cc": "http://creativecommons.org/ns#",
+  "corp": "http://publications.europa.eu/resource/authority/corporate-body/",
+  "country": "http://publications.europa.eu/resource/authority/country/",
+  "csvw": "http://www.w3.org/ns/csvw#",
+  "cv": "http://data.europa.eu/m8g/",
+  "dataset-type": "http://publications.europa.eu/resource/authority/dataset-type/",
+  "dc": "http://purl.org/dc/elements/1.1/",
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dcatap": "http://data.europa.eu/r5r/",
+  "dct": "http://purl.org/dc/terms/",
+  "dpv": "https://w3id.org/dpv#",
+  "dpv-pd": "https://w3id.org/dpv/dpv-pd#",
+  "dqv": "http://www.w3.org/ns/dqv#",
+  "eli": "http://data.europa.eu/eli/ontology#",
+  "ex": "http://example.com/",
+  "file": "http://publications.europa.eu/resource/authority/file-type/",
+  "foaf": "http://xmlns.com/foaf/0.1/",
+  "frequency": "http://publications.europa.eu/resource/authority/frequency/",
+  "geodcatap": "http://data.europa.eu/930/",
+  "healthdcatap": "https://data.health.europa.eu/healthdcat-ap/ns/health/",
+  "health-activity": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/",
+  "health-cat": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/",
+  "health-theme": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/",
+  "iana": "https://www.iana.org/assignments/media-types/",
+  "lang": "http://publications.europa.eu/resource/authority/language/",
+  "lcon": "http://www.w3.org/ns/locn#",
+  "oa": "http://www.w3.org/ns/oa#",
+  "odrl": "http://www.w3.org/ns/odrl/2/",
+  "org": "http://www.w3.org/ns/org#",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "prov": "http://www.w3.org/ns/prov#",
+  "publisher-type": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "schema": "http://schema.org/",
+  "senias": "http://senias.de/ns/sis#",
+  "sh": "http://www.w3.org/ns/shacl#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "spdx": "http://spdx.org/rdf/terms#",
+  "stat": "http://data.europa.eu/s1n/",
+  "theme": "http://publications.europa.eu/resource/authority/data-theme/",
+  "time": "http://www.w3.org/2006/time#",
+  "vcard": "http://www.w3.org/2006/vcard/ns#",
+  "wiki": "https://www.wikidata.org/wiki/",
+  "xml": "http://www.w3.org/XML/1998/namespace",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "shape_def": {
+  "name": "Dataset",
+  "targetClass": "dcat:Dataset",
+  "properties": [
+   {
+    "path": "dct:title",
+    "name": "title",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:Literal",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 1,
+    "buttonLabel": "Add another Title",
+    "input": {
+     "label": "Title",
+     "tooltip": "A name given to the Dataset.",
+     "usageNote": "Provide a title(s) for your Dataset, which can be repeated in multiple languages. Example: Healthy Brain Study - Physiological Data",
+     "placeholder": "Enter a title",
+     "type": "text",
+     "example": "dct:title \"Linking of registers for COVID-19 vaccine surveillance\"@en;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:alternative",
+    "name": "alternative",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:Literal",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 1.5,
+    "buttonLabel": "Add another Acronym",
+    "input": {
+     "label": "Acronym",
+     "tooltip": "An alternative name for the Dataset.",
+     "usageNote": "This property contains an alternative name for the Dataset. This property can be repeated for parallel language versions of the alternative name.",
+     "placeholder": "Enter an acronym",
+     "type": "text",
+     "example": "dct:alternative \"Alternative dataset title\"@en;"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dct:description",
+    "name": "description",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:Literal",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 2,
+    "buttonLabel": "Add another Description",
+    "input": {
+     "label": "Description",
+     "tooltip": "A free-text information about the Dataset.",
+     "usageNote": "Brief description of the dataset. This property can be repeated for including several language versions of the description.",
+     "placeholder": "Enter a description",
+     "type": "textarea",
+     "example": "dct:description \"The LINK-VACC project, organised by Sciensano, involves the communication of pseudonymized data related to COVID-19 vaccines.The data includes demographic information (age, gender, postal code, date of death) of individuals who have received at least one dose of a COVID-19 vaccine in Belgium, details about the vaccinator, vaccination location, administered vaccine, and observed side effects. Additionally, the project encompasses data from the HealthData COVID-19 database and Clinic database, which provide demographic and clinical details of individuals tested for or hospitalized with COVID-19, as well as information from the Common Base Registry for HealthCare Actor (CoBRHA), STATBEL, and the Agency for Health Insurance Fund (AIM) databaset\"@en;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dpv:hasPurpose",
+    "name": "hasPurpose",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": null,
+    "datatype": null,
+    "class": "dpv:Purpose",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 3,
+    "buttonLabel": "Add another Purpose",
+    "input": {
+     "path": "dct:description",
+     "label": "Purpose",
+     "tooltip": "A free text statement of the purpose of the processing of data or personal data.",
+     "usageNote": "Information about the purpose for which the data or personal data is processed; this property may be expressed as free text and can be repeated for different versions of the purpose statement (e.g. the purpose in different languages).",
+     "placeholder": "Enter text",
+     "type": "textarea",
+     "example": "dpv:hasPurpose [\na dpv:Purpose;\ndct:description \"The primary objective of Sciensano's LINK-VACC project is to monitor COVID-19 vaccines post-authorization and evaluate the public health value of prioritising vaccination for people with comorbidities. This involves assessing the vaccines' effectiveness and safety in the broader population context, beyond the limited scope of clinical trials, and determining future vaccination policies in public health emergencies such as epidemics or pandemics\"@en\n];"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dct:provenance",
+    "name": "provenance",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:ProvenanceStatement",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "mandatory"
+    },
+    "order": 4,
+    "buttonLabel": "Add another Provenance",
+    "input": {
+     "path": "rdfs:label",
+     "label": "Provenance",
+     "tooltip": "A statement about the lineage of a Dataset.",
+     "usageNote": "Information about how the data was collected, including methodologies, tools, and protocols used, this property can be repeated for different versions of the provenance (e.g. the provenance in different languages).",
+     "placeholder": "Enter a provenance statement",
+     "type": "textarea",
+     "example": "dct:provenance [ a dct:ProvenanceStatement;\nrdfs:label \"The data for the LINK-VACC project is sourcedfrom several existing databases, including Vaccinnet+, HealthData COVID-19 database (Contact tracing andClinic database), CoBRHA, STATBEL, and the AIM database.These databases collectively provide comprehensive demographic, clinical, and socio-economic data relevant to the project's objectives\"@en ];"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "healthdcatap:hdabCoordinator",
+    "name": "health data access body coordinator",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "foaf:Agent",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 4.5,
+    "input": {
+     "label": "Health Data Access Body Coordinator",
+     "tooltip": "The Health Data Access Body acting as coordinator for the relevant data access process.",
+     "usageNote": "This property should be used where a coordinating HDAB has been designated. It should identify the organisation acting in this coordinating role. Where no coordinator has been designated or where the role is not applicable, the property may be omitted.",
+     "example": "@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix foaf: <http://xmlns.com/foaf/0.1/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .\n@prefix cv:        <http://data.europa.eu/m8g/> .\n@prefix ex:        <http://example.com/> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix time: <http://www.w3.org/2006/time#> .\n \n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\nhealthdcatap:hdabCoordinator\n[\na foaf:Agent;\nfoaf:name \"Health Data Access Body Coordinator France\";\ndct:type <https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/non-gov-org> ;\ncv:contactPoint ex:cp\n] .\n \nex:cp a cv:ContactPoint ;\n \n  cv:email \"hdab-contact@example.com\" ;\n  cv:contactPage <https://www.kadaster.nl/contact> ;\n  cv:telephone \"+32 257 25757\" ;\n  cv:openingHours ex:oh ;\n  cv:specialOpeningHoursSpecification ex:sohs .\n \n<https://www.kadaster.nl/contact> a foaf:Document .\n<http://publications.europa.eu/resource/authority/frequency/DAILY> a dct:Frequency .\n<http://publications.europa.eu/resource/authority/frequency/WEEKLY> a dct:Frequency .\n \nex:oh a time:TemporalEntity ;\n  dct:description \"Every working day from 9 a.m. to 5 p.m.\"@en ;\n  cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY> .\n \nex:sohs a time:TemporalEntity ;\n  dct:description \"Closed on weekend\"@en ;\n  cv:frequency <http://publications.europa.eu/resource/authority/frequency/WEEKLY> ."
+    },
+    "nestedProperties": [
+     {
+      "path": "foaf:name",
+      "minCount": 1,
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "buttonLabel": "Add another Health Data Access Body Coordinator Name",
+      "input": {
+       "label": "Health Data Access Body Coordinator Name",
+       "tooltip": "A name of the Health Data Access Body Coordinator.",
+       "usageNote": "This property can be repeated for different versions of the name (e.g. the name in different languages).",
+       "placeholder": "Enter a name",
+       "type": "text"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "dct:type",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Health Data Access Body Coordinator Type",
+       "tooltip": "A type of the agent that makes the Catalogue or Dataset available.",
+       "usageNote": "If the agent type exists in the EU corporate bodies NAL the corresponding entry should be used.\nIf the Agent represent a publisher of the Dataset the new publisher type controlled vocabulary MUST be used.",
+       "type": "tree-select",
+       "isParentSelectable": true,
+       "options": [
+        {
+         "label": "Administrative institution",
+         "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/administrative-institution"
+        }
+       ],
+       "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "cv:contactPoint",
+      "minCount": 1,
+      "maxCount": 1,
+      "class": "cv:ContactPoint",
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "input": {
+       "label": "Health Data Access Body Coordinator Contact Point",
+       "tooltip": "Contact information that can be used to contact the Agent.",
+       "usageNote": "This property provides contact details for inquiries related to data access, usage rights, or technical support from the coordinating HDAB."
+      },
+      "nestedProperties": [
+       {
+        "path": "cv:contactPage",
+        "minCount": 0,
+        "nodeKind": "sh:IRI",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Coordinator Contact Page",
+        "input": {
+         "label": "Health Data Access Body Coordinator Contact Page",
+         "tooltip": "A web page that could be used to reach out to the Contact Point.",
+         "usageNote": "It is mandatory to provide at least either an email or a contact page.",
+         "placeholder": "Enter a URL link",
+         "type": "url"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:email",
+        "minCount": 0,
+        "nodeKind": "sh:Literal",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Coordinator Email",
+        "input": {
+         "label": "Health Data Access Body Coordinator Email",
+         "tooltip": "An electronic address through which the Contact Point can be contacted.",
+         "usageNote": "It is mandatory to provide at least either an email or a contact page.",
+         "placeholder": "Enter an email address",
+         "type": "email"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:telephone",
+        "minCount": 0,
+        "nodeKind": "sh:Literal",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Coordinator Telephone",
+        "input": {
+         "label": "Health Data Access Body Coordinator Telephone",
+         "tooltip": "A telephone number through which the Contact Point can be contacted.",
+         "placeholder": "Enter a telephone number",
+         "type": "text",
+         "isNotMultilingual": true
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:openingHours",
+        "minCount": 0,
+        "class": "time:TemporalEntity",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Coordinator Opening Hours",
+        "input": {
+         "label": "Health Data Access Body Coordinator Opening Hours",
+         "tooltip": "The time at which the Contact Point is normally available."
+        },
+        "nestedProperties": [
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another description",
+          "input": {
+           "label": "Description",
+           "tooltip": "A textual representation of the Temporal Entity.",
+           "placeholder": "Enter a description",
+           "type": "textarea"
+          },
+          "source": "HealthDCAT-AP"
+         },
+         {
+          "path": "cv:frequency",
+          "minCount": 0,
+          "maxCount": null,
+          "nodeKind": "sh:BlankNodeOrIRI",
+          "datatype": null,
+          "class": "dct:Frequency",
+          "shape": null,
+          "node": null,
+          "hasValue": null,
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "recommended"
+          },
+          "order": 18,
+          "buttonLabel": "Add another frequency",
+          "input": {
+           "label": "Frequency",
+           "tooltip": "The recurrence of an instant or period.",
+           "usageNote": "The EU frequency controlled vocabulary (http://publications.europa.eu/resource/authority/frequency) MUST be used.",
+           "type": "select",
+           "options": [
+            {
+             "label": "Continual",
+             "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+            }
+           ],
+           "source": "http://publications.europa.eu/resource/authority/frequency",
+           "example": "cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+          },
+          "source": "DCAT-AP v3"
+         }
+        ],
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:specialOpeningHoursSpecification",
+        "minCount": 0,
+        "class": "time:TemporalEntity",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Coordinator Availability Restriction",
+        "input": {
+         "label": "Health Data Access Body Coordinator Availability Restriction",
+         "tooltip": "The time during which the Contact Point is not available."
+        },
+        "nestedProperties": [
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another description",
+          "input": {
+           "label": "Description",
+           "tooltip": "A textual representation of the Temporal Entity.",
+           "placeholder": "Enter a description",
+           "type": "textarea"
+          },
+          "source": "HealthDCAT-AP"
+         },
+         {
+          "path": "cv:frequency",
+          "minCount": 0,
+          "maxCount": null,
+          "nodeKind": "sh:BlankNodeOrIRI",
+          "datatype": null,
+          "class": "dct:Frequency",
+          "shape": null,
+          "node": null,
+          "hasValue": null,
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "recommended"
+          },
+          "order": 18,
+          "buttonLabel": "Add another frequency",
+          "input": {
+           "label": "Frequency",
+           "tooltip": "The recurrence of an instant or period.",
+           "usageNote": "The EU frequency controlled vocabulary (http://publications.europa.eu/resource/authority/frequency) MUST be used.",
+           "type": "select",
+           "options": [
+            {
+             "label": "Continual",
+             "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+            }
+           ],
+           "source": "http://publications.europa.eu/resource/authority/frequency",
+           "example": "cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+          },
+          "source": "DCAT-AP v3"
+         }
+        ],
+        "source": "HealthDCAT-AP"
+       }
+      ],
+      "source": "HealthDCAT-AP"
+     }
+    ],
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dct:creator",
+    "name": "creator",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "foaf:Agent",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 5,
+    "buttonLabel": "Add another Creator",
+    "input": {
+     "label": "Creator",
+     "tooltip": "An entity responsible for producing the dataset.",
+     "usageNote": "This property points to an Agent who plays the creation role of the dataset.",
+     "example": "@prefix dct: <http://purl.org/dc/terms/> .\n@prefix foaf: <http://xmlns.com/foaf/0.1/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n    a dcat:Dataset ;\n    dct:creator [\n        a foaf:Agent, foaf:Organization ;\n        foaf:name \"Ministry of B3Health\" ;\n        dct:type <https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/non-gov-org> ;\n        foaf:homepage <https://ministry-health.com/> ;\n        foaf:mbox <mailto:test@gmail.com> ;\n    ] ."
+    },
+    "nestedProperties": [
+     {
+      "path": "foaf:name",
+      "minCount": 1,
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "buttonLabel": "Add another Creator Name",
+      "input": {
+       "label": "Creator Name",
+       "tooltip": "A name of the Creator.",
+       "usageNote": "This property can be repeated for different versions of the name (e.g. the name in different languages).",
+       "placeholder": "Enter a name",
+       "type": "text"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "dct:type",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Creator Type",
+       "tooltip": "A type of the agent that makes the Catalogue or Dataset available.",
+       "usageNote": "If the agent type exists in the EU corporate bodies NAL the corresponding entry should be used.\nIf the Agent represent a publisher of the Dataset the new publisher type controlled vocabulary MUST be used.",
+       "type": "tree-select",
+       "isParentSelectable": true,
+       "options": [
+        {
+         "label": "Administrative institution",
+         "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/administrative-institution"
+        }
+       ],
+       "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "foaf:homepage",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Creator Contact Page",
+       "tooltip": "A webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact.",
+       "usageNote": "It is recommended to provide at least either an email or a contact form from e.g. a service desk.\nA webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact.",
+       "placeholder": "Enter a URL link",
+       "type": "url"
+      },
+      "source": "HealthDCAT-AP"
+     },
+     {
+      "path": "foaf:mbox",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Creator Email",
+       "tooltip": "To specify the electronic mail address for communication with the Creator.",
+       "usageNote": "It is recommended to provide at least either an email or a contact form from e.g. a service desk.\nWhen naming a contact point this information needs to be further specified with additional information, i.e., an email address. This email address does not need to be a direct contact to the person responsible for the management of the data, it could be a generic information email.\nThe email address has to be provided starting with mailto: prefix.\nFor example: mailto:info@example.com / mailto:jane.doe@example.com",
+       "placeholder": "Enter an email address",
+       "type": "email"
+      },
+      "source": "HealthDCAT-AP"
+     }
+    ],
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "prov:wasGeneratedBy",
+    "name": "wasGeneratedBy",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:IRI",
+    "datatype": null,
+    "class": "prov:Activity",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 6,
+    "buttonLabel": "Add another Was Generated By",
+    "input": {
+     "label": "Was Generated By",
+     "tooltip": "An activity that generated, or provides the business context for, the creation of the dataset.",
+     "usageNote": "The activity associated with generation of a dataset.\nThe Health activity controlled vocabulary (https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity) MUST be used for activity type.",
+     "example": "@prefix dct: <http://purl.org/dc/terms/> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ; \n\tprov:wasGeneratedBy [\n\t\ta prov:Activity;\n\t\tdct:type <https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MODELS_SIMULATIONS> \n\t]\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MODELS_SIMULATIONS> a skos:Concept ."
+    },
+    "nestedProperties": [
+     {
+      "path": "dct:type",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "type": "select",
+       "options": [
+        {
+         "label": "Admission discharge",
+         "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/ADMISSION_DISCHARGE"
+        }
+       ],
+       "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity",
+       "example": "@prefix dct: <http://purl.org/dc/terms/> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ; \n\tprov:wasGeneratedBy [\n\t\ta prov:Activity;\n\t\tdct:type <https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MODELS_SIMULATIONS> \n\t]\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MODELS_SIMULATIONS> a skos:Concept ."
+      },
+      "source": "DCAT-AP v3"
+     }
+    ],
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dcat:keyword",
+    "name": "keyword",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:Literal",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "mandatory"
+    },
+    "order": 7,
+    "buttonLabel": "Add another Keyword",
+    "input": {
+     "label": "Keyword",
+     "tooltip": "A keyword or tag describing the Dataset.",
+     "usageNote": "Add keywords to increase dataset discoverability. You can include keywords in different languages, submitting each keyword as a separate entry. Example: Physiological measures, Heart Rate, Stress Measures.",
+     "placeholder": "Enter a keyword",
+     "type": "text",
+     "example": "dcat:keyword \"COVID-19\"@en , \"SARS-CoV-2\"@en, \"corona virus\"@en, \"vaccine\"@en, \"vaccine effectiveness\"@en, \"surveillance\"@en;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:language",
+    "name": "language",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:LinguisticSystem",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 8,
+    "buttonLabel": "Add another Language",
+    "input": {
+     "label": "Language",
+     "tooltip": "A language of the Dataset.",
+     "usageNote": "For this property the values from the EU Vocabularies Languages Named Authority List must be used. If your Dataset contains multiple languages, this property can be repeated.",
+     "type": "select",
+     "options": [
+      {
+       "label": "Bulgarian",
+       "value": "http://publications.europa.eu/resource/authority/language/BUL"
+      }
+     ],
+     "source": "http://publications.europa.eu/resource/authority/language",
+     "example": "dct:language <http://publications.europa.eu/resource/authority/language/ENG>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:spatial",
+    "name": "spatial",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:Location",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 9,
+    "buttonLabel": "Add another Geographical Coverage",
+    "input": {
+     "label": "Geographical Coverage",
+     "tooltip": "A geographic region that is covered by the Dataset.",
+     "usageNote": "The EU Vocabularies Name Authority Lists MAY be used for continents, countries and places that are in those lists; if a particular location is not in one of the mentioned Named Authority Lists, Geonames URIs MAY be used.",
+     "type": "select",
+     "options": [
+      {
+       "label": "Austria",
+       "value": "http://publications.europa.eu/resource/authority/country/AUT"
+      }
+     ],
+     "source": "http://publications.europa.eu/resource/authority/country",
+     "example": "@prefix dct: <http://purl.org/dc/terms/> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n    dct:spatial <http://publications.europa.eu/resource/authority/country/BEL> .\n\n<http://publications.europa.eu/resource/authority/country/BEL> a dct:Location ."
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "healthdcatap:populationCoverage",
+    "name": "populationCoverage",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:Literal",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 10,
+    "buttonLabel": "Add another population coverage",
+    "input": {
+     "label": "Population Coverage",
+     "tooltip": "A definition of the population within the dataset.",
+     "usageNote": "This field is a free text description of the population covered in the dataset. For example, “Children under 12 years old with asthma treated in public hospitals in France between 2018 and 2023.”",
+     "placeholder": "Enter text",
+     "type": "textarea",
+     "example": "healthdcatap:populationCoverage \"The population targeted by the LINK-VACC project comprises all individuals in Belgium who have received a COVID-19 vaccine, undergone testing for COVID-19, or have been hospitalized with a confirmed diagnosis of COVID-19. The project also considers healthcare professionals and the general Belgian population for understanding vaccination coverage and effectiveness, especially among those with comorbidities and varying socio-economic backgrounds\"@en;"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:numberOfUniqueIndividuals",
+    "name": "numberOfUniqueIndividuals",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:nonNegativeInteger",
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 11,
+    "input": {
+     "label": "Number of Unique Individuals",
+     "tooltip": "Number of records for unique individuals.",
+     "usageNote": "Use this property to indicate the number of unique individuals represented in the dataset. It helps users understand the dataset’s scale and assess whether it meets their needs for secondary use.\n\nProvide the total or an approximate count of distinct individuals whose data is included. If the exact number is unknown, a well‑founded estimate is still valuable (e.g., “Approximately 10,000 unique patients over 3 years”).",
+     "placeholder": "Enter a number",
+     "type": "text",
+     "example": "healthdcatap:numberOfUniqueIndividuals: \"8914722\";"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:numberOfRecords",
+    "name": "numberOfRecords",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:nonNegativeInteger",
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 12,
+    "input": {
+     "label": "Number of Records",
+     "tooltip": "Size of the dataset in terms of the number of records.",
+     "usageNote": "Use this property to indicate the total number of records in the dataset, giving users an idea of the dataset’s size and whether it suits their analysis or research needs. You can provide the exact count or an approximate average if the exact figure is unavailable.\nIt reflects the total data entries (e.g., consultations, prescriptions, lab results, hospital admissions) according to the dataset’s content.",
+     "placeholder": "Enter a number",
+     "type": "text",
+     "example": "healthdcatap:numberOfRecords: \"124866488\";"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:minTypicalAge",
+    "name": "minTypicalAge",
+    "minCount": 1,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:nonNegativeInteger",
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 13,
+    "input": {
+     "label": "Minimum Typical Age",
+     "tooltip": "Minimum typical age of the population within the dataset.",
+     "usageNote": "The approximate minimum age of subjects in the dataset, if applicable. Approximate age is given to protect potentially sensitive information of subjects in the dataset.",
+     "placeholder": "Enter a number",
+     "type": "text",
+     "example": "healthdcatap:minTypicalAge: \"18\";"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:maxTypicalAge",
+    "name": "maxTypicalAge",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:nonNegativeInteger",
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 13,
+    "input": {
+     "label": "Maximum Typical Age",
+     "tooltip": "Maximum typical age of the population within the dataset.",
+     "usageNote": "The approximate maximum age of subjects in the dataset, if applicable. Approximate age is given to protect potentially sensitive information of subjects in the dataset.",
+     "placeholder": "Enter a number",
+     "type": "text",
+     "example": "healthdcatap:maxTypicalAge: \"64\";"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dpv:hasPersonalData",
+    "name": "hasPersonalData",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:IRI",
+    "datatype": null,
+    "class": "dpv:PersonalData",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 14,
+    "buttonLabel": "Add another Personal Data",
+    "input": {
+     "label": "Personal Data",
+     "tooltip": "Key elements that represent an individual in the dataset.",
+     "usageNote": "This property is used to indicate the types of personal data contained in the dataset itself (i.e. the actual data, not the metadata record).\n\nThe Data Privacy Vocabulary for Personal Data at https://w3id.org/dpv/dpv-pd\n MUST be used for this property.\n\nExamples of allowed values include:\n\nGender → https://w3id.org/dpv/dpv-pd#Gender\n\nAge → https://w3id.org/dpv/dpv-pd#Age",
+     "example": "@prefix dpv: <https://w3id.org/dpv#> .\n@prefix dpvpd: <https://w3id.org/dpv/dpv-pd#>.\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ;\n    dpv:hasPersonalData dpvpd:Gender, dpvpd:Age .",
+     "type": "select",
+     "options": [
+      {
+       "label": "Accent",
+       "value": "https://w3id.org/dpv/pd#Accent"
+      }
+     ],
+     "source": "https://raw.githubusercontent.com/w3c/dpv/refs/heads/master/2.2/pd/pd.ttl"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dct:temporal",
+    "name": "temporal",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:PeriodOfTime",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 15,
+    "buttonLabel": "Add another Temporal Period",
+    "input": {
+     "label": "Temporal Coverage",
+     "tooltip": "A temporal period that the Dataset covers.",
+     "usageNote": "The start and end date of the period that the dataset covers. This property makes use of a Period of Time class\nThis property makes use of the class dct:PeriodOfTime (more details on PeriodOfTime class tab )\nThe start and end of the interval SHOULD be given by using properties dcat:startDate or time:hasBeginning, and dcat:endDate or time:hasEnd, respectively.",
+     "example": "dct:temporal [\na dct:PeriodOfTime;\ndcat:endDate \"2024-12-31\"^^<http://www.w3.org/2001/XMLSchema#date>;\ndcat:startDate \"2021-01-01\"^^<http://www.w3.org/2001/XMLSchema#date>\n];"
+    },
+    "nestedProperties": [
+     {
+      "path": "dcat:startDate",
+      "minCount": 0,
+      "maxCount": 1,
+      "datatype": "xsd:date",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Temporal Start Date",
+       "tooltip": "The start date of the temporal coverage.",
+       "type": "date"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "dcat:endDate",
+      "minCount": 0,
+      "maxCount": 1,
+      "datatype": "xsd:date",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Temporal End Date",
+       "tooltip": "The end date of the temporal coverage.",
+       "type": "date"
+      },
+      "source": "DCAT-AP v3"
+     }
+    ],
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dcat:temporalResolution",
+    "name": "temporalResolution",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:duration",
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 16,
+    "input": {
+     "label": "Temporal Resolution",
+     "tooltip": "The minimum time period resolvable in the dataset.",
+     "usageNote": "If the dataset is a time-series, this should correspond to the spacing of items in the series. For other kinds of dataset, this property will usually indicate the smallest time difference between items in the dataset. The time period has to be provided in the xsd:duration format.",
+     "placeholder": "Enter a duration",
+     "type": "text",
+     "example": "@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ; \n\tdcat:temporalResolution \"P4Y2M2DT2H2M2S\"^^xsd:duration;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dcat:spatialResolutionInMeters",
+    "name": "spatialResolutionInMeters",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:decimal",
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 17,
+    "input": {
+     "label": "Spatial Resolution",
+     "tooltip": "The minimum spatial separation resolvable in a dataset, measured in meters.",
+     "usageNote": "If the dataset is an image or grid this should correspond to the spacing of items. For other kinds of spatial datasets, this property will usually indicate the smallest distance between items in the dataset.",
+     "placeholder": "Enter a number",
+     "type": "text",
+     "example": "dcat:spatialResolutionInMeters \"10\"^^<http://www.w3.org/2001/XMLSchema#decimal>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:accrualPeriodicity",
+    "name": "accrualPeriodicity",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:Frequency",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 18,
+    "input": {
+     "label": "Frequency",
+     "tooltip": "The frequency at which the Dataset is updated.",
+     "usageNote": "The value of this property should be the IRI from the listed controlled vocabulary indicating the frequency at which the dataset is updated.\nFor example: http://publications.europa.eu/resource/authority/frequency/WEEKLY",
+     "type": "select",
+     "options": [
+      {
+       "label": "Continual",
+       "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+      }
+     ],
+     "source": "http://publications.europa.eu/resource/authority/frequency",
+     "example": "dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "healthdcatap:analytics",
+    "name": "analytics",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dcat:Distribution",
+    "shape": null,
+    "node": "dcatap:Distribution_Shape",
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 19,
+    "buttonLabel": "Add another Analytics",
+    "input": {
+     "label": "Analytics",
+     "tooltip": "An analytics distribution of the dataset.",
+     "usageNote": "Publishers are encouraged to provide URLs pointing to document repositories where users can access or request associated resources such as technical reports of the dataset, quality measurements, usability indicators, etc.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "healthdcatap:analytics [\na dcat:Distribution;\ndcatap:applicableLegislation <http://data.europa.eu/eli/reg/2022/868/oj>;\ndct:title \"Technical report number of unique study subjects available by environment for project HDBP0250\"@en;\ndcat:accessURL <https://fair.healthdata.be/sites/default/files/distribution/d43a158e-7d13-4660-bbc3-9d3f8d5501e5/Technical_report_number_of_unique_study_subjects_available_by_environment_for_project_HDBP0250.csv> ;\ndct:format <http://publications.europa.eu/resource/authority/file-type/CSV>;\ndcat:mediaType <http://www.iana.org/assignments/media-types/text/tab-separated-values>\n];",
+     "hidden": true
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dpv:hasLegalBasis",
+    "name": "hasLegalBasis",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dpv:LegalBasis",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 20,
+    "buttonLabel": "Add another Legal Basis",
+    "input": {
+     "label": "Legal Basis",
+     "tooltip": "The legal basis used to justify processing of personal data.",
+     "usageNote": "While applicable legislation identifies the legal act that mandates the creation and management of the dataset (using the ELI namespace), the legal basis is used in addition to describe the specific legal grounds and context for processing personal data.",
+     "example": "dpv:hasLegalBasis [\na dpv:LegalBasis;\ndct:description \"CSI Deliberation no. 21/028 of february 18, 2021, last amended on june 18, 2021, relating to the communication of data to pseudonymized personal character relating to the health of vaccinnet+, healthdata covid-19 database i and ii, healthdata covid-19 clinical database, cobrha, statbel and the agency intermutualist in sciensano, as part of the link-vacc project and the subsequent processing of personal data pseudonymised by the federal drug agency in view monitoring the safety of covid-19 vaccines\"@en;\ndct:source <https://www.ehealth.fgov.be/ehealthplatform/file/view/AXkNfdPml9vUUfvGGfJr?filename=21-028-f212-AFMPS-vaccinnet-modifi%C3%A9e%20le%2018%20juin%202021.pdf>, <https://www.ehealth.fgov.be/ehealthplatform/file/view/AX_-9sZSuwVJMAnC0ENo?filename=21-028-f166-LINK-VACC-modifi%C3%A9e%20le%205%20avril%202022.pdf> ;\n];"
+    },
+    "nestedProperties": [
+     {
+      "path": "dct:description",
+      "minCount": 0,
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "buttonLabel": "Add another Legal Basis Description",
+      "input": {
+       "label": "Legal Basis Description",
+       "tooltip": "A description of the legal basis for processing personal data.",
+       "placeholder": "Enter a description",
+       "type": "textarea"
+      }
+     },
+     {
+      "path": "dct:source",
+      "minCount": 0,
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "buttonLabel": "Add another Legal Basis Type",
+      "input": {
+       "label": "Legal Basis Source",
+       "tooltip": "The type of legal basis used to justify processing of personal data.",
+       "placeholder": "Enter a legal basis type",
+       "type": "url",
+       "usageNote": "Indicate the dataset on which this described dataset is based."
+      }
+     }
+    ],
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "prov:qualifiedAttribution",
+    "name": "qualifiedAttribution",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "prov:Attribution",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 21,
+    "buttonLabel": "Add another Qualified Attribution",
+    "input": {
+     "label": "Qualified Attribution",
+     "tooltip": "An Agent having some form of responsibility for the resource.",
+     "usageNote": "Used to link to an Agent where the nature of the relationship is known but does not match one of the standard [DCTERMS] properties (dct:creator, dct:publisher, healthdcatap:hdab). Use dcat:hadRole on the prov:Attribution to capture the responsibility of the Agent with respect to the Resource.",
+     "example": "@prefix dct: <http://purl.org/dc/terms/> .\n@prefix foaf: <http://xmlns.com/foaf/0.1/> .\n@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ;\n    prov:qualifiedAttribution [\n\t\ta prov:Attribution;\n        dcat:hadRole <https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#processor>;       \n\t\tprov:agent [\n\t\t\ta foaf:Agent, foaf:Organization;                                \n\t\t\tdct:type <https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/public-health-registry>;\n\t\t\tfoaf:name \"Germany processor\";\n\t\t\tfoaf:homepage <https://processor.com>;\n\t\t\tfoaf:mbox <mailto:processor@gmail.com>;\n\t\t]\n    ] ."
+    },
+    "nestedProperties": [
+     {
+      "path": "prov:agent",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:BlankNodeOrIRI",
+      "class": "foaf:Agent",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Qualified Attribution Agent",
+       "tooltip": "The prov:agent property references an prov:Agent which influenced a resource.",
+       "usageNote": "This property points to another instance of class foaf:Agent."
+      },
+      "nestedProperties": [
+       {
+        "path": "foaf:name",
+        "minCount": 1,
+        "requirement": {
+         "public": "mandatory",
+         "restricted": "mandatory",
+         "non-public": "mandatory"
+        },
+        "buttonLabel": "Add another Qualified Attribution Agent Name",
+        "input": {
+         "label": "Qualified Attribution Agent Name",
+         "tooltip": "A name of the Qualified Attribution Agent.",
+         "usageNote": "This property can be repeated for different versions of the name (e.g. the name in different languages).",
+         "placeholder": "Enter a name",
+         "type": "text"
+        },
+        "source": "DCAT-AP v3"
+       },
+       {
+        "path": "dct:type",
+        "minCount": 0,
+        "maxCount": 1,
+        "nodeKind": "sh:IRI",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "input": {
+         "label": "Qualified Attribution Agent Type",
+         "tooltip": "A type of the agent that makes the Catalogue or Dataset available.",
+         "usageNote": "If the agent type exists in the EU corporate bodies NAL the corresponding entry should be used.\nIf the Agent represent a publisher of the Dataset the new publisher type controlled vocabulary MUST be used.",
+         "type": "tree-select",
+         "isParentSelectable": true,
+         "options": [
+          {
+           "label": "Administrative institution",
+           "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/administrative-institution"
+          }
+         ],
+         "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type"
+        },
+        "source": "DCAT-AP v3"
+       },
+       {
+        "path": "foaf:homepage",
+        "minCount": 0,
+        "maxCount": 1,
+        "nodeKind": "sh:IRI",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "input": {
+         "label": "Qualified Attribution Agent Contact Page",
+         "tooltip": "A webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact.",
+         "usageNote": "It is recommended to provide at least either an email or a contact form from e.g. a service desk.\nA webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact.",
+         "placeholder": "Enter a URL link",
+         "type": "url"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "foaf:mbox",
+        "minCount": 0,
+        "maxCount": 1,
+        "nodeKind": "sh:IRI",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "input": {
+         "label": "Qualified Attribution Agent Email",
+         "tooltip": "To specify the electronic mail address for communication with the Qualified Attribution Agent.",
+         "usageNote": "It is recommended to provide at least either an email or a contact form from e.g. a service desk.\nWhen naming a contact point this information needs to be further specified with additional information, i.e., an email address. This email address does not need to be a direct contact to the person responsible for the management of the data, it could be a generic information email.\nThe email address has to be provided starting with mailto: prefix.\nFor example: mailto:info@example.com / mailto:jane.doe@example.com",
+         "placeholder": "Enter an email address",
+         "type": "email"
+        },
+        "source": "HealthDCAT-AP"
+       }
+      ],
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "dcat:hadRole",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Qualified Attribution Role",
+       "tooltip": "The function of an entity or agent with respect to another entity or resource.",
+       "usageNote": "Choose one of the roles as listed in the controlled vocabulary. Note that for HealthDCAT-AP, the list of roles might be extended in the future.\nExample: https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#processor",
+       "placeholder": "Enter a role",
+       "type": "select",
+       "options": [
+        {
+         "label": "Resource Provider – Party that supplies the resource",
+         "value": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#resourceProvider"
+        }
+       ],
+       "source": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml"
+      },
+      "source": "DCAT-AP v3"
+     }
+    ],
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "healthdcatap:retentionPeriod",
+    "name": "retentionPeriod",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:PeriodOfTime",
+    "shape": null,
+    "node": "dcatap:PeriodOfTime_Shape",
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 22,
+    "buttonLabel": "Add another retention period",
+    "input": {
+     "label": "Retention Period",
+     "tooltip": "A temporal period for which the dataset is available for secondary use.",
+     "usageNote": "This property makes use of the class dct:PeriodOfTime (more details on PeriodOfTime class tab).\nThe start and end of the interval SHOULD be given by using properties dcat:startDate or time:hasBeginning, and dcat:endDate or time:hasEnd, respectively. The interval can also be open - i.e., it can have just a start or just an end",
+     "example": "@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ;\n    healthdcatap:retentionPeriod [\n        a dct:PeriodOfTime;\n        dcat:endDate \"2034-12-31\"^^<http://www.w3.org/2001/XMLSchema#date>;\n        dcat:startDate \"2020-03-01\"^^<http://www.w3.org/2001/XMLSchema#date>;\n    ] ."
+    },
+    "nestedProperties": [
+     {
+      "path": "dcat:startDate",
+      "minCount": 0,
+      "maxCount": 1,
+      "datatype": "xsd:date",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Retention Period Start Date",
+       "tooltip": "The start date of the retention period.",
+       "type": "date"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "dcat:endDate",
+      "minCount": 0,
+      "maxCount": 1,
+      "datatype": "xsd:date",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Retention Period End Date",
+       "tooltip": "The end date of the retention period.",
+       "type": "date"
+      },
+      "source": "DCAT-AP v3"
+     }
+    ],
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dct:identifier",
+    "name": "identifier",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:Literal",
+    "datatype": "xsd:anyURI",
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 23,
+    "buttonLabel": "Add another Identifier",
+    "input": {
+     "label": "Identifier",
+     "tooltip": "The main identifier for the Dataset, e.g. the URI or other unique identifier in the context of the Catalogue.",
+     "usageNote": "For Health DCAT Application Profile the identifier is mandatory and its value must be unique from the origin database of the Dataset.\nIn the process of dataset transmition to the next database, the 'identifier' property is overwriten by the new database identifier, and the original identifier becomes the value of the 'other identifier' property.",
+     "placeholder": "Enter an identifier",
+     "type": "text",
+     "isNotMultilingual": true,
+     "example": "The identifier is a text string which is assigned to the resource to provide an unambiguous reference within a particular context.;"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "adms:identifier",
+    "name": "identifier",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "adms:Identifier",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 24,
+    "buttonLabel": "Add another Identifier",
+    "input": {
+     "label": "Other Identifier",
+     "tooltip": "A secondary identifier of the Dataset, such as MAST/ADS17, DataCite18, DOI19, EZID20 or W3ID21.",
+     "usageNote": "Examples for secondary identifiers are MAST/ADS, DataCite, DOI, EZID or W3ID (if not used for the original identifier). This property makes use of another, small class: adms:Identifier, where you provide the identifier and the name of the identifier schema (eg. DOI).\n\nThis property will hold the original 'identifier' of the dataset provided during creation.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "adms:identifier [ aadms:Identifier;\nskos:notation \"https://www.healthinformationportal.eu/health-information-sources/linking-registers-covid-19-vaccine-surveillance\"^^xsd:anyURI ;\nadms:schemaAgency \"Health Information Portal\"];\nadms:identifier [aadms:Identifier;\nskos:notation \"HDBP0250\"^^xsd:string ;\nadms:schemaAgency \"Health Data\";\ndct:issued \"2021-01-01\"^^xsd:date];"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dcat:contactPoint",
+    "name": "contactPoint",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "vcard:Kind",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "mandatory"
+    },
+    "order": 25,
+    "buttonLabel": "Add another Contact Point",
+    "input": {
+     "label": "Contact Point",
+     "tooltip": "Contact information that can be used for sending comments about the Dataset.",
+     "usageNote": "This property informs about a contact point (Individual, Organization, Location, Group) that can answer questions about the dataset. Details on how to describe these are provided under class vcard:Kind.",
+     "example": "dcat:contactPoint [\na vcard:Organization;\nvcard:fn \"Sciensano\";\nvcard:hasAddress [\na vcard:Address;\nvcard:country-name \"BEL\";\nvcard:locality \"Elsene - Ixelles\";\nvcard:postal-code \"B-1050\";\nvcard:street-address \"Rue Juliette Wytsmanstraat 14\"];\nvcard:hasURL <https://sciensano.be/>;\nvcard:hasEmail <mailto:covacsurv@sciensano.be> ];"
+    },
+    "nestedProperties": [
+     {
+      "path": "vcard:hasURL",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Contact Page",
+       "tooltip": "A webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact.",
+       "usageNote": "It is recommended to provide at least either an email or a contact form from e.g. a service desk.\nA webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact.",
+       "placeholder": "Enter a URL link",
+       "type": "url"
+      },
+      "source": "HealthDCAT-AP"
+     },
+     {
+      "path": "vcard:hasEmail",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Email",
+       "tooltip": "An email address via which contact can be made.",
+       "usageNote": "It is recommended to provide at least either an email or a contact form from e.g. a service desk.\nWhen naming a contact point this information needs to be further specified with additional information, i.e., an email address. This email address does not need to be a direct contact to the person responsible for the management of the data, it could be a generic information email.\nThe email address has to be provided starting with mailto: prefix.\nFor example: mailto:info@example.com / mailto:jane.doe@example.com",
+       "placeholder": "Enter an email address",
+       "type": "email"
+      },
+      "source": "HealthDCAT-AP"
+     }
+    ],
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:publisher",
+    "name": "publisher",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "foaf:Agent",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 26,
+    "input": {
+     "label": "Publisher",
+     "tooltip": "An entity (organisation) responsible for making the Dataset available.",
+     "usageNote": "Use this property to identify the agent that publishes the dataset description in the catalogue. In the EHDS context, this may be the data holder or another organisation such as an intermediation entity.",
+     "example": "@prefix dct: <http://purl.org/dc/terms/> .\n@prefix foaf: <http://xmlns.com/foaf/0.1/> .\n@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .\n@prefix cv:    <http://data.europa.eu/m8g/> .\n\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ;\n    dct:publisher [\n        a foaf:Agent;                                \n        dct:description \"Publisher Note description\"@en;\n        dct:type <https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/public-health-registry>;\n        foaf:name \"Germany Publisher\";\n        dcat:contactPoint <internalURI:contactPointPublisher>\n    ] .\n<internalURI:contactPointPublisher> a cv:ContactPoint ;\n\n  cv:email <mailto:publisher-contact@example.com> ;\n  cv:contactPage <https://www.publisher.com/contact> ;\n  cv:telephone \"+32 257 25757\" ;\n  cv:openingHours ex:oh ;\n  cv:specialOpeningHoursSpecification ex:sohs .\n\n\n<https://www.publisher.com/contact> a foaf:Document .\n\nex:oh a time:TemporalEntity ;\n  dct:description \"Every working day from 9 a.m. to 5 p.m.\"@en ;\n  cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY> .\n\nex:sohs a time:TemporalEntity ;\n  dct:description \"Closed on weekend\"@en ;\n  cv:frequency <http://publications.europa.eu/resource/authority/frequency/WEEKLY> .\t"
+    },
+    "nestedProperties": [
+     {
+      "path": "foaf:name",
+      "minCount": 1,
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "buttonLabel": "Add another Publisher Name",
+      "input": {
+       "label": "Publisher Name",
+       "tooltip": "A name of the Publisher.",
+       "usageNote": "This property can be repeated for different versions of the name (e.g. the name in different languages).",
+       "placeholder": "Enter a name",
+       "type": "text"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "dct:type",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Publisher Type",
+       "tooltip": "A type of the agent that makes the Catalogue or Dataset available.",
+       "usageNote": "If the agent type exists in the EU corporate bodies NAL the corresponding entry should be used.\nIf the Agent represent a publisher of the Dataset the new publisher type controlled vocabulary MUST be used.",
+       "type": "tree-select",
+       "isParentSelectable": true,
+       "options": [
+        {
+         "label": "Administrative institution",
+         "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/administrative-institution"
+        }
+       ],
+       "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "cv:contactPoint",
+      "minCount": 1,
+      "maxCount": 1,
+      "class": "cv:ContactPoint",
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "input": {
+       "label": "Publisher Contact Point",
+       "tooltip": "Contact information that can be used to contact the Agent.",
+       "usageNote": "This property provides contact details for inquiries related to data access, usage rights, or technical support from the Publisher."
+      },
+      "nestedProperties": [
+       {
+        "path": "cv:contactPage",
+        "minCount": 0,
+        "nodeKind": "sh:IRI",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Publisher Contact Page",
+        "input": {
+         "label": "Publisher Contact Page",
+         "tooltip": "A web page that could be used to reach out to the Contact Point.",
+         "usageNote": "It is mandatory to provide at least either an email or a contact page.",
+         "placeholder": "Enter a URL link",
+         "type": "url"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:email",
+        "minCount": 0,
+        "nodeKind": "sh:Literal",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Publisher Email",
+        "input": {
+         "label": "Publisher Email",
+         "tooltip": "An electronic address through which the Contact Point can be contacted.",
+         "usageNote": "It is mandatory to provide at least either an email or a contact page.",
+         "placeholder": "Enter an email address",
+         "type": "email"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:telephone",
+        "minCount": 0,
+        "nodeKind": "sh:Literal",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Publisher Telephone",
+        "input": {
+         "label": "Publisher Telephone",
+         "tooltip": "A telephone number through which the Contact Point can be contacted.",
+         "placeholder": "Enter a telephone number",
+         "type": "text",
+         "isNotMultilingual": true
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:openingHours",
+        "minCount": 0,
+        "class": "time:TemporalEntity",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Publisher Opening Hours",
+        "input": {
+         "label": "Publisher Opening Hours",
+         "tooltip": "The time at which the Contact Point is normally available."
+        },
+        "nestedProperties": [
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another description",
+          "input": {
+           "label": "Description",
+           "tooltip": "A textual representation of the Temporal Entity.",
+           "placeholder": "Enter a description",
+           "type": "textarea"
+          },
+          "source": "HealthDCAT-AP"
+         },
+         {
+          "path": "cv:frequency",
+          "minCount": 0,
+          "maxCount": null,
+          "nodeKind": "sh:BlankNodeOrIRI",
+          "datatype": null,
+          "class": "dct:Frequency",
+          "shape": null,
+          "node": null,
+          "hasValue": null,
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "recommended"
+          },
+          "order": 18,
+          "buttonLabel": "Add another frequency",
+          "input": {
+           "label": "Frequency",
+           "tooltip": "The recurrence of an instant or period.",
+           "usageNote": "The EU frequency controlled vocabulary (http://publications.europa.eu/resource/authority/frequency) MUST be used.",
+           "type": "select",
+           "options": [
+            {
+             "label": "Continual",
+             "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+            }
+           ],
+           "source": "http://publications.europa.eu/resource/authority/frequency",
+           "example": "cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+          },
+          "source": "DCAT-AP v3"
+         }
+        ],
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:specialOpeningHoursSpecification",
+        "minCount": 0,
+        "class": "time:TemporalEntity",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Publisher Availability Restriction",
+        "input": {
+         "label": "Publisher Availability Restriction",
+         "tooltip": "The time during which the Contact Point is not available."
+        },
+        "nestedProperties": [
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another description",
+          "input": {
+           "label": "Description",
+           "tooltip": "A textual representation of the Temporal Entity.",
+           "placeholder": "Enter a description",
+           "type": "textarea"
+          },
+          "source": "HealthDCAT-AP"
+         },
+         {
+          "path": "cv:frequency",
+          "minCount": 0,
+          "maxCount": null,
+          "nodeKind": "sh:BlankNodeOrIRI",
+          "datatype": null,
+          "class": "dct:Frequency",
+          "shape": null,
+          "node": null,
+          "hasValue": null,
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "recommended"
+          },
+          "order": 18,
+          "buttonLabel": "Add another frequency",
+          "input": {
+           "label": "Frequency",
+           "tooltip": "The recurrence of an instant or period.",
+           "usageNote": "The EU frequency controlled vocabulary (http://publications.europa.eu/resource/authority/frequency) MUST be used.",
+           "type": "select",
+           "options": [
+            {
+             "label": "Continual",
+             "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+            }
+           ],
+           "source": "http://publications.europa.eu/resource/authority/frequency",
+           "example": "cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+          },
+          "source": "DCAT-AP v3"
+         }
+        ],
+        "source": "HealthDCAT-AP"
+       }
+      ],
+      "source": "HealthDCAT-AP"
+     },
+     {
+      "path": "dct:description",
+      "minCount": 0,
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "buttonLabel": "Add another Publisher Note",
+      "input": {
+       "label": "Publisher Note",
+       "tooltip": "A description of the publisher activities.",
+       "usageNote": "Provide specific details about the health publisher on the dataset.\nThis field can be repeated for different language versions of the description.",
+       "placeholder": "Enter a description",
+       "type": "textarea"
+      },
+      "source": "HealthDCAT-AP"
+     }
+    ],
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:hdab",
+    "name": "hdab",
+    "minCount": 1,
+    "maxCount": 1,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "foaf:Agent",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 27,
+    "input": {
+     "label": "Health Data Access Body",
+     "tooltip": "Health Data Access Body supporting access to data in the Member State.",
+     "usageNote": "Member state-designated authority that facilitates the secondary use of electronic health data. HDABs assess the information provided by the health data applicant and decide on health data requests and access applications, authorise and issue data permits, obtain data from data holders and make data available in Secure Processing Environments.\nHDABs systematically track the data request and data access applications received and the data permits issued. As per Article 58 of the EHDS, HDABs are required to publicly list information on the data permits issued. (Article 55; Recital 52 of EHDS Regulation).",
+     "example": "@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix foaf: <http://xmlns.com/foaf/0.1/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .\n@prefix cv:        <http://data.europa.eu/m8g/> .\n@prefix ex:        <http://example.com/> .\n@prefix dct: <http://purl.org/dc/terms/> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\thealthdcatap:hdab\n\t\t[\n\t\t\ta foaf:Agent;\n\t\t\tfoaf:name \"Health Data Access Body France\";\n\t\t\tdct:type <https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/non-gov-org> ;\n\t\t\tcv:contactPoint ex:cp\n\t\t] .\n\t\t\nex:cp a cv:ContactPoint ;\n\n  cv:email <mailto:hdab-contact@example.com> ;\n  cv:contactPage <https://www.kadaster.nl/contact> ;\n  cv:telephone \"+32 257 25757\" ;\t\t\t\n  cv:openingHours ex:oh ;\n  cv:specialOpeningHoursSpecification ex:sohs .\n\n<https://www.kadaster.nl/contact> a foaf:Document .\n\nex:oh a time:TemporalEntity ;\n  dct:description \"Every working day from 9 a.m. to 5 p.m.\"@en ;\n  cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY> .\n\nex:sohs a time:TemporalEntity ;\n  dct:description \"Closed on weekend\"@en ;\n  cv:frequency <http://publications.europa.eu/resource/authority/frequency/WEEKLY> .\t"
+    },
+    "nestedProperties": [
+     {
+      "path": "foaf:name",
+      "minCount": 1,
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "buttonLabel": "Add another Health Data Access Body Name",
+      "input": {
+       "label": "Health Data Access Body Name",
+       "tooltip": "A name of the Health Data Access Body.",
+       "usageNote": "This property can be repeated for different versions of the name (e.g. the name in different languages).",
+       "placeholder": "Enter a name",
+       "type": "text"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "dct:type",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Health Data Access Body Type",
+       "tooltip": "A type of the agent that makes the Catalogue or Dataset available.",
+       "usageNote": "If the agent type exists in the EU corporate bodies NAL the corresponding entry should be used.\nIf the Agent represent a publisher of the Dataset the new publisher type controlled vocabulary MUST be used.",
+       "type": "tree-select",
+       "isParentSelectable": true,
+       "options": [
+        {
+         "label": "Administrative institution",
+         "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/administrative-institution"
+        }
+       ],
+       "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "cv:contactPoint",
+      "minCount": 1,
+      "maxCount": 1,
+      "class": "cv:ContactPoint",
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "input": {
+       "label": "Health Data Access Body Contact Point",
+       "tooltip": "Contact information that can be used to contact the Agent.",
+       "usageNote": "This property provides contact details for inquiries related to data access, usage rights, or technical support from the Health Data Access Body."
+      },
+      "nestedProperties": [
+       {
+        "path": "cv:contactPage",
+        "minCount": 0,
+        "nodeKind": "sh:IRI",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Contact Page",
+        "input": {
+         "label": "Health Data Access Body Contact Page",
+         "tooltip": "A web page that could be used to reach out to the Contact Point.",
+         "usageNote": "It is mandatory to provide at least either an email or a contact page.",
+         "placeholder": "Enter a URL link",
+         "type": "url"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:email",
+        "minCount": 0,
+        "nodeKind": "sh:Literal",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Email",
+        "input": {
+         "label": "Health Data Access Body Email",
+         "tooltip": "An electronic address through which the Contact Point can be contacted.",
+         "usageNote": "It is mandatory to provide at least either an email or a contact page.",
+         "placeholder": "Enter an email address",
+         "type": "email"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:telephone",
+        "minCount": 0,
+        "nodeKind": "sh:Literal",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Telephone",
+        "input": {
+         "label": "Health Data Access Body Telephone",
+         "tooltip": "A telephone number through which the Contact Point can be contacted.",
+         "placeholder": "Enter a telephone number",
+         "type": "text",
+         "isNotMultilingual": true
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:openingHours",
+        "minCount": 0,
+        "class": "time:TemporalEntity",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Opening Hours",
+        "input": {
+         "label": "Health Data Access Body Opening Hours",
+         "tooltip": "The time at which the Contact Point is normally available."
+        },
+        "nestedProperties": [
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another description",
+          "input": {
+           "label": "Description",
+           "tooltip": "A textual representation of the Temporal Entity.",
+           "placeholder": "Enter a description",
+           "type": "textarea"
+          },
+          "source": "HealthDCAT-AP"
+         },
+         {
+          "path": "cv:frequency",
+          "minCount": 0,
+          "maxCount": null,
+          "nodeKind": "sh:BlankNodeOrIRI",
+          "datatype": null,
+          "class": "dct:Frequency",
+          "shape": null,
+          "node": null,
+          "hasValue": null,
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "recommended"
+          },
+          "order": 18,
+          "buttonLabel": "Add another frequency",
+          "input": {
+           "label": "Frequency",
+           "tooltip": "The recurrence of an instant or period.",
+           "usageNote": "The EU frequency controlled vocabulary (http://publications.europa.eu/resource/authority/frequency) MUST be used.",
+           "type": "select",
+           "options": [
+            {
+             "label": "Continual",
+             "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+            }
+           ],
+           "source": "http://publications.europa.eu/resource/authority/frequency",
+           "example": "cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+          },
+          "source": "DCAT-AP v3"
+         }
+        ],
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:specialOpeningHoursSpecification",
+        "minCount": 0,
+        "class": "time:TemporalEntity",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Health Data Access Body Availability Restriction",
+        "input": {
+         "label": "Health Data Access Body Availability Restriction",
+         "tooltip": "The time during which the Contact Point is not available."
+        },
+        "nestedProperties": [
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another description",
+          "input": {
+           "label": "Description",
+           "tooltip": "A textual representation of the Temporal Entity.",
+           "placeholder": "Enter a description",
+           "type": "textarea"
+          },
+          "source": "HealthDCAT-AP"
+         },
+         {
+          "path": "cv:frequency",
+          "minCount": 0,
+          "maxCount": null,
+          "nodeKind": "sh:BlankNodeOrIRI",
+          "datatype": null,
+          "class": "dct:Frequency",
+          "shape": null,
+          "node": null,
+          "hasValue": null,
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "recommended"
+          },
+          "order": 18,
+          "buttonLabel": "Add another frequency",
+          "input": {
+           "label": "Frequency",
+           "tooltip": "The recurrence of an instant or period.",
+           "usageNote": "The EU frequency controlled vocabulary (http://publications.europa.eu/resource/authority/frequency) MUST be used.",
+           "type": "select",
+           "options": [
+            {
+             "label": "Continual",
+             "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+            }
+           ],
+           "source": "http://publications.europa.eu/resource/authority/frequency",
+           "example": "cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+          },
+          "source": "DCAT-AP v3"
+         }
+        ],
+        "source": "HealthDCAT-AP"
+       }
+      ],
+      "source": "HealthDCAT-AP"
+     }
+    ],
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "geodcatap:custodian",
+    "name": "custodian",
+    "minCount": 1,
+    "maxCount": 1,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "foaf:Agent",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 28,
+    "input": {
+     "label": "Custodian",
+     "tooltip": "Party that accepts accountability and responsibility for the data and ensures appropriate care and maintenance of the resource.",
+     "usageNote": "Use this entity to describe the health data holder (Article 2(2)(t) EHDS Regulation) that holds and maintains the dataset. A health data holder may be formally designated as a trusted health data holder in accordance with Article 72(2) or Article 72(7) of Regulation (EU) 2025/327. When this designation applies, set healthdcatap:trustedHealthDataHolder to true.",
+     "example": "@prefix ex:        <http://example.com/> .\n@prefix dcat:      <http://www.w3.org/ns/dcat#> .\n@prefix geodcatap: <http://data.europa.eu/930/> .\n@prefix dct:       <http://purl.org/dc/terms/> .\n@prefix foaf:      <http://xmlns.com/foaf/0.1/> .\n@prefix cv:        <http://data.europa.eu/m8g/> .\n@prefix time:      <http://www.w3.org/2006/time#> .\n@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix xsd:       <http://www.w3.org/2001/XMLSchema#> .\n\nex:dataset a dcat:Dataset ;\n  geodcatap:custodian [\n    a foaf:Agent ;\n    foaf:name \"National Institute of Public Health\"@en ;\n    foaf:name \"Institut national de santé publique\"@fr ;\n    foaf:name \"Nationales Institut für öffentliche Gesundheit\"@de ;\n    dct:type <https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/non-gov-org> ;\n    cv:contactPoint ex:cp ;\n    healthdcatap:trustedHealthDataHolder \"true\"^^xsd:boolean\n  ] .\n\nex:cp a cv:ContactPoint ;\n  cv:email \"info@kadaster.nl\" ;\n  cv:contactPage <https://www.kadaster.nl/contact> ;\n  cv:telephone \"+32 257 25757\" ;\n  cv:openingHours ex:oh ;\n  cv:specialOpeningHoursSpecification ex:sohs .\n\n<https://www.kadaster.nl/contact> a foaf:Document .\n<http://publications.europa.eu/resource/authority/frequency/DAILY> a dct:Frequency .\n<http://publications.europa.eu/resource/authority/frequency/WEEKLY> a dct:Frequency .\n\nex:oh a time:TemporalEntity ;\n  dct:description \"Every working day from 9 a.m. to 5 p.m.\"@en ;\n  cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY> .\n\nex:sohs a time:TemporalEntity ;\n  dct:description \"Closed on weekend\"@en ;\n  cv:frequency <http://publications.europa.eu/resource/authority/frequency/WEEKLY> ."
+    },
+    "nestedProperties": [
+     {
+      "path": "foaf:name",
+      "minCount": 1,
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "buttonLabel": "Add another Custodian Name",
+      "input": {
+       "label": "Custodian Name",
+       "tooltip": "A name of the agent.",
+       "usageNote": "This property can be repeated for different versions of the name (e.g. the name in different languages).",
+       "placeholder": "Enter a name",
+       "type": "text"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "dct:type",
+      "minCount": 0,
+      "maxCount": 1,
+      "nodeKind": "sh:IRI",
+      "requirement": {
+       "public": "recommended",
+       "restricted": "recommended",
+       "non-public": "recommended"
+      },
+      "input": {
+       "label": "Custodian Type",
+       "tooltip": "The nature of the agent.",
+       "type": "tree-select",
+       "isParentSelectable": true,
+       "options": [
+        {
+         "label": "Administrative institution",
+         "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/administrative-institution"
+        }
+       ],
+       "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type"
+      },
+      "source": "DCAT-AP v3"
+     },
+     {
+      "path": "cv:contactPoint",
+      "minCount": 1,
+      "maxCount": 1,
+      "class": "cv:ContactPoint",
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "input": {
+       "label": "Custodian Contact Point",
+       "tooltip": "Contact information that can be used to contact the Agent.",
+       "usageNote": "This property provides contact details for inquiries related to data access, usage rights, or technical support from the Custodian."
+      },
+      "nestedProperties": [
+       {
+        "path": "cv:contactPage",
+        "minCount": 0,
+        "nodeKind": "sh:IRI",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Custodian Contact Page",
+        "input": {
+         "label": "Custodian Contact Page",
+         "tooltip": "A web page that could be used to reach out to the Contact Point.",
+         "usageNote": "It is mandatory to provide at least either an email or a contact page.",
+         "placeholder": "Enter a URL link",
+         "type": "url"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:email",
+        "minCount": 0,
+        "nodeKind": "sh:Literal",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Custodian Email",
+        "input": {
+         "label": "Custodian Email",
+         "tooltip": "An electronic address through which the Contact Point can be contacted.",
+         "usageNote": "It is mandatory to provide at least either an email or a contact page.",
+         "placeholder": "Enter an email address",
+         "type": "email"
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:telephone",
+        "minCount": 0,
+        "nodeKind": "sh:Literal",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Custodian Telephone",
+        "input": {
+         "label": "Custodian Telephone",
+         "tooltip": "A telephone number through which the Contact Point can be contacted.",
+         "placeholder": "Enter a telephone number",
+         "type": "text",
+         "isNotMultilingual": true
+        },
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:openingHours",
+        "minCount": 0,
+        "class": "time:TemporalEntity",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Custodian Opening Hours",
+        "input": {
+         "label": "Custodian Opening Hours",
+         "tooltip": "The time at which the Contact Point is normally available."
+        },
+        "nestedProperties": [
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another description",
+          "input": {
+           "label": "Description",
+           "tooltip": "A textual representation of the Temporal Entity.",
+           "placeholder": "Enter a description",
+           "type": "textarea"
+          },
+          "source": "HealthDCAT-AP"
+         },
+         {
+          "path": "cv:frequency",
+          "minCount": 0,
+          "maxCount": null,
+          "nodeKind": "sh:BlankNodeOrIRI",
+          "datatype": null,
+          "class": "dct:Frequency",
+          "shape": null,
+          "node": null,
+          "hasValue": null,
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "recommended"
+          },
+          "order": 18,
+          "buttonLabel": "Add another frequency",
+          "input": {
+           "label": "Frequency",
+           "tooltip": "The recurrence of an instant or period.",
+           "usageNote": "The EU frequency controlled vocabulary (http://publications.europa.eu/resource/authority/frequency) MUST be used.",
+           "type": "select",
+           "options": [
+            {
+             "label": "Continual",
+             "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+            }
+           ],
+           "source": "http://publications.europa.eu/resource/authority/frequency",
+           "example": "cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+          },
+          "source": "DCAT-AP v3"
+         }
+        ],
+        "source": "HealthDCAT-AP"
+       },
+       {
+        "path": "cv:specialOpeningHoursSpecification",
+        "minCount": 0,
+        "class": "time:TemporalEntity",
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Custodian Availability Restriction",
+        "input": {
+         "label": "Custodian Availability Restriction",
+         "tooltip": "The time during which the Contact Point is not available."
+        },
+        "nestedProperties": [
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another description",
+          "input": {
+           "label": "Description",
+           "tooltip": "A textual representation of the Temporal Entity.",
+           "placeholder": "Enter a description",
+           "type": "textarea"
+          },
+          "source": "HealthDCAT-AP"
+         },
+         {
+          "path": "cv:frequency",
+          "minCount": 0,
+          "maxCount": null,
+          "nodeKind": "sh:BlankNodeOrIRI",
+          "datatype": null,
+          "class": "dct:Frequency",
+          "shape": null,
+          "node": null,
+          "hasValue": null,
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "recommended"
+          },
+          "order": 18,
+          "buttonLabel": "Add another frequency",
+          "input": {
+           "label": "Frequency",
+           "tooltip": "The recurrence of an instant or period.",
+           "usageNote": "The EU frequency controlled vocabulary (http://publications.europa.eu/resource/authority/frequency) MUST be used.",
+           "type": "select",
+           "options": [
+            {
+             "label": "Continual",
+             "value": "http://publications.europa.eu/resource/authority/frequency/CONT"
+            }
+           ],
+           "source": "http://publications.europa.eu/resource/authority/frequency",
+           "example": "cv:frequency <http://publications.europa.eu/resource/authority/frequency/DAILY>;"
+          },
+          "source": "DCAT-AP v3"
+         }
+        ],
+        "source": "HealthDCAT-AP"
+       }
+      ],
+      "source": "HealthDCAT-AP"
+     },
+     {
+      "path": "healthdcatap:trustedHealthDataHolder",
+      "minCount": 1,
+      "maxCount": 1,
+      "datatype": "xsd:boolean",
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "input": {
+       "label": "Trusted Health Data Holder",
+       "tooltip": "Indicates whether the health data holder has been formally designated as a trusted health data holder in accordance with Article 72(2) or 72(7) of Regulation (EU) 2025/327.",
+       "usageNote": "Set to true only when the health data holder has been formally designated as a trusted health data holder in accordance with Article 72(2) or Article 72(7) of Regulation (EU) 2025/327. false means the health data holder is not designated as a trusted health data holder.",
+       "checkboxLabel": "The custodian is formally designated as a trusted health data holder",
+       "type": "checkbox"
+      },
+      "source": "HealthDCAT-AP"
+     }
+    ],
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dct:conformsTo",
+    "name": "conformsTo",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:Standard",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 30,
+    "buttonLabel": "Add another Conforms To",
+    "input": {
+     "label": "Conforms To",
+     "tooltip": "An established technical standard to which the described resource conforms.",
+     "usageNote": "If your data conforms to an established technical standard or specification, use this property to indicate which one. The Health Technical Standards controlled vocabulary (https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/) MUST be used.",
+     "type": "tree-select",
+     "isParentSelectable": false,
+     "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard",
+     "example": "@prefix dct: <http://purl.org/dc/terms/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\na dcat:Dataset ;\ndct:conformsTo <https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/DICOM> ,\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/FHIR> .\n\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/DICOM> a dct:Standard .\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/FHIR> a dct:Standard ."
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "healthdcatap:hasCodingSystem",
+    "name": "hasCodingSystem",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:Standard",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 31,
+    "buttonLabel": "Add another Coding System",
+    "input": {
+     "label": "Coding System",
+     "tooltip": "Coding systems in use (e.g. ICD-10-CM, SNOMED-CT).",
+     "usageNote": "This property allows you to specify the coding systems used within your dataset. For example, if a dataset uses ICD-10 for disease classification, this property allows data users to search for datasets with the same coding system. As a machine-actionable property, it also facilitates automated processes, making dataset discovery more efficient. Specify the standardised coding systems used in the dataset (e.g. ICD-10-CM, SNOMED-CT). The coding systems controlled vocabulary (https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/) MUST be used.",
+     "type": "select",
+     "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system",
+     "example": "@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\na dcat:Dataset ;\nhealthdcatap:hasCodingSystem <https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICD-10> ,\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/SNOMED-CT> .\n\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICD-10> a dct:Standard .\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/SNOMED-CT> a dct:Standard ."
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dct:relation",
+    "name": "relation",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 32,
+    "buttonLabel": "Add another Related Resource",
+    "input": {
+     "label": "Related Resource",
+     "tooltip": "A related resource.",
+     "usageNote": "This property allows you to indicate a general link between this dataset and another resource\n(e.g., another dataset, document, or service). Use it when there is a connection, but none of\nthe more specific relation properties below apply.\n - This is the most generic way to describe a connection.\n- Use it when you want to indicate a related resource but cannot define the relationship more precisely.\nWhen the relationship is known and semantically clear , use one of the more specific properties instead",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "dct:relation <...>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:source",
+    "name": "source",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:IRI",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 33,
+    "buttonLabel": "Add another Source",
+    "input": {
+     "label": "Source",
+     "tooltip": "A related Dataset from which the described Dataset is derived.",
+     "usageNote": "This property identifies a dataset from which the described dataset is derived, for example a register or a survey that supplied its records. Enter the persistent identifier (URL) of each source dataset. For a general link that is not a derivation, use Related Resource instead.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "dct:source <https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:isReferencedBy",
+    "name": "isReferencedBy",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 35,
+    "buttonLabel": "Add another Is Referenced By",
+    "input": {
+     "label": "Is Referenced By",
+     "tooltip": "A related resource, such as a publication, that references, cites, or otherwise points to the dataset.",
+     "usageNote": "In relation to the use case of data citation related to the Dataset, the isReferencedBy property allows to relate the dataset to the resources (such as scholarly publications) that cite or point to the dataset. Multiple isReferencedBy properties can be used to indicate the dataset has been referenced by multiple publications, or other resources.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "dct:isReferencedBy <https://doi.org/10.1186/s13690-021-00709-x>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dcat:landingPage",
+    "name": "landingPage",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "foaf:Document",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 37,
+    "buttonLabel": "Add another Landing Page",
+    "input": {
+     "path": "foaf:homepage",
+     "label": "Landing Page",
+     "tooltip": "A web page that provides access to the Dataset, its Distributions and/or additional information.",
+     "usageNote": "It is intended to point to a landing page at the original data provider, not to a page on a site of a third party, such as an aggregator.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "dcat:landingPage <https://sciensano.service-now.com/sp>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "foaf:page",
+    "name": "page",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "foaf:Document",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "recommended"
+    },
+    "order": 38,
+    "buttonLabel": "Add another Documentation",
+    "input": {
+     "path": "foaf:homepage",
+     "label": "Documentation",
+     "tooltip": "A page or document about this Dataset.",
+     "usageNote": "Any additional source of information about the Dataset.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "foaf:page <https://www.sciensano.be/en/projects/linking-registers-covid-19-vaccine-surveillance>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "adms:sample",
+    "name": "sample",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dcat:Distribution",
+    "shape": null,
+    "node": "dcatap:Distribution_Shape",
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 39,
+    "buttonLabel": "Add another Sample",
+    "input": {
+     "label": "Sample",
+     "tooltip": "A sample distribution of the dataset.",
+     "usageNote": "This property makes use of the dcat:Distribution class to describe a sample distribution of the dataset, which can be anonymized or synthetic data.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "@prefix adms: <http://www.w3.org/ns/adms#> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix dcatap: <http://data.europa.eu/r5r/> .\n@prefix fil: <http://publications.europa.eu/resource/authority/file-type/> .\n@prefix csvw: <http://www.w3.org/ns/csvw#> .\n@prefix s: <https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5/sample/> .\n@prefix n1: <http://data.europa.eu/eli/reg/2022/868/> .\n\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ;  \n    adms:sample s:2b1431b5-a446-4d4e-823b-3536e9bd184a .\n\ns:2b1431b5-a446-4d4e-823b-3536e9bd184a\n    a dcat:Distribution ;\n    dct:description \"Sample Distribution\"@en ;\n    dct:title \"Sample Distribution\"@en ;\n    dcatap:applicableLegislation n1:oj ;\n    dcat:downloadURL <https://example.org/patient-encounter.csv> ;\n    dct:format fil:CSV ;\n    dcat:accessURL <http://example.org/sample/access> ;\n    adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> .",
+     "hidden": true
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dcat:distribution",
+    "name": "distribution",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dcat:Distribution",
+    "shape": null,
+    "node": "dcatap:Distribution_Shape",
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 40,
+    "buttonLabel": "Add another Distribution",
+    "input": {
+     "label": "Distribution",
+     "tooltip": "An available Distribution for the Dataset.",
+     "usageNote": "For Health DCAT Application Profile a distribution is mandatory independently of the access rights. A distribution must include information on the Health Data Access Body supporting data access.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "dcat:distribution [\na dcat:Distribution ;\ndcatap:applicableLegislation <http://data.europa.eu/eli/reg/2022/868/oj>;\ndcat:accessURL <https://hda.be> ;\ndct:format <http://publications.europa.eu/resource/authority/file-type/XML>;\ndcat:byteSize \"800000\";\ndct:rights [ a dct:RightsStatement;\nrdfs:label \"Access to data is conditional on the issuance of a permit by the HDAB after submission of a data request application\"@en\n];\ndcat:mediaType <http://www.iana.org/assignments/media-types/text/tab-separated-values>\n];",
+     "hidden": true
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dcatap:applicableLegislation",
+    "name": "applicableLegislation",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:IRI",
+    "datatype": null,
+    "class": "eli:LegalResource",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 41,
+    "buttonLabel": "Add another Applicable Legislation",
+    "input": {
+     "label": "Applicable Legislation",
+     "tooltip": "The legislation that mandates the creation or management of the Dataset.",
+     "usageNote": "The ELI of the EHDS Regulation, published in March 2025, can now be used as the applicable legislation where relevant: http://data.europa.eu/eli/reg/2025/327/oj.\nAs multiple legislations may apply to the resource the maximum cardinality is not limited.",
+     "placeholder": "Enter a URL link",
+     "type": "url",
+     "example": "@prefix dcatap: <http://data.europa.eu/r5r/> .\n@prefix eli: <http://data.europa.eu/eli/ontology#>. \n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ;\n    dcatap:applicableLegislation <http://data.europa.eu/eli/reg/2022/868/oj> .\t\n\t\n\t<http://data.europa.eu/eli/reg/2022/868/oj>  a eli:LegalResource ."
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:accessRights",
+    "name": "accessRights",
+    "minCount": 1,
+    "maxCount": 1,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dct:RightsStatement",
+    "shape": null,
+    "node": null,
+    "hasValue": {
+     "public": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+     "restricted": "http://publications.europa.eu/resource/authority/access-right/RESTRICTED",
+     "non-public": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+    },
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 42,
+    "input": {
+     "label": "Access Rights",
+     "tooltip": "Information that indicates whether the Dataset is publicly accessible, has access restrictions or is not public.",
+     "usageNote": "This property allows you to indicate whether the dataset is publicly accessible, has restrictions, or is not publicly available. This is a mandatory property in HealthDCAT-AP. Use one of the following values :public, :restricted, :non-public, which means:\n• NON_PUBLIC – The dataset is not publicly available and access is subject to restrictions.\n• PUBLIC – The dataset is openly accessible to everyone.\n• RESTRICTED – The dataset has access restrictions but may be available under specific conditions.",
+     "type": "text",
+     "example": "dct:accessRights <http://publications.europa.eu/resource/authority/access-right/RESTRICTED>;"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dcat:version",
+    "name": "version",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": "sh:Literal",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 43,
+    "input": {
+     "label": "Version",
+     "tooltip": "The version indicator (name or identifier) of a resource.",
+     "usageNote": "HealthDCAT-AP specification does not impose any additional requirements to dcat:version.\nDCAT does not prescribe how a version name / identifier should be specified, for more info : https://www.w3.org/TR/vocab-dcat-3/#Property:resource_version",
+     "placeholder": "Enter a version",
+     "type": "text",
+     "example": "dcat:version \"Project HDBP0250\";"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dcat:hasVersion",
+    "name": "hasVersion",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 43,
+    "buttonLabel": "Add another Has Version",
+    "input": {
+     "label": "Has Version",
+     "tooltip": "A related Dataset that is a version, edition, or adaptation of the described Dataset.",
+     "usageNote": "This property identifies another Dataset that is a version, a edition or a an adaptation of the dataset that is being described. Note: dct:hasVersion from DCAT-AP 2 was replaced by dcat:hasVersion in DCAT-AP 3",
+     "placeholder": "Enter a dataset version",
+     "type": "url",
+     "example": "@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n    a dcat:Dataset ;\n    dct:title \"Health Data 2023\" ;\n    dcat:hasVersion <https://fair.healthdata.be/dataset/v2-d43a158e-7d13-4660-bbc3-9d3f8d5501e5> .\n\n<https://fair.healthdata.be/dataset/v2-d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n    a dcat:Dataset ;  \n    dct:title \"Health Data 2023 - Version 2\"  ."
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "adms:versionNotes",
+    "name": "versionNotes",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:Literal",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 45,
+    "buttonLabel": "Add another Version Note",
+    "input": {
+     "label": "Version Notes",
+     "tooltip": "A description of the differences between this version and a previous version of the Asset.",
+     "usageNote": "Provide a short description of changes made to the dataset from the previous version.",
+     "placeholder": "Enter version notes",
+     "type": "textarea",
+     "example": "adms:versionNotes \"Dataset continuously updated\"@en;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:issued",
+    "name": "issued",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:dateTime",
+    "class": null,
+    "shape": "dcatap:DateOrDateTimeDataType_Shape",
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 46,
+    "input": {
+     "label": "Release Date",
+     "tooltip": "The date of formal issuance (e.g.: publication) of the Dataset.",
+     "usageNote": "The values must be data typed as either xsd:date, xsd:dateTime, xsd:gYear or xsd:gYearMonth\nExample: 2023-12-10T13:16:10.246Z.",
+     "placeholder": "Enter a date",
+     "type": "datetime",
+     "example": "dct:issued \"2023-08-19T18:47:54Z\"^^<http://www.w3.org/2001/XMLSchema#dateTime>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:modified",
+    "name": "modified",
+    "minCount": 0,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:dateTime",
+    "class": null,
+    "shape": "dcatap:DateOrDateTimeDataType_Shape",
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "order": 47,
+    "input": {
+     "label": "Modification Date",
+     "tooltip": "The most recent date on which the Dataset was changed or modified.",
+     "usageNote": "The values must be data typed as either xsd:date, xsd:dateTime, xsd:gYear or xsd:gYearMonth.",
+     "placeholder": "Enter a date",
+     "type": "datetime",
+     "example": "dct:modified \"2024-12-31T18:47:54Z\"^^<http://www.w3.org/2001/XMLSchema#dateTime>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "dct:type",
+    "name": "type",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "skos:Concept",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "mandatory"
+    },
+    "order": 48,
+    "buttonLabel": "Add another Dataset Type",
+    "input": {
+     "label": "Type",
+     "tooltip": "A type of the Dataset.",
+     "usageNote": "A Dataset may be associated with multiple types. \nThe EU Dataset-type controlled vocabulary (http://publications.europa.eu/resource/authority/dataset-type) SHOULD be used.",
+     "type": "select",
+     "options": [
+      {
+       "label": "Personal Data",
+       "value": "http://publications.europa.eu/resource/authority/dataset-type/PERSONAL_DATA"
+      }
+     ],
+     "source": "http://publications.europa.eu/resource/authority/dataset-type",
+     "example": "dct:type <http://publications.europa.eu/resource/authority/dataset-type/PERSONAL_DATA>;"
+    },
+    "source": "DCAT-AP v3"
+   },
+   {
+    "path": "healthdcatap:healthCategory",
+    "name": "healthCategory",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:IRI",
+    "datatype": null,
+    "class": "skos:Concept",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 49,
+    "buttonLabel": "Add another Health Category",
+    "input": {
+     "label": "Health Category",
+     "tooltip": "The health category to which this dataset belongs as described in the Commission Regulation on the European Health Data Space laying down a list of categories of electronic data for secondary use, Art.51.",
+     "usageNote": "A dataset may be associated with multiple health categories. \nArticle 51 of EHDS regulation (https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202500327#ntr35-L_202500327EN.000101-E0035)\nThe Health Category controlled vocabulary (https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories) MUST be used.",
+     "type": "select",
+     "options": [
+      {
+       "label": "Data from clinical trials, clinical studies, clinical investigations and performance studies subject to Regulation (EU) No 536/2014, Regulation (EU) 2024/1938 of the European Parliament and of the Council (35), Regulation (EU) 2017/745 and Regulation (EU) 2017/746",
+       "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/EHCT"
+      }
+     ],
+     "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories",
+     "example": "@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ;\n    healthdcatap:healthCategory <https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/EHRS> \n\t\n\t\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/EHRS>  a skos:Concept ."
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dcat:theme",
+    "name": "theme",
+    "minCount": 1,
+    "maxCount": null,
+    "nodeKind": "sh:IRI",
+    "datatype": null,
+    "class": "skos:Concept",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 3,
+    "buttonLabel": "Add another Theme",
+    "input": {
+     "label": "Theme",
+     "tooltip": "A category of the Dataset.",
+     "usageNote": "A Dataset may be associated with multiple themes. \nThe EU data-theme controlled vocabulary (http://publications.europa.eu/resource/authority/data-theme) MUST be used.",
+     "type": "select",
+     "options": [
+      {
+       "label": "Science and Technology",
+       "value": "http://publications.europa.eu/resource/authority/data-theme/TECH"
+      }
+     ],
+     "source": "http://publications.europa.eu/resource/authority/data-theme",
+     "example": "dcat:theme <http://publications.europa.eu/resource/authority/data-theme/HEAL>;"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:healthTheme",
+    "name": "healthTheme",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "skos:Concept",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 50,
+    "buttonLabel": "Add another Health Theme",
+    "input": {
+     "label": "Health Theme",
+     "tooltip": "A category of the Dataset or tag describing the Dataset.",
+     "usageNote": "A dataset may be associated with multiple health themes. The Health Theme controlled vocabulary (https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme) MUST be used.",
+     "type": "select",
+     "options": [
+      {
+       "label": "Antimicrobial resistance & infection control",
+       "value": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/ANTIMICROBIAL_CONTROL"
+      }
+     ],
+     "source": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme",
+     "example": "@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset ;\n    healthdcatap:healthTheme <https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/ANTIMICROBIAL_CONTROL> .\n\t\n<https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/ANTIMICROBIAL_CONTROL> a skos:Concept ."
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:hasCodeValues",
+    "name": "hasCodeValues",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:Literal",
+    "datatype": null,
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 51,
+    "buttonLabel": "Add another Code Value",
+    "input": {
+     "type": "text",
+     "label": "Code Values",
+     "tooltip": "A free-text description of any health classification, terminology, ontology, thesaurus, or coding system used in the dataset.",
+     "usageNote": "Use this field to describe, in free text, the classification or coding systems that apply to the dataset (e.g. ICD-10, SNOMED CT, ATC, national code lists). No controlled vocabulary is required at this stage.",
+     "example": "@prefix healthdcatap: <https://data.health.europa.eu/healthdcat-ap/ns/health/> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n\n<https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5>\n\ta dcat:Dataset;\n    healthdcatap:hasCodeValues \"International Classification of Diseases, 10th Revision (ICD-10)\"@en;"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "dqv:hasQualityAnnotation",
+    "name": "hasQualityAnnotation",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "dqv:QualityCertificate",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "recommended",
+     "restricted": "recommended",
+     "non-public": "recommended"
+    },
+    "order": 52,
+    "buttonLabel": "Add another Has Quality Annotation",
+    "input": {
+     "label": "Quality Annotation",
+     "tooltip": "A statement related to quality of the Dataset, including rating, quality certificate, feedback that can be associated to the dataset.",
+     "usageNote": "This property makes use class (dqv:QualityCertificate) from Data Quality Vocabulary, in which you indicate the quality certificate, linked to the described dataset.",
+     "example": "dqv:hasQualityAnnotation [\na dqv:QualityCertificate;\noa:hasTarget <https://fair.healthdata.be/dataset/d43a158e-7d13-4660-bbc3-9d3f8d5501e5> ;\noa:hasBody <https://acertificateserver.eu/mycertificate> ;\noa:motivatedBydqv:qualityAssessment\n];"
+    },
+    "nestedProperties": [
+     {
+      "path": "oa:hasBody",
+      "minCount": 1,
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "buttonLabel": "Add another Quality Annotation Body",
+      "input": {
+       "label": "Quality Annotation Body",
+       "tooltip": "A free-text description of the quality annotation or a link to a resource that provides more information.",
+       "placeholder": "Enter a quality annotation",
+       "type": "textarea"
+      }
+     },
+     {
+      "path": "oa:hasTarget",
+      "minCount": 1,
+      "maxCount": 1,
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "input": {
+       "label": "Quality Annotation Target",
+       "tooltip": "The target of the quality annotation.",
+       "placeholder": "Enter a URL link",
+       "type": "url"
+      }
+     },
+     {
+      "path": "oa:motivatedBy",
+      "minCount": 0,
+      "requirement": {
+       "public": "optional",
+       "restricted": "optional",
+       "non-public": "optional"
+      },
+      "buttonLabel": "Add another Quality Annotation Motivation",
+      "input": {
+       "label": "Quality Annotation Motivation",
+       "tooltip": "The motivation for the quality annotation.",
+       "placeholder": "Enter a motivation",
+       "type": "textarea"
+      }
+     }
+    ],
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:hasStructuredData",
+    "name": "hasStructuredData",
+    "minCount": 1,
+    "maxCount": 1,
+    "nodeKind": null,
+    "datatype": "xsd:boolean",
+    "class": null,
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "mandatory",
+     "restricted": "mandatory",
+     "non-public": "mandatory"
+    },
+    "order": 53,
+    "input": {
+     "label": "Structured Data",
+     "tooltip": "Indicates whether the Dataset contains structured data for which a machine-readable description of the data variables can be provided.",
+     "usageNote": "Use this boolean property to state whether the dataset contains structured data. Set it to true when a machine-readable description of the data variables can be published, and to false when such structured variables do not apply. When the value is true, at least one healthdcatap:hasVariables MUST be provided.",
+     "checkboxLabel": "This dataset has structured data",
+     "type": "checkbox"
+    },
+    "source": "HealthDCAT-AP"
+   },
+   {
+    "path": "healthdcatap:hasVariables",
+    "name": "hasVariables",
+    "minCount": 0,
+    "maxCount": null,
+    "nodeKind": "sh:BlankNodeOrIRI",
+    "datatype": null,
+    "class": "csvw:TableGroup",
+    "shape": null,
+    "node": null,
+    "hasValue": null,
+    "requirement": {
+     "public": "optional",
+     "restricted": "optional",
+     "non-public": "optional"
+    },
+    "conditionalRequirement": {
+     "dependsOn": "healthdcatap:hasStructuredData",
+     "operator": "equals",
+     "value": "true",
+     "requirement": {
+      "public": "mandatory",
+      "restricted": "mandatory",
+      "non-public": "mandatory"
+     }
+    },
+    "order": 54,
+    "buttonLabel": "Add more Variables",
+    "input": {
+     "label": "Variables",
+     "tooltip": "Links the Dataset to a CSVW TableGroup that provides a machine-readable description of the data variables.",
+     "usageNote": "Use this property to link a structured dataset to a CSVW TableGroup that documents its data variables, columns, or fields in a machine-readable way. This property becomes mandatory when healthdcatap:hasStructuredData is true."
+    },
+    "nestedProperties": [
+     {
+      "path": "dct:title",
+      "minCount": 1,
+      "requirement": {
+       "public": "mandatory",
+       "restricted": "mandatory",
+       "non-public": "mandatory"
+      },
+      "buttonLabel": "Add another Table Group Title",
+      "input": {
+       "label": "Table Group Title",
+       "tooltip": "Table group title.",
+       "usageNote": "Used to provide a human-readable title for the table group. Can appear in multiple languages.",
+       "placeholder": "Enter a title",
+       "type": "text"
+      }
+     },
+     {
+      "path": "csvw:table",
+      "minCount": 0,
+      "nodeKind": "sh:BlankNodeOrIRI",
+      "class": "csvw:Table",
+      "requirement": {
+       "public": "optional",
+       "restricted": "optional",
+       "non-public": "optional"
+      },
+      "buttonLabel": "Add another Table",
+      "input": {
+       "label": "Table",
+       "tooltip": "A table is a single CSV file within a CSVW Table Group.",
+       "usageNote": "Used to associate one or more tables with a table group.\nIt holds all variable dictionary entries, using columns describing each variable."
+      },
+      "nestedProperties": [
+       {
+        "path": "csvw:url",
+        "minCount": 0,
+        "maxCount": 1,
+        "nodeKind": "sh:IRI",
+        "requirement": {
+         "public": "optional",
+         "restricted": "optional",
+         "non-public": "optional"
+        },
+        "input": {
+         "label": "Table URL",
+         "tooltip": "The URL of the CSV file to which this table refers.",
+         "usageNote": "The URL should be a valid IRI and should point to the CSV file ( synthetic, anonymized … representation of the real data) for this table.",
+         "placeholder": "Enter a URL link",
+         "type": "url"
+        }
+       },
+       {
+        "path": "dct:title",
+        "minCount": 1,
+        "requirement": {
+         "public": "mandatory",
+         "restricted": "mandatory",
+         "non-public": "mandatory"
+        },
+        "buttonLabel": "Add another Table Title",
+        "input": {
+         "label": "Table Title",
+         "tooltip": "Table title.",
+         "usageNote": "Used to provide a human-readable title for the table. Can appear in multiple languages.",
+         "placeholder": "Enter a title",
+         "type": "text"
+        }
+       },
+       {
+        "path": "dcat:keyword",
+        "minCount": 0,
+        "requirement": {
+         "public": "recommended",
+         "restricted": "recommended",
+         "non-public": "recommended"
+        },
+        "buttonLabel": "Add another Table Keyword",
+        "input": {
+         "label": "Table Keyword",
+         "tooltip": "A keyword or tag describing the table.",
+         "usageNote": "Provides a set of keywords to support search and discovery of the table. ",
+         "placeholder": "Enter a keyword",
+         "type": "text"
+        }
+       },
+       {
+        "path": "csvw:column",
+        "minCount": 1,
+        "nodeKind": "sh:BlankNodeOrIRI",
+        "class": "csvw:Column",
+        "requirement": {
+         "public": "mandatory",
+         "restricted": "mandatory",
+         "non-public": "mandatory"
+        },
+        "buttonLabel": "Add another Table Column",
+        "input": {
+         "label": "Table Column",
+         "tooltip": "Variable (column) defines metadata about one field in the CSV file.",
+         "usageNote": "Each variable (column)  node defines characteristics such as name, title, datatype, etc., for one column of the CSV. Should be either a blank node or IRI referring to a csvw:Column."
+        },
+        "nestedProperties": [
+         {
+          "path": "csvw:name",
+          "minCount": 1,
+          "maxCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "input": {
+           "label": "Column Name",
+           "tooltip": "A technical name given to the Variable as it appears in the CSV file.",
+           "usageNote": "Technical variable name required to match a column header in the CSV file (synthetic, anonymized representation of the real data).",
+           "placeholder": "Enter a column name",
+           "type": "text"
+          }
+         },
+         {
+          "path": "csvw:title",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another Column Title",
+          "input": {
+           "label": "Column Title",
+           "tooltip": "A human-readable name given to the Variable.",
+           "usageNote": "Human-readable title(s) for the column. May be multilingual.",
+           "placeholder": "Enter a column title",
+           "type": "text"
+          }
+         },
+         {
+          "path": "dct:description",
+          "minCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "buttonLabel": "Add another Column Description",
+          "input": {
+           "label": "Column Description",
+           "tooltip": "A description of the column.",
+           "placeholder": "Enter a column description",
+           "type": "textarea"
+          }
+         },
+         {
+          "path": "csvw:datatype",
+          "minCount": 1,
+          "maxCount": 1,
+          "requirement": {
+           "public": "mandatory",
+           "restricted": "mandatory",
+           "non-public": "mandatory"
+          },
+          "input": {
+           "label": "Column Datatype",
+           "tooltip": "Specifies the expected datatype of the values in the column.",
+           "usageNote": "Should match the label of one of the CSVW types as defined in the Built-in datatypes from XML Schema.\nhttps://w3c.github.io/csvw/metadata/#datatypes\nExample : string, integer, boolean ...",
+           "placeholder": "Enter a datatype",
+           "type": "select",
+           "options": [
+            {
+             "label": "string",
+             "value": "string"
+            },
+            {
+             "label": "integer",
+             "value": "integer"
+            },
+            {
+             "label": "decimal",
+             "value": "decimal"
+            },
+            {
+             "label": "boolean",
+             "value": "boolean"
+            },
+            {
+             "label": "number",
+             "value": "number"
+            },
+            {
+             "label": "float",
+             "value": "float"
+            },
+            {
+             "label": "date",
+             "value": "date"
+            },
+            {
+             "label": "dateTime",
+             "value": "dateTime"
+            },
+            {
+             "label": "time",
+             "value": "time"
+            },
+            {
+             "label": "json",
+             "value": "json"
+            },
+            {
+             "label": "anyURI",
+             "value": "anyURI"
+            },
+            {
+             "label": "long",
+             "value": "long"
+            },
+            {
+             "label": "double",
+             "value": "double"
+            },
+            {
+             "label": "positiveInteger",
+             "value": "positiveInteger"
+            },
+            {
+             "label": "nonNegativeInteger",
+             "value": "nonNegativeInteger"
+            },
+            {
+             "label": "short",
+             "value": "short"
+            },
+            {
+             "label": "negativeInteger",
+             "value": "negativeInteger"
+            },
+            {
+             "label": "base64Binary",
+             "value": "base64Binary"
+            },
+            {
+             "label": "normalizedString",
+             "value": "normalizedString"
+            },
+            {
+             "label": "unsignedInt",
+             "value": "unsignedInt"
+            },
+            {
+             "label": "unsignedShort",
+             "value": "unsignedShort"
+            },
+            {
+             "label": "unsignedLong",
+             "value": "unsignedLong"
+            },
+            {
+             "label": "unsignedByte",
+             "value": "unsignedByte"
+            },
+            {
+             "label": "byte",
+             "value": "byte"
+            },
+            {
+             "label": "xml",
+             "value": "xml"
+            },
+            {
+             "label": "html",
+             "value": "html"
+            },
+            {
+             "label": "NMTOKEN",
+             "value": "NMTOKEN"
+            },
+            {
+             "label": "QName",
+             "value": "QName"
+            },
+            {
+             "label": "dayTimeDuration",
+             "value": "dayTimeDuration"
+            },
+            {
+             "label": "yearMonthDuration",
+             "value": "yearMonthDuration"
+            },
+            {
+             "label": "duration",
+             "value": "duration"
+            },
+            {
+             "label": "dateTimeStamp",
+             "value": "dateTimeStamp"
+            },
+            {
+             "label": "gDay",
+             "value": "gDay"
+            },
+            {
+             "label": "gMonth",
+             "value": "gMonth"
+            },
+            {
+             "label": "gMonthDay",
+             "value": "gMonthDay"
+            },
+            {
+             "label": "gYear",
+             "value": "gYear"
+            },
+            {
+             "label": "gYearMonth",
+             "value": "gYearMonth"
+            },
+            {
+             "label": "nonPositiveInteger",
+             "value": "nonPositiveInteger"
+            },
+            {
+             "label": "hexBinary",
+             "value": "hexBinary"
+            },
+            {
+             "label": "anyAtomicType",
+             "value": "anyAtomicType"
+            }
+           ]
+          }
+         },
+         {
+          "path": "csvw:propertyUrl",
+          "minCount": 0,
+          "maxCount": 1,
+          "nodeKind": "sh:IRI",
+          "requirement": {
+           "public": "optional",
+           "restricted": "optional",
+           "non-public": "optional"
+          },
+          "input": {
+           "label": "Column Property URL",
+           "tooltip": "A URI  template used to define the RDF predicate associated with the values in the column, relative to each row.",
+           "usageNote": "The propertyUrl may point to standard, controlled vocabularies, or ontologies that define the semantic meaning of the column.\nFor example:\ncsvw:propertyUrl <http://publications.europa.eu/resource/authority/country>\n\nFor advanced usage, refer to the official specification: https://www.w3.org/TR/tabular-metadata/#propertyurl",
+           "placeholder": "Enter a URL link",
+           "type": "url"
+          }
+         }
+        ]
+       }
+      ],
+      "source": "HealthDCAT-AP"
+     }
+    ],
+    "source": "HealthDCAT-AP"
+   }
+  ]
+ }
+}

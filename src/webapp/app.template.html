@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__PAGE_TITLE__</title>
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<style>
+/* Self-contained styles: no external library, no network access needed */
+:root {
+  --navy:#1F3A5F; --blue:#2E75B6; --red:#B23B3B; --grey:#7F8C9B; --green:#0F5132; --green-bg:#D4EDDA; --red-bg:#F8D7DA;
+  --line:#CBD3DC; --soft:#F3F6F9; --ink:#1d2733; --muted:#55606E;
+  --ui-font-family:Arial, Helvetica, sans-serif; --ui-font-size:100%;
+  --ui-color:var(--ink); --ui-muted-color:var(--muted); --ui-muted-border-color:var(--line);
+  --ui-background-color:#E9EEF3;
+  --ui-primary:#1F3A5F; --ui-primary-background:#1F3A5F; --ui-primary-border:#1F3A5F; --ui-primary-underline:rgba(31,58,95,.5);
+  --ui-primary-hover:#27507f; --ui-primary-hover-background:#27507f; --ui-primary-hover-border:#27507f; --ui-primary-hover-underline:#27507f;
+  --ui-primary-focus:rgba(46,117,182,.35); --ui-primary-inverse:#fff;
+  --ui-form-element-focus-color:rgba(46,117,182,.35); --ui-form-element-active-border-color:#2E75B6;
+  --ui-form-element-border-color:#9AA7B4; --ui-form-element-invalid-border-color:#B23B3B; --ui-form-element-invalid-focus-color:rgba(178,59,59,.3);
+  --ui-form-element-spacing-vertical:.55rem; --ui-form-element-spacing-horizontal:.8rem;
+  --ui-border-radius:.4rem;
+  --ui-block-spacing-vertical:1.4rem; --ui-block-spacing-horizontal:1.75rem;
+  --ui-card-box-shadow:0 1px 3px rgba(20,32,46,.12);
+}
+:root { --ui-line-height:1.5; --ui-border-width:1px; --ui-outline-width:3px; --ui-form-element-background-color:#fff; --ui-card-sectioning-background-color:#F3F6F9; --ui-card-background-color:#fff; }
+*, *::before, *::after { box-sizing:border-box; }
+html { font-size:100%; line-height:var(--ui-line-height); -webkit-text-size-adjust:100%; }
+body { margin:0; min-height:100vh; font-family:var(--ui-font-family); color:var(--ui-color); background:var(--ui-background-color); }
+main, header, footer, article, section { display:block; }
+h1, h2, h3, h4, h5, h6, p, hgroup { margin:0 0 1rem; font-weight:400; line-height:1.25; }
+h1 { font-size:2rem; } h2 { font-size:1.5rem; } h3 { font-size:1.25rem; }
+a { color:var(--ui-primary); }
+code { padding:.1rem .3rem; border-radius:.25rem; background:#EEF2F6; font-size:.875em; }
+table { border-collapse:collapse; border-spacing:0; }
+td { padding:.35rem .5rem; text-align:left; }
+fieldset { margin:0; padding:0; border:0; }
+legend { display:table; max-width:100%; padding:0; }
+label { display:block; }
+input, select, textarea, button { font-family:inherit; font-size:1rem; line-height:var(--ui-line-height); letter-spacing:inherit; }
+input:not([type=checkbox]):not([type=radio]), select, textarea { display:block; width:100%; padding:var(--ui-form-element-spacing-vertical) var(--ui-form-element-spacing-horizontal);
+  color:var(--ui-color); background:var(--ui-form-element-background-color); border:var(--ui-border-width) solid var(--ui-form-element-border-color); border-radius:var(--ui-border-radius); }
+input:not([type=checkbox]):not([type=radio]):focus, select:focus, textarea:focus { outline:none; border-color:var(--ui-form-element-active-border-color); box-shadow:0 0 0 var(--ui-outline-width) var(--ui-form-element-focus-color); }
+input::placeholder, textarea::placeholder { color:#7d8794; opacity:1; }
+input:disabled, select:disabled, textarea:disabled { opacity:.6; cursor:not-allowed; }
+[aria-invalid=true] { border-color:var(--ui-form-element-invalid-border-color) !important; }
+[aria-invalid=true]:focus { box-shadow:0 0 0 var(--ui-outline-width) var(--ui-form-element-invalid-focus-color) !important; }
+input[type=checkbox], input[type=radio] { width:1.1rem; height:1.1rem; accent-color:var(--ui-primary); }
+select { appearance:none; padding-right:2.2rem; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8' fill='none' stroke='%231F3A5F' stroke-width='2'%3E%3Cpath d='m1 1 6 6 6-6'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right .8rem center; }
+button, [type=button] { --ui-background-color:var(--ui-primary-background); --ui-color:var(--ui-primary-inverse); --ui-border-color:var(--ui-primary-border);
+  display:inline-block; cursor:pointer; text-align:center; padding:var(--ui-form-element-spacing-vertical) var(--ui-form-element-spacing-horizontal);
+  color:var(--ui-color); background-color:var(--ui-background-color); border:var(--ui-border-width) solid var(--ui-border-color); border-radius:var(--ui-border-radius); }
+button:is(:hover,:active,:focus) { --ui-background-color:var(--ui-primary-hover-background); --ui-border-color:var(--ui-primary-hover-border); }
+button:focus-visible { outline:none; box-shadow:0 0 0 var(--ui-outline-width) var(--ui-primary-focus); }
+button.outline { --ui-background-color:transparent; --ui-color:var(--ui-primary); --ui-border-color:var(--ui-primary); }
+button.outline:is(:hover,:active,:focus) { --ui-background-color:transparent; --ui-color:var(--ui-primary-hover); --ui-border-color:var(--ui-primary-hover); }
+button:disabled { opacity:.5; cursor:not-allowed; pointer-events:none; }
+article { margin:0 0 var(--ui-block-spacing-vertical); padding:var(--ui-block-spacing-vertical) var(--ui-block-spacing-horizontal); border-radius:var(--ui-border-radius);
+  background:var(--ui-card-background-color); box-shadow:var(--ui-card-box-shadow); }
+article > header { margin:calc(var(--ui-block-spacing-vertical) * -1) calc(var(--ui-block-spacing-horizontal) * -1) var(--ui-block-spacing-vertical);
+  padding:calc(var(--ui-block-spacing-vertical) * .66) var(--ui-block-spacing-horizontal); border-bottom:var(--ui-border-width) solid var(--ui-muted-border-color);
+  border-radius:var(--ui-border-radius) var(--ui-border-radius) 0 0; background:var(--ui-card-sectioning-background-color); }
+dialog { position:fixed; inset:0; z-index:999; display:flex; align-items:center; justify-content:center; width:100%; height:100%; max-width:none; max-height:none; margin:0; padding:0; border:0; background:rgba(29,39,51,.55); }
+dialog:not([open]) { display:none; }
+dialog > article { width:100%; max-height:calc(100vh - 2rem); margin:1rem; overflow:auto; }
+dialog > article > header button[aria-label=Close] { float:right; width:1.6rem; height:1.6rem; margin:0 0 0 1rem; padding:0; --ui-background-color:transparent; --ui-color:var(--ui-muted-color); --ui-border-color:transparent; line-height:1; }
+dialog > article > header button[aria-label=Close]::before { content:"\00d7"; font-size:1.6rem; }
+dialog > article > header button[aria-label=Close]:is(:hover,:focus) { --ui-background-color:rgba(31,58,95,.12); --ui-color:var(--ui-primary); }
+.modal-is-open { overflow:hidden; }
+[hidden] { display:none !important; }
+code, .mono { font-family:"Courier New", Courier, monospace; }
+.container { width:100%; padding-inline:2rem; }       /* full width, left aligned, the same in both views */
+button, [type=button] { margin:0; width:auto; }
+
+/* page frame */
+header.top { background:var(--navy); padding:.55rem 0; }
+header.top hgroup { margin:0; display:flex; align-items:baseline; gap:.9rem; flex-wrap:wrap; }
+header.top h1 { margin:0; font-size:1.2rem; font-weight:400; color:#fff; }
+header.top p { margin:0; font-size:.8rem; color:rgba(255,255,255,.8); }
+.bar { position:sticky; top:0; z-index:50; background:#fff; border-bottom:1px solid var(--line); padding:.6rem 0; }
+.bar .container { display:flex; gap:.75rem; align-items:center; flex-wrap:wrap; }
+.bar .summary { margin-right:auto; color:var(--muted); }
+.bar .summary b { color:var(--ink); font-weight:400; }
+body > main.container { padding-block:2rem 3.5rem; }
+.bar button, .head button, .addrow button { padding:.4rem .9rem; font-size:.95rem; }
+button.outline.danger, button.outline.danger:is(:hover,:active,:focus) { --ui-color:var(--red); --ui-border-color:var(--red); }
+button.outline.danger:is(:hover,:active,:focus) { --ui-background-color:#FBECEC; }
+.addrow { text-align:left; margin-top:.5rem; }
+.addrow button { font-size:1.1rem; padding:.85rem 1.8rem; }
+.empty-state { text-align:center; color:var(--muted); padding:2.5rem .6rem; }
+
+/* info box */
+.notice { --ui-card-background-color:#fff; border-left:5px solid var(--blue); margin-bottom:2rem; line-height:1.6; }
+.notice h2 { margin:0 0 .4rem; font-size:1.05rem; font-weight:400; color:var(--navy); }
+.notice ul { margin:.5rem 0 0 1.2rem; padding:0; }
+.notice li { margin-bottom:.4rem; }
+.tag { display:inline-block; font-size:.75rem; line-height:1.5; padding:0 .55rem; border-radius:1rem; color:#fff; vertical-align:middle; white-space:nowrap; }
+.tag.mandatory { background:var(--red); } .tag.recommended { background:var(--blue); } .tag.optional { background:var(--grey); }
+
+/* dataset cards: one muted tone each */
+.slot { margin-bottom:2.25rem; }
+.card { --tone:#F4F7FB; --tone-head:#E3EAF3; --tone-edge:#6F8FB5;
+  --ui-card-background-color:var(--tone); --ui-card-sectioning-background-color:var(--tone-head);
+  border-left:6px solid var(--tone-edge); margin-bottom:0; scroll-margin-top:var(--pin, 4.5rem); }
+.card.tone1 { --tone:#F5F8F2; --tone-head:#E5EDDC; --tone-edge:#8AA66B; }
+.card.tone2 { --tone:#FBF7F0; --tone-head:#F1E8D7; --tone-edge:#BE9A5B; }
+.card.tone3 { --tone:#F8F4F9; --tone-head:#ECE2EF; --tone-edge:#A180AD; }
+.card.tone4 { --tone:#F1F8F8; --tone-head:#DDEEEE; --tone-edge:#5FA3A3; }
+.card.tone5 { --tone:#FBF5F4; --tone-head:#F2E1DE; --tone-edge:#C27C71; }
+.card > .head { display:flex; gap:.75rem; align-items:center; flex-wrap:wrap; }
+.card > .head > * { margin:0; }
+.card.collapsed { padding-bottom:0; }
+.card.collapsed > .head { margin-bottom:0; border-bottom:none; cursor:pointer; }
+.card.collapsed > .head:hover { filter:brightness(.97); }
+.card.collapsed .body { display:none; }
+/* an open dataset is a panel as high as the window, pinned below the action bar while the page scrolls through its slot;
+   the page scroll moves the fields inside the panel (see layoutSlots / syncFromPage), afterwards the page moves on */
+.card:not(.collapsed) { display:flex; flex-direction:column; position:sticky; top:var(--pin, 4.5rem); max-height:calc(100vh - var(--pin, 4.5rem) - 1rem); }
+.card > .head { flex:none; }
+.card .body { flex:1 1 auto; min-height:0; display:flex; flex-direction:column; }
+.tabs { flex:none; }
+.panes { flex:1 1 auto; min-height:0; overflow-y:hidden; padding:.25rem .5rem 1rem 0; }   /* moved by the page scroll, see layoutSlots() */
+.card .num { font-size:1.15rem; color:var(--navy); white-space:nowrap; }
+.card .ttl { flex:1; min-width:11rem; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.badge { font-size:.8rem; padding:.15rem .65rem; border-radius:1rem; white-space:nowrap; }
+.badge.ok { background:var(--green-bg); color:var(--green); } .badge.bad { background:var(--red-bg); color:#842029; } .badge.empty { background:#E4E8ED; color:var(--muted); }
+
+/* section tabs */
+.tabs { display:flex; gap:.25rem; flex-wrap:wrap; border-bottom:2px solid var(--line); margin:0 0 1.75rem; }
+.tabs button[role=tab], .tabs button[role=tab]:is(:hover,:active,:focus) { --ui-background-color:transparent; --ui-color:var(--muted); --ui-border-color:transparent; --ui-box-shadow:none;
+  border-radius:6px 6px 0 0; border-bottom:3px solid transparent; margin:0 0 -2px; padding:.55rem .9rem; font-size:1rem; }
+.tabs button[role=tab]:is(:hover,:focus) { --ui-background-color:rgba(255,255,255,.6); --ui-color:var(--navy); }
+.tabs button[role=tab].active, .tabs button[role=tab].active:is(:hover,:active,:focus) { --ui-background-color:var(--tone-head); --ui-color:var(--navy); border-bottom-color:var(--navy); }
+.tabs .dot { display:inline-block; min-width:1.25rem; text-align:center; background:var(--red); color:#fff; border-radius:1rem; font-size:.75rem; padding:0 .4rem; margin-left:.4rem; }
+
+/* groups and fields */
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:1.9rem 2.25rem; }
+fieldset.group { border:1px solid var(--line); border-radius:8px; margin:0 0 2rem; padding:.6rem 1.75rem 1.9rem; background:#fff; min-width:0; }
+.group legend { width:auto; padding:0 .75rem; margin:0 0 .4rem; font-size:1rem; color:var(--navy); }
+.gnote { margin:.25rem 0 1.4rem; font-size:.85rem; color:var(--muted); }
+.field { min-width:0; }
+.field input:not([type=checkbox]), .field select, .field textarea { margin:0; }
+.field textarea { min-height:6.5rem; resize:vertical; }
+.field label { margin:0; }
+.lrow { display:flex; align-items:center; gap:.5rem; flex-wrap:wrap; margin-bottom:.4rem; }
+.lrow label { font-size:.95rem; }
+.lrow .tail { display:inline-flex; align-items:center; gap:.5rem; white-space:nowrap; }
+.field .prop { display:block; margin-bottom:.25rem; font-size:.72rem; color:#7a8794; font-family:"Courier New", monospace; }
+.field .hint { font-size:.82rem; color:var(--muted); margin:.25rem 0 .5rem; line-height:1.45; }
+.err { color:#842029; font-size:.82rem; margin-top:.4rem; }
+.field.invalid .chipbox { border-color:var(--red); background:#FFF7F7; }
+button.help, button.help:is(:hover,:active,:focus) { --ui-background-color:#fff; --ui-color:var(--blue); --ui-border-color:var(--blue); --ui-box-shadow:none;
+  width:1.5rem; height:1.5rem; padding:0; border-radius:50%; border-width:1.5px; font-size:.875rem; line-height:1; font-weight:700; flex:none; }
+button.help:is(:hover,:focus-visible) { --ui-background-color:var(--blue); --ui-color:#fff; }
+
+/* TABLE VIEW: one row per dataset, one column per field; the sheet scrolls in both directions, header rows and the first column stay fixed */
+#notice-table { padding:.7rem 1.2rem; margin-bottom:1rem; font-size:.92rem; }
+#notice-table p { margin:0; }
+.sheet { --hA:2.1rem; --hB:2.1rem; --c0:11.5rem; overflow:auto; background:#fff; border:1px solid var(--line); border-radius:6px; box-shadow:var(--ui-card-box-shadow); height:60vh; position:relative; }
+table.sheet-table { border-collapse:separate; border-spacing:0; table-layout:fixed; width:max-content; font-size:.92rem; }
+.sheet-table th, .sheet-table td { border-right:1px solid var(--line); border-bottom:1px solid var(--line); padding:0; vertical-align:top; text-align:left; font-weight:400; background:var(--cell, #fff); }
+.sheet-table thead th { position:sticky; z-index:5; background:var(--navy); color:#fff; padding:.35rem .6rem; border-color:rgba(255,255,255,.25); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sheet-table thead tr.rA th { top:0; height:var(--hA); font-size:.9rem; }
+.sheet-table thead tr.rB th { top:var(--hA); height:var(--hB); background:#27567F; font-size:.85rem; }
+.sheet-table thead tr.rC th { top:calc(var(--hA) + var(--hB)); background:#F3F6F9; color:var(--ink); white-space:normal; vertical-align:top; padding:.4rem .5rem; border-bottom:2px solid var(--navy); }
+.sheet-table thead tr.rA th.sec { text-align:left; }
+.sheet-table .corner { left:0; z-index:8 !important; }
+.sheet-table .rowhead { position:sticky; left:0; z-index:4; background:var(--cell-head, #E9EEF3); padding:.4rem .6rem; width:var(--c0); min-width:var(--c0); }
+.sheet-table thead th.corner { background:var(--navy); }
+.sheet-table thead tr.rC th.corner { background:#F3F6F9; }
+.rowhead .num { display:block; color:var(--navy); margin-bottom:.15rem; }
+.rowhead .ttl { display:block; color:var(--muted); font-size:.8rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; margin-bottom:.3rem; }
+.rowhead .acts { display:flex; gap:.3rem; margin-top:.4rem; }
+.rowhead .acts button { padding:.1rem .45rem; font-size:.78rem; }
+.fh { display:flex; align-items:flex-start; gap:.4rem; justify-content:space-between; }
+.fh .name { font-size:.88rem; line-height:1.25; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.fh .tail { display:flex; align-items:center; gap:.35rem; flex:none; }
+.pl { display:flex; align-items:center; gap:.4rem; min-width:0; }
+.field .pl { margin-bottom:.25rem; }
+.sheet-table th .pl { margin-top:.2rem; }
+.pl .prop { flex:0 1 auto; min-width:0; margin:0 !important; }
+.r9 { flex:none; font-family:Arial, Helvetica, sans-serif; font-size:.62rem; font-weight:700; letter-spacing:.03em; line-height:1; padding:.12rem .32rem; border-radius:3px; background:#E3EEF9; color:#1F4E79; border:1px solid #9CBFE3; cursor:help; }
+.sheet-table th .prop { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:.2rem; font-size:.68rem; color:#7a8794; font-family:"Courier New", monospace; font-weight:400; }
+.sheet-table .tag { font-size:.68rem; padding:0 .45rem; }
+.sheet-table td.cell { padding:.25rem; min-width:0; }
+.sheet-table td.cell input:not([type=checkbox]), .sheet-table td.cell select, .sheet-table td.cell textarea { margin:0; padding:.35rem .5rem; font-size:.9rem; border-color:#C7D0DA; }
+.sheet-table td.cell textarea { min-height:3.6rem; height:3.6rem; resize:vertical; }
+.sheet-table td.cell.need { background:#FDF1F1; }
+.sheet-table td.cell.invalid input, .sheet-table td.cell.invalid select, .sheet-table td.cell.invalid textarea, .sheet-table td.cell.invalid .chipbox { border-color:var(--red); }
+.cell .err { color:#842029; font-size:.75rem; margin-top:.2rem; }
+.cell .err:empty { display:none; }
+.cell .hint { display:none; }
+.cell .chipbox { padding:.15rem .3rem; }
+.cell .chip { font-size:.82rem; }
+.sheet-table .ms-panel { right:auto; width:22rem; max-width:80vw; }
+/* no colour per dataset in the table: all rows look alike */
+.sheet-table tbody.data tr { --cell:#fff; --cell-head:#EEF2F6; --edge:#9AA7B4; }
+.sheet-table tbody .rowhead { border-left:6px solid var(--edge); }
+.sheet-table tbody tr:last-child td { border-bottom-width:2px; }
+.sheet-table tr.exrow { --cell:#F6F6F0; --cell-head:#ECECE2; --edge:#9A9A8A; }
+.sheet-table tr.exrow .rowhead { border-left:6px dashed var(--edge); }
+.sheet-table tr.exrow td.excell { color:#5d6672; font-style:italic; font-size:.88rem; padding:.45rem .6rem; user-select:text; cursor:default; overflow-wrap:anywhere; }
+.sheet-table tr.exrow td.exhid { color:var(--muted); font-style:italic; padding:.5rem .75rem; }
+.sheet-table tr.exrow .exnote { display:block; color:var(--muted); font-size:.75rem; margin-bottom:.2rem; }
+.sheet-table tr.exrow.hidden .rowhead { padding-top:.3rem; padding-bottom:.3rem; }
+.sheet-table tbody.ex tr td, .sheet-table tbody.ex tr th { border-bottom:2px solid var(--line); }
+.sheet-table tr.addtr td { background:#fff; padding:.7rem .75rem; border-right:0; border-bottom:0 !important; }
+.sheet-table tr.addtr button { position:sticky; left:.75rem; }
+.sheet-table thead th button.fold { display:inline-flex; gap:.4rem; align-items:center; max-width:100%; margin:0; padding:0 .2rem; border:0; background:transparent !important; color:inherit !important; font:inherit; box-shadow:none !important; text-align:left; }
+.sheet-table thead th button.fold:hover { text-decoration:underline; }
+.sheet-table thead th button.fold .lbl { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.sheet-table thead th button.fold .arrow { flex:none; width:1rem; }
+.sheet-table thead th.folded { background:#4a6585; font-style:normal; }
+.sheet-table thead tr.rC th.folded { background:#E4E9EF; color:var(--muted); font-size:.82rem; }
+.sheet-table td.foldcell { padding:.5rem .6rem; color:var(--muted); font-size:.8rem; background:repeating-linear-gradient(135deg, var(--cell) 0 8px, rgba(255,255,255,.55) 8px 16px); }
+.sheet-table td.foldcell.need { background:#FDF1F1; color:#842029; } .sheet-table td.foldcell.invalid { color:#842029; }
+body.v-table .addrow { margin:.9rem 0 0; }
+.sheetpad { height:320px; }   /* room for the dropdown lists of the last row */
+
+
+/* one colour per section: band 1 = section, band 2 = group (slightly lighter), top edge of the field header */
+.sheet-table th.s0 { --sec:#1F3A5F; --sec2:#38567F; --tint:#E6ECF5; }
+.sheet-table th.s1 { --sec:#16706F; --sec2:#2E8A88; --tint:#E1F1F0; }
+.sheet-table th.s2 { --sec:#3F7A2A; --sec2:#5A9444; --tint:#E7F2E1; }
+.sheet-table th.s3 { --sec:#9A5F0E; --sec2:#B57A28; --tint:#F7EBDA; }
+.sheet-table th.s4 { --sec:#6A3F8E; --sec2:#855AA8; --tint:#EEE4F5; }
+.sheet-table th.s5 { --sec:#A23C3C; --sec2:#BC5656; --tint:#F7E3E3; }
+.sheet-table thead tr.rA th[class*=" s"], .sheet-table thead tr.rA th.folded { background:var(--sec); }
+.sheet-table thead tr.rB th[class*="s"]:not(.corner) { background:var(--sec2); }
+.sheet-table thead tr.rC th[class*="s"]:not(.corner) { background:var(--tint); border-top:4px solid var(--sec); }
+.sheet-table thead th.folded { filter:saturate(.8); }
+/* view switch in the page header, top right */
+header.top .container { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; }
+header.top .seg button, header.top .seg button:is(:hover,:active,:focus) { --ui-background-color:transparent; --ui-color:#fff; --ui-border-color:rgba(255,255,255,.75); }
+header.top .seg button:hover { --ui-background-color:rgba(255,255,255,.15); }
+header.top .seg button.on, header.top .seg button.on:is(:hover,:active,:focus) { --ui-background-color:#fff; --ui-color:var(--navy); --ui-border-color:#fff; }
+#b-help.on, #b-help.on:is(:hover,:active,:focus) { --ui-background-color:var(--navy); --ui-color:#fff; --ui-border-color:var(--navy); }
+/* Save menu (floppy icon, left of the toolbar) */
+details.export { position:relative; }
+details.export > summary { list-style:none; cursor:pointer; padding:.4rem .9rem; font-size:.95rem; color:#fff; background:var(--ui-primary-background); border:1px solid var(--ui-primary-border); border-radius:var(--ui-border-radius); user-select:none; }
+details.export > summary::-webkit-details-marker { display:none; }
+details.export > summary:hover, details.export[open] > summary { background:var(--ui-primary-hover-background); }
+details.export > summary:focus-visible { outline:none; box-shadow:0 0 0 var(--ui-outline-width) var(--ui-primary-focus); }
+details.export .menu { position:absolute; right:0; top:calc(100% + 4px); z-index:60; display:flex; flex-direction:column; gap:.4rem; width:18rem; max-width:90vw; padding:.5rem; background:#fff; border:1px solid var(--line); border-radius:var(--ui-border-radius); box-shadow:0 6px 18px rgba(0,0,0,.18); }
+details.export.save .menu { right:auto; left:0; }
+.ic { width:1.1em; height:1.1em; flex:none; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.ico { width:1.1em; height:1.1em; flex:none; }
+button.hasic { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; }
+details.export > summary { display:inline-flex; align-items:center; gap:.45rem; }
+details.export .menunote { margin:.1rem .2rem .1rem; font-size:.8rem; line-height:1.4; color:var(--muted); }
+details.export .menu button { width:100%; text-align:left; padding:.45rem .8rem; }
+/* view switch + per-view bits */
+.seg { display:inline-flex; }
+.seg button { border-radius:0; margin:0; padding:.4rem .9rem; font-size:.95rem; }
+.seg button:first-child { border-radius:var(--ui-border-radius) 0 0 var(--ui-border-radius); }
+.seg button:last-child { border-radius:0 var(--ui-border-radius) var(--ui-border-radius) 0; margin-left:-1px; }
+.seg button.on, .seg button.on:is(:hover,:active,:focus) { --ui-background-color:var(--navy); --ui-color:#fff; --ui-border-color:var(--navy); }
+.sheet-table button.help, .sheet-table button.help:is(:hover,:active,:focus) { width:1.4rem; height:1.4rem; font-size:.8rem; }
+
+/* chips + multi select */
+.chipbox { display:flex; flex-wrap:wrap; gap:.35rem; align-items:center; padding:.3rem .45rem; border:var(--ui-border-width) solid var(--ui-form-element-border-color);
+  border-radius:var(--ui-border-radius); background:var(--ui-form-element-background-color); }
+.chipbox:focus-within { border-color:var(--ui-form-element-active-border-color); box-shadow:0 0 0 var(--ui-outline-width) var(--ui-form-element-focus-color); }
+.chipbox input { flex:1; min-width:8rem; height:auto; margin:0 !important; padding:.3rem .25rem !important; border:none !important; box-shadow:none !important; background:transparent !important; }
+.chip { display:inline-flex; align-items:center; gap:.3rem; background:#E1ECF7; border-radius:1rem; padding:.1rem .25rem .1rem .7rem; font-size:.9rem; max-width:100%; }
+.chip span { overflow-wrap:anywhere; }
+.chip button, .chip button:is(:hover,:active,:focus) { --ui-background-color:transparent; --ui-color:var(--navy); --ui-border-color:transparent; --ui-box-shadow:none;
+  padding:0 .4rem; font-size:1rem; line-height:1.2; border:none; border-radius:50%; }
+.chip button:hover { --ui-background-color:rgba(31,58,95,.15); }
+.ms { position:relative; }
+.ms-panel { position:absolute; left:0; right:0; top:100%; z-index:40; background:#fff; border:1px solid var(--ui-form-element-border-color); border-radius:var(--ui-border-radius); max-height:280px; overflow:auto; box-shadow:0 6px 18px rgba(0,0,0,.18); margin-top:2px; }
+.ms-opt { display:flex; gap:.5rem; align-items:flex-start; margin:0; padding:.4rem .7rem; font-size:.92rem; cursor:pointer; }
+.ms-opt:hover { background:var(--soft); }
+.ms-opt input { margin:.15rem 0 0; flex:none; }
+.ms-none { padding:.5rem .8rem; color:var(--muted); font-size:.88rem; }
+
+/* help popup = native <dialog> */
+dialog > article { --ui-card-background-color:#fff; --ui-card-sectioning-background-color:#F3F6F9; max-width:42rem; }
+dialog > article > header h3 { margin:0; font-size:1.2rem; font-weight:400; color:var(--navy); }
+dialog h6 { margin:1rem 0 .2rem; font-size:.78rem; font-weight:400; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+dialog p { margin:0; white-space:pre-line; font-size:.95rem; }
+dialog code { font-size:.82rem; overflow-wrap:anywhere; }
+dialog table { width:auto; margin:0; font-size:.9rem; }
+dialog td { padding:.15rem 1.2rem .15rem 0; border:none; background:transparent; }
+
+/* footer */
+body > footer#foot { background:var(--navy); color:#fff; font-size:.9rem; line-height:1.6; padding:1.75rem 2rem 2rem; }
+footer .cite { margin-top:.6rem; padding-top:.75rem; border-top:1px solid rgba(255,255,255,.3); max-width:56rem; }
+footer .cite a { color:#BBD9F7; }
+footer .ver { margin-top:.6rem; font-size:.8rem; opacity:.9; }
+footer .ver a { color:#BBD9F7; }
+@media print { .bar, .head button, .addrow, .acts { display:none; } .sheet { height:auto; overflow:visible; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="container"><hgroup><h1 id="h-title"></h1><p id="h-sub"></p></hgroup>
+  <div class="seg" role="group" aria-label="View"><button type="button" id="v-table" class="outline" title="One row per dataset, one column per field">Table view</button><button type="button" id="v-cards" class="outline" title="One form per dataset">Form view</button></div>
+  </div>
+</header>
+<div class="bar" role="toolbar" aria-label="Actions">
+  <div class="container">
+    <details class="export save" id="save"><summary title="Save your work as a JSON file"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 3h11.2L21 7.8V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1 2v5h10V5H6zm6 8.2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg><span>Save</span></summary>
+      <div class="menu"><button type="button" id="b-json">Download as JSON</button>
+        <p class="menunote">To work on the form later, download the JSON version. You can import that JSON later to start where you left off. If you close the browser without saving the JSON, your work may be lost.</p></div></details>
+    <details class="export save" id="open"><summary title="Open a JSON file saved earlier"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Open</span></summary>
+      <div class="menu"><button type="button" id="b-import">Import JSON</button><input type="file" id="f-import" accept=".json,application/json" hidden>
+        <p class="menunote">Continue where you left off: choose a JSON file that you saved earlier with <b>Save &gt; Download as JSON</b>. Its datasets are added after the ones already in the form; nothing that is already there is changed. Excel files cannot be opened.</p></div></details>
+    <div class="summary" id="summary" aria-live="polite"></div>
+    <button type="button" id="b-help" class="outline" aria-expanded="false" aria-controls="notice notice-table" title="Show or hide the instructions">Help</button>
+    <button type="button" id="b-collapse" class="outline">Collapse all</button>
+    <div class="seg" id="foldseg" role="group" aria-label="Columns"><button type="button" id="b-fold" class="outline" title="Fold every section into one narrow column">Fold all columns</button><button type="button" id="b-unfold" class="outline" title="Show all columns">Show all columns</button></div>
+    <button type="button" id="b-clear" class="outline danger">Clear all</button>
+    <details class="export" id="export"><summary title="Export all datasets to an Excel file (.xlsx)"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="3" fill="#1D7A46"/><path d="M7.2 7h2.3l2.5 3.7L14.5 7h2.3l-3.6 5 3.8 5h-2.3L12 13.3 9.4 17H7.1l3.7-5z" fill="#fff"/></svg><span>Export</span></summary>
+      <div class="menu"><button type="button" id="b-download">Export as Excel</button>
+        <p class="menunote">The Excel file cannot be imported into this form again. To return to where you left off, use <b>Save &gt; Download as JSON</b> instead.</p></div></details>
+  </div>
+</div>
+<main class="container">
+    <article class="notice" id="notice-table">
+    <p><b>One row per dataset, one column per field</b> &ndash; scroll sideways for more fields; the headers and the dataset name stay in view. Cells shaded red are <span class="tag mandatory">Mandatory</span> fields that are still empty; <span class="tag recommended">Recommended</span> and <span class="tag optional">Optional</span> improve quality. Click a section or group name in the header to fold its columns into one narrow column (and again to unfold); <b>?</b> in a column header gives help. A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (only its presence was checked). The grey <b>Example</b> row shows a fictitious dataset; it is read-only, is not exported, and can be hidden. <b>Your entries stay on this computer</b> (saved in this browser, never sent anywhere) &ndash; use Export (Excel) or Save (JSON) to keep or share them. Do not enter personal data of patients.</p>
+  </article>
+  <article class="notice" id="notice">
+    <h2>How this form works</h2>
+    <ul>
+      <li>Describe <b>one dataset per box</b>. Use <b>+ Add another dataset</b> for as many as you need. Only <b>one dataset is open at a time</b> (the active one); click the header of another dataset to open it.</li>
+      <li>Fields marked <span class="tag mandatory">Mandatory</span> are needed for a complete record; <span class="tag recommended">Recommended</span> and <span class="tag optional">Optional</span> improve quality. A box shows <i>Complete</i> once all mandatory fields are filled in.</li>
+      <li><b>Your entries stay on this computer.</b> They are saved automatically in this browser and are never sent anywhere. Click <b>Export</b> (Excel) or <b>Save</b> (JSON) to keep or share them &ndash; please do this regularly, because clearing the browser data deletes the saved entries.</li>
+      <li>A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (only its presence was checked, not the requirement level).</li>
+      <li>Do not enter personal data of patients &ndash; only descriptive metadata about the dataset.</li>
+    </ul>
+  </article>
+  <div id="list"></div>
+  <div class="sheet" id="sheet" tabindex="-1"><div id="tbl"></div></div>
+  <div class="addrow"><button type="button" id="b-add">Add another dataset</button></div>
+</main>
+<footer id="foot"></footer>
+
+<script>/*__EXCELJS__*/</script>
+<script>
+"use strict";
+const MODEL = /*__MODEL__*/null;
+const BUILD = "__BUILD__";
+const R9 = new Set((MODEL.release9 && MODEL.release9.keys) || []);
+// property line: the property key plus, when the property is defined in HealthDCAT-AP Release 9, a small marker
+function propLine(c, withTitle){
+  const shown = c.key.replace(/>/g, " › ");
+  const line = el("span", { class:"pl" }, el("span", { class:"prop", text:shown, title:withTitle ? shown : null }));
+  if (R9.has(c.key)) line.append(el("span", { class:"r9", text:"R9", title:"Property defined in " + MODEL.release9.release + " (" + MODEL.release9.status + "). Only the presence of the property was checked, not its requirement level." }));
+  return line;
+}
+const COLS = MODEL.columns;
+const BYKEY = Object.fromEntries(COLS.map(c => [c.key, c]));
+const STORE_KEY = "ehds-dataset-form-" + MODEL.variant + "-v1";
+const NAME_OF = {};            // vocab name -> defined name used in the Excel export
+Object.keys(MODEL.vocabs).forEach(n => NAME_OF[n] = "L_" + n.replace(/-/g, "_"));
+const LEVEL = { mandatory:"Mandatory", recommended:"Recommended", optional:"Optional" };
+
+/* ------------------------------------------------------------------ helpers */
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  if (attrs) for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (v === true) e.setAttribute(k, ""); else if (v !== false && v != null) e.setAttribute(k, v);
+  }
+  for (const k of kids) if (k != null) e.append(k);
+  return e;
+}
+const uid = () => "d" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+const isMulti = c => c.ui === "multiselect" || c.ui === "tags";
+const isEmpty = v => Array.isArray(v) ? v.length === 0 : (v == null || String(v).trim() === "");
+const emptyValue = c => isMulti(c) ? [] : "";
+
+/* ------------------------------------------------------------------ icons (inline SVG, no external files) */
+const SVG = d => '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + d + '</svg>';
+const ICONS = {
+  help:     SVG('<circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1.1.9-1.1 1.7"/><path d="M12 17h.01"/>'),
+  collapse: SVG('<path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/>'),
+  fold:     SVG('<path d="M3 12h7M7 8l3 4-3 4M21 12h-7M17 8l-3 4 3 4"/>'),
+  unfold:   SVG('<path d="M10 12H3M6 8l-3 4 3 4M14 12h7M18 8l3 4-3 4"/>'),
+  trash:    SVG('<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/>'),
+  upload:   SVG('<path d="M12 15V3M7 8l5-5 5 5M4 20h16"/>'),
+  file:     SVG('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/>'),
+  plus:     SVG('<path d="M12 5v14M5 12h14"/>'),
+  copy:     SVG('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/>'),
+  eye:      SVG('<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'),
+  eyeoff:   SVG('<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/>'),
+  open:     SVG('<path d="M6 9l6 6 6-6"/>'),
+  close:    SVG('<path d="M6 15l6-6 6 6"/>'),
+  table:    SVG('<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/>'),
+  form:     SVG('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>'),
+  excel:    '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="3" fill="#1D7A46"/><path d="M7.2 7h2.3l2.5 3.7L14.5 7h2.3l-3.6 5 3.8 5h-2.3L12 13.3 9.4 17H7.1l3.7-5z" fill="#fff"/></svg>',
+};
+function icon(name) { const t = document.createElement("template"); t.innerHTML = ICONS[name]; return t.content.firstChild; }
+/* a button with icon + label; the label sits in span.lbl so that it can be changed later without losing the icon */
+function ibtn(name, label, attrs) { return el("button", Object.assign({ type:"button" }, attrs, { class:((attrs && attrs.class) || "") + " hasic" }), icon(name), el("span", { class:"lbl", text:label })); }
+function decorate(id, name) { const b = document.getElementById(id); if (!b || b.querySelector(".ic, .ico")) return; const t = b.textContent.trim(); b.textContent = ""; b.append(icon(name), el("span", { class:"lbl", text:t })); b.classList.add("hasic"); }
+
+/* ------------------------------------------------------------------ validation (mirrors the Excel template) */
+function validateValue(c, v) {
+  const one = s => {
+    s = String(s).trim();
+    if (!s) return "";
+    switch (c.ui) {
+      case "int": return /^\d+$/.test(s) ? "" : "Whole number, 0 or greater.";
+      case "decimal": return /^\d+([.,]\d+)?$/.test(s) ? "" : "Number, 0 or greater.";
+      case "url": case "tags": if (c.kind === "url") return /^https?:\/\/\S+$/i.test(s) ? "" : "Web address starting with http:// or https://."; return "";
+      case "email": return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s) ? "" : "This does not look like an email address.";
+      case "duration": return /^P(?=\d|T\d)(\d+Y)?(\d+M)?(\d+W)?(\d+D)?(T(\d+H)?(\d+M)?(\d+(\.\d+)?S)?)?$/.test(s) ? "" : "ISO 8601 duration, e.g. P1D, P1M, P1Y.";
+      case "date": return /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(Date.parse(s)) ? "" : "Date as YYYY-MM-DD.";
+    }
+    return "";
+  };
+  if (Array.isArray(v)) { for (const s of v) { const m = one(s); if (m) return m + ' ("' + s + '")'; } return ""; }
+  return one(v);
+}
+
+function missingFields(ds) {
+  const out = [];
+  for (const c of COLS) {
+    if (c.level === "mandatory" && !c.anyof && isEmpty(ds.values[c.key])) out.push(c);
+  }
+  const any = COLS.filter(c => c.anyof);
+  if (any.length && any.every(c => isEmpty(ds.values[c.key]))) out.push({ key:"__anyof", label:any.map(c => c.label).join(" or "), section:any[0].section });
+  return out;
+}
+function issues(ds) {
+  const out = [];
+  for (const c of COLS) { const v = ds.values[c.key]; if (!isEmpty(v)) { const m = validateValue(c, v); if (m) out.push({ c, m }); } }
+  const idc = COLS.find(c => c.key === "dct:identifier");
+  if (idc) {
+    const v = String(ds.values[idc.key] || "").trim().toLowerCase();
+    if (v && datasets.some(o => o !== ds && String(o.values[idc.key] || "").trim().toLowerCase() === v)) out.push({ c:idc, m:"This identifier is already used by another dataset." });
+  }
+  return out;
+}
+const hasAnyValue = ds => COLS.some(c => !isEmpty(ds.values[c.key]));
+
+/* ------------------------------------------------------------------ state + persistence */
+let datasets = [];
+let saveTimer = null;
+function newDataset(values) {
+  const v = {}; COLS.forEach(c => v[c.key] = emptyValue(c));
+  return { uid: uid(), open: true, tab: 0, values: Object.assign(v, values || {}) };
+}
+function save() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify({ v:1, savedAt:new Date().toISOString(), active:(datasets.find(d => d.open) || {}).uid || null, datasets: datasets.map(d => ({ uid:d.uid, values:d.values })) })); }
+    catch (e) { console.warn("autosave failed", e); }
+  }, 250);
+}
+function load() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY) || localStorage.getItem("ehds-dataset-table-" + MODEL.variant + "-v1"); if (!raw) return [];
+    const data = JSON.parse(raw);
+    const list = (data.datasets || []).map(d => {
+      const ds = newDataset(); ds.uid = d.uid || ds.uid; ds.open = false;   // the active one is re-opened below
+      for (const c of COLS) {
+        let v = d.values && d.values[c.key]; if (v == null) continue;
+        if (isMulti(c)) { v = (Array.isArray(v) ? v : [v]).map(String); if (c.ui === "multiselect") { const ok = new Set(MODEL.vocabs[c.vocab].entries.map(e => e[0])); v = v.filter(x => ok.has(x)); } }
+        else { v = String(Array.isArray(v) ? v.join("; ") : v); if (c.ui === "select" && !MODEL.vocabs[c.vocab].entries.some(e => e[0] === v)) v = ""; }
+        ds.values[c.key] = v;
+      }
+      return ds;
+    });
+    // one dataset is open at a time: the one that was active when saved (the first one for older saves)
+    const act = "active" in data ? list.find(d => d.uid === data.active) : list[0];
+    if (act) act.open = true;
+    return list;
+  } catch (e) { console.warn("could not restore saved entries", e); return []; }
+}
+
+/* ------------------------------------------------------------------ field widgets */
+function makeInput(c, ds, onChange) {
+  const ph = c.example ? "e.g. " + c.example : "";
+  const get = () => ds.values[c.key];
+  const set = v => { ds.values[c.key] = v; if (c.key === "dct:identifier") refreshAll(); else onChange(); };
+  const id = ds.uid + "-" + c.key.replace(/[^a-z0-9]/gi, "_");
+  switch (c.ui) {
+    case "textarea": { const t = el("textarea", { id, placeholder:ph, rows:3, oninput:e => set(e.target.value) }); t.value = get(); return t; }
+    case "select": case "bool": {
+      const opts = c.ui === "bool" ? ["Yes", "No"] : MODEL.vocabs[c.vocab].entries.map(e => e[0]);
+      const s = el("select", { id, onchange:e => set(e.target.value) }, el("option", { value:"", text:"– select –" }));
+      opts.forEach(o => s.append(el("option", { value:o, text:o })));
+      s.value = get(); return s;
+    }
+    case "multiselect": return multiSelect(c, ds, id, set);
+    case "tags": return tagsInput(c, ds, id, set, ph);
+    default: {
+      const type = c.ui === "date" ? "date" : "text";
+      const inp = el("input", { id, type, placeholder:c.ui === "date" ? "" : ph, oninput:e => set(e.target.value), inputmode:(c.ui === "int" || c.ui === "decimal") ? "numeric" : null, autocomplete:"off" });
+      inp.value = get(); return inp;
+    }
+  }
+}
+function chipEl(text, onRemove) {
+  return el("span", { class:"chip" }, el("span", { text }), el("button", { type:"button", "aria-label":"Remove " + text, text:"×", onclick:onRemove }));
+}
+function multiSelect(c, ds, id, set) {
+  const all = MODEL.vocabs[c.vocab].entries.map(e => e[0]);
+  const wrap = el("div", { class:"ms" });
+  const box = el("div", { class:"chipbox" });
+  const input = el("input", { id, type:"text", placeholder:"Search and tick one or more…", autocomplete:"off", role:"combobox", "aria-expanded":"false" });
+  const panel = el("div", { class:"ms-panel", hidden:true });
+  const sel = () => ds.values[c.key];
+  const toggle = v => { const a = sel().slice(); const i = a.indexOf(v); if (i >= 0) a.splice(i, 1); else a.push(v); set(a); input.value = ""; renderChips(); renderList(); };   // the search text is cleared once an option is chosen
+  function renderChips() {
+    box.replaceChildren(...sel().map(v => chipEl(v, () => { toggle(v); input.focus(); })), input);
+  }
+  function renderList() {
+    const q = input.value.trim().toLowerCase(), chosen = new Set(sel());
+    const hits = all.filter(v => v.toLowerCase().includes(q));
+    panel.replaceChildren(...(hits.length ? hits.map(v => {
+      const cb = el("input", { type:"checkbox", onchange:() => toggle(v) }); cb.checked = chosen.has(v);
+      return el("label", { class:"ms-opt" }, cb, el("span", { text:v }));
+    }) : [el("div", { class:"ms-none", text:"No match" })]));
+  }
+  const open = () => { panel.hidden = false; input.setAttribute("aria-expanded", "true"); renderList(); };
+  const close = () => { panel.hidden = true; input.setAttribute("aria-expanded", "false"); input.value = ""; };
+  input.addEventListener("focus", open); input.addEventListener("input", renderList);
+  input.addEventListener("keydown", e => { if (e.key === "Escape") { close(); input.blur(); } if (e.key === "Backspace" && !input.value && sel().length) toggle(sel()[sel().length - 1]); });
+  document.addEventListener("mousedown", e => { if (!wrap.contains(e.target) && !panel.hidden) close(); });
+  box.addEventListener("click", () => input.focus());
+  wrap.append(box, panel); renderChips(); return wrap;
+}
+function tagsInput(c, ds, id, set, ph) {
+  const sug = c.suggestions || null;
+  const wrap = el("div", { class:"ms" });
+  const box = el("div", { class:"chipbox" });
+  const input = el("input", { id, type:"text", placeholder:sug ? "Search or type…" : (ph || "Type a value"), autocomplete:"off" });
+  const panel = el("div", { class:"ms-panel", hidden:true });
+  const vals = () => ds.values[c.key];
+  const add = parts => { const a = vals().slice(); parts.forEach(p => { if (!a.includes(p)) a.push(p); }); set(a); render(); };
+  const commit = () => {
+    const parts = input.value.split(/[;\n]/).map(s => s.trim()).filter(Boolean);
+    if (!parts.length) return;
+    input.value = ""; add(parts); if (sug) renderList();
+  };
+  function render() { box.replaceChildren(...vals().map(v => chipEl(v, () => { set(vals().filter(x => x !== v)); render(); if (sug) renderList(); })), input); }
+  function renderList() {
+    const q = input.value.trim().toLowerCase(), chosen = new Set(vals());
+    const hits = sug.filter(x => (x.value + " " + x.label).toLowerCase().includes(q));
+    const rows = hits.map(x => {
+      const cb = el("input", { type:"checkbox", onchange:() => { const a = vals().slice(), i = a.indexOf(x.value); if (i >= 0) a.splice(i, 1); else a.push(x.value); set(a); input.value = ""; render(); renderList(); } });   // the search text is cleared once an option is chosen
+      cb.checked = chosen.has(x.value);
+      return el("label", { class:"ms-opt" }, cb, el("span", null, el("b", { text:x.value }), x.label === x.value ? "" : " – " + x.label));
+    });
+    if (q && !hits.some(x => x.value.toLowerCase() === q)) rows.push(el("div", { class:"ms-none", text:"Press Enter to add “" + input.value.trim() + "” as free text" }));
+    panel.replaceChildren(...rows);
+  }
+  const open = () => { if (!sug) return; panel.hidden = false; renderList(); };
+  const close = () => { panel.hidden = true; };
+  input.addEventListener("focus", open);
+  input.addEventListener("input", () => { if (sug) renderList(); });
+  input.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === ";") { e.preventDefault(); commit(); }
+    if (e.key === "Escape" && sug) { close(); input.blur(); }
+    if (e.key === "Backspace" && !input.value && vals().length) { set(vals().slice(0, -1)); render(); input.focus(); if (sug) renderList(); }
+  });
+  input.addEventListener("blur", () => { if (!sug || panel.hidden || !panel.matches(":hover")) commit(); });
+  input.addEventListener("paste", () => setTimeout(commit, 0));
+  box.addEventListener("click", () => input.focus());
+  if (sug) { panel.addEventListener("mousedown", e => { if (e.target.tagName !== "INPUT") e.preventDefault(); }); document.addEventListener("mousedown", e => { if (!wrap.contains(e.target) && !panel.hidden) close(); }); }
+  wrap.append(box); if (sug) wrap.append(panel); wrap.append(el("div", { class:"hint", text:sug ? "Tick suggestions, or type your own and press Enter. Several values are allowed." : "Press Enter after each value. Several values are allowed." })); render(); return wrap;
+}
+
+/* ------------------------------------------------------------------ cards */
+const listEl = document.getElementById("list");
+function renderCards() {
+  listEl.replaceChildren();
+  if (!datasets.length) listEl.append(el("div", { class:"empty-state", text:"No datasets yet. Click “Add another dataset” to start." }));
+  if (sizeObserver) sizeObserver.disconnect();
+  datasets.forEach((ds, i) => listEl.append(el("div", { class:"slot" }, buildCard(ds, i))));
+  updateSummary(); layoutSlots();
+}
+function buildCard(ds, index) {
+  const card = el("article", { class:"card tone" + (index % 6) + (ds.open ? "" : " collapsed"), id:"card-" + ds.uid });
+  const num = el("span", { class:"num" });
+  const ttl = el("span", { class:"ttl" });
+  const badge = el("span", { class:"badge" });
+  const head = el("header", { class:"head" }, num, ttl, badge,
+    ibtn(ds.open ? "close" : "open", ds.open ? "Collapse" : "Expand", { class:"outline", onclick:() => ds.open ? collapse(ds) : activate(ds) }),
+    ibtn("copy", "Duplicate", { class:"outline", title:"Copy all values into a new dataset (the identifier is left empty)", onclick:() => duplicate(ds) }),
+    ibtn("trash", "Remove", { class:"outline danger", onclick:() => remove(ds) }));
+  head.title = ds.open ? "" : "Click to open this dataset";
+  head.addEventListener("click", e => { if (!ds.open && !e.target.closest("button")) activate(ds); });
+  const tabs = el("div", { class:"tabs", role:"tablist" });
+  const body = el("div", { class:"body" }, tabs);
+  const panes = MODEL.sections.map((name, si) => {
+    const pane = el("div", { role:"tabpanel", hidden:si !== ds.tab });
+    MODEL.groups.filter(g => g.section === si).forEach(g => {
+      const grid = el("div", { class:"grid" });
+      g.keys.forEach(k => grid.append(buildField(BYKEY[k], ds, refresh)));
+      pane.append(el("fieldset", { class:"group" }, el("legend", { text:g.title }), g.note ? el("p", { class:"gnote", text:g.note }) : null, grid));
+    });
+    return pane;
+  });
+  const tabBtns = MODEL.sections.map((name, si) => {
+    const b = el("button", { type:"button", role:"tab", class:si === ds.tab ? "active" : "", onclick:() => { ds.tab = si; panes.forEach((p, k) => p.hidden = k !== si); tabBtns.forEach((t, k) => t.classList.toggle("active", k === si)); layoutSlots(); const sl = card.closest(".slot"), d = pinTop() - sl.getBoundingClientRect().top; if (d > 0) window.scrollBy({ top:-d, behavior:"instant" }); setInner(scroller, 0); } });
+    b.append(el("span", { text:name }), el("span", { class:"dot", hidden:true }));
+    return b;
+  });
+  const scroller = el("div", { class:"panes" }, ...panes);
+  scroller.addEventListener("scroll", () => onInnerScroll(scroller), { passive:true });
+  if (sizeObserver) { sizeObserver.observe(scroller); panes.forEach(pn => sizeObserver.observe(pn)); }
+  tabs.append(...tabBtns); body.append(scroller);
+  card.append(head, body);
+
+  function refresh() {
+    num.textContent = "Dataset " + (datasets.indexOf(ds) + 1);
+    const t = ds.values["dct:title"];
+    ttl.textContent = t ? "– " + t : "";
+    const miss = missingFields(ds), iss = issues(ds);
+    if (!hasAnyValue(ds)) { badge.className = "badge empty"; badge.textContent = "Empty"; }
+    else if (miss.length) { badge.className = "badge bad"; badge.textContent = "Missing " + miss.length + " mandatory" + (iss.length ? " · " + iss.length + " to check" : ""); }
+    else if (iss.length) { badge.className = "badge bad"; badge.textContent = "Complete · " + iss.length + " to check"; }
+    else { badge.className = "badge ok"; badge.textContent = "Complete"; }
+    tabBtns.forEach((b, si) => {
+      const n = miss.filter(c => c.section === si).length, dot = b.lastChild;
+      dot.hidden = n === 0; dot.textContent = n; dot.title = n + " mandatory field(s) missing";
+    });
+    card.querySelectorAll(".field").forEach(f => {
+      const k = f.dataset.key, e = f.querySelector(".err"), found = iss.find(x => x.c.key === k);
+      e.textContent = found ? found.m : ""; f.classList.toggle("invalid", !!found);
+      f.querySelectorAll(":scope > input, :scope > select, :scope > textarea").forEach(x => found ? x.setAttribute("aria-invalid", "true") : x.removeAttribute("aria-invalid"));
+    });
+    updateSummary(); save();
+  }
+  card._refresh = refresh; refresh();
+  return card;
+}
+function buildField(c, ds, onChange) {
+  const f = el("div", { class:"field", "data-key":c.key });
+  const input = makeInput(c, ds, onChange);
+  const id = input.id || (input.querySelector && input.querySelector("input")?.id);
+  const tagText = LEVEL[c.level] + (c.anyof ? " (one of two)" : c.cond ? " (if group used)" : "");
+  const help = el("button", { type:"button", class:"help", text:"?", title:"More information about this field", "aria-label":"More information about " + c.label, "aria-haspopup":"dialog", onclick:e => showInfo(c, e.currentTarget) });
+  f.append(el("div", { class:"lrow" },
+    el("label", { for:id, class:"name", text:c.label }),
+    el("span", { class:"tail" }, el("span", { class:"tag " + c.level, text:tagText }), help)),
+    propLine(c, false));
+  if (c.tooltip) f.append(el("div", { class:"hint", text:c.tooltip }));
+  f.append(input, el("div", { class:"err", role:"alert" }));
+  return f;
+}
+/* ------------------------------------------------------------------ TABLE VIEW */
+const tableEl = document.getElementById("tbl");
+const sheetEl = document.getElementById("sheet");
+const COLW = c => Math.max(c.label.length > 36 ? 21 : 0, ({ textarea:24, multiselect:19, tags:19, select:13, bool:10, date:11, int:11, decimal:11, duration:11, email:16, url:18 })[c.ui] || 16);
+/* column folding: a whole section (e.g. "Identification & versioning") or a single group can be folded into one narrow column */
+const FOLD_KEY = "ehds-dataset-table-fold-" + MODEL.variant + "-v1";
+const fold = (() => {                // first visit: every section is folded; afterwards the saved state is used
+  try { const raw = localStorage.getItem(FOLD_KEY); if (raw === null) return { sec:new Set(MODEL.sections.map((n, i) => i)), grp:new Set() }; const f = JSON.parse(raw); return { sec:new Set(f.sec || []), grp:new Set(f.grp || []) }; }
+  catch (e) { return { sec:new Set(MODEL.sections.map((n, i) => i)), grp:new Set() }; }
+})();
+const saveFold = () => { try { localStorage.setItem(FOLD_KEY, JSON.stringify({ sec:[...fold.sec], grp:[...fold.grp] })); } catch (e) { /* ignore */ } };
+const EX_KEY = "ehds-dataset-example-" + MODEL.variant + "-v1";
+let exampleHidden = false; try { exampleHidden = localStorage.getItem(EX_KEY) === "hidden"; } catch (e) { /* shown */ }
+function toggleExample() {
+  const l = sheetEl.scrollLeft, t = sheetEl.scrollTop;
+  exampleHidden = !exampleHidden; try { localStorage.setItem(EX_KEY, exampleHidden ? "hidden" : "shown"); } catch (e) { /* ignore */ }
+  renderAll(); sheetEl.scrollLeft = l; sheetEl.scrollTop = t;
+}
+const FOLD_W = 12;                                   // rem, width of a folded column
+function toggleFold(set, key) {
+  const l = sheetEl.scrollLeft, t = sheetEl.scrollTop;
+  if (set.has(key)) set.delete(key); else set.add(key);
+  saveFold(); renderAll(); sheetEl.scrollLeft = l; sheetEl.scrollTop = t;
+}
+function foldAll(on) {
+  fold.grp.clear(); fold.sec.clear();
+  if (on) MODEL.sections.forEach((n, si) => fold.sec.add(si));
+  saveFold(); renderAll(); sheetEl.scrollLeft = 0;
+}
+/* the columns shown, left to right: real fields or folded placeholders */
+function plan() {
+  const units = [];
+  MODEL.sections.forEach((name, si) => {
+    const gs = MODEL.groups.filter(g => g.section === si);
+    const keys = gs.flatMap(g => g.keys);
+    if (fold.sec.has(si)) { units.push({ folded:true, level:"sec", si, title:name, keys, w:FOLD_W }); return; }
+    gs.forEach(g => {
+      if (fold.grp.has(g.title)) units.push({ folded:true, level:"grp", si, title:g.title, keys:g.keys, w:FOLD_W });
+      else g.keys.forEach(k => units.push({ folded:false, si, group:g, c:BYKEY[k], w:COLW(BYKEY[k]) }));
+    });
+  });
+  return units;
+}
+function foldBtn(label, folded, onclick, title) {
+  return el("button", { type:"button", class:"fold", "aria-expanded":String(!folded), title, onclick }, el("span", { class:"arrow", text:folded ? "▸" : "▾" }), el("span", { class:"lbl", text:label }));
+}
+function renderTable() {
+  updateFoldButton();
+  tableEl.replaceChildren();
+  if (!datasets.length) { tableEl.append(el("div", { class:"empty-state", text:"No datasets yet. Click “Add another dataset” to start." })); updateSummary(); return; }
+  const units = plan();
+  const tbl = el("table", { class:"sheet-table" });
+  tbl.append(el("colgroup", null, el("col", { style:"width:11.5rem" }), ...units.map(u => el("col", { style:"width:" + u.w + "rem" }))));
+  const rA = el("tr", { class:"rA" }, el("th", { class:"corner" }));
+  const rB = el("tr", { class:"rB" }, el("th", { class:"corner" }));
+  const rC = el("tr", { class:"rC" }, el("th", { class:"corner", text:"Dataset" }));
+  MODEL.sections.forEach((name, si) => {
+    const us = units.filter(u => u.si === si);
+    const secFolded = fold.sec.has(si);
+    rA.append(el("th", { class:"sec s" + si + (secFolded ? " folded" : ""), colspan:us.length, title:name + (secFolded ? " – click to show the columns" : " – click to fold these columns into one") },
+      foldBtn(name, secFolded, () => toggleFold(fold.sec, si), secFolded ? "Show the columns of “" + name + "”" : "Fold all columns of “" + name + "” into one")));
+    if (secFolded) {
+      const u = us[0];
+      rB.append(el("th", { class:"folded s" + si, text:u.keys.length + " fields hidden" }));
+      rC.append(el("th", { class:"folded s" + si }, el("span", { class:"name", text:name })));
+      return;
+    }
+    let i = 0;
+    while (i < us.length) {
+      const u = us[i];
+      if (u.folded) {
+        rB.append(el("th", { class:"folded s" + si, title:u.title }, foldBtn(u.title, true, () => toggleFold(fold.grp, u.title), "Show the columns of “" + u.title + "”")));
+        rC.append(el("th", { class:"folded s" + si }, el("span", { class:"name", text:u.keys.length + " fields hidden" })));
+        i++; continue;
+      }
+      const g = u.group; let n = 0; while (i + n < us.length && !us[i + n].folded && us[i + n].group === g) n++;
+      rB.append(el("th", { class:"s" + si, colspan:n, title:g.note || g.title }, foldBtn(g.title, false, () => toggleFold(fold.grp, g.title), "Fold the columns of “" + g.title + "” into one")));
+      us.slice(i, i + n).forEach(x => {
+        const c = x.c;
+        const tagText = LEVEL[c.level] + (c.anyof ? " (one of two)" : c.cond ? " (if group used)" : "");
+        const help = el("button", { type:"button", class:"help", text:"?", title:"More information about this field", "aria-label":"More information about " + c.label, "aria-haspopup":"dialog", onclick:e => showInfo(c, e.currentTarget) });
+        rC.append(el("th", { class:"s" + si, "data-key":c.key }, el("div", { class:"fh" }, el("span", { class:"name", text:c.label, title:c.label }), el("span", { class:"tail" }, help)),
+          el("div", null, el("span", { class:"tag " + c.level, text:tagText })), propLine(c, true)));
+      });
+      i += n;
+    }
+  });
+  tbl.append(el("thead", null, rA, rB, rC));
+  tbl.append(buildExampleBody(units));
+  const body = el("tbody", { class:"data" });
+  datasets.forEach((ds, i) => body.append(buildRow(ds, i, units)));
+  body.append(el("tr", { class:"addtr" }, el("td", { colspan:units.length + 1 },
+    ibtn("plus", "Add another dataset", { id:"b-add-row", onclick:() => addDataset() }))));   // directly after the last row
+  tbl.append(body);
+  tableEl.append(tbl, el("div", { class:"sheetpad" }));
+  updateSummary(); sizeSheet();
+}
+/* a read-only example row (fictitious values from the model); it is not part of the entries and is never exported */
+function buildExampleBody(units) {
+  const tr = el("tr", { class:"exrow" + (exampleHidden ? " hidden" : "") });
+  const toggle = ibtn(exampleHidden ? "eye" : "eyeoff", exampleHidden ? "Show example" : "Hide example", { class:"outline", "aria-expanded":String(!exampleHidden), onclick:toggleExample });
+  tr.append(el("th", { class:"rowhead", scope:"row" },
+    el("span", { class:"num", text:"Example" }),
+    exampleHidden ? null : el("span", { class:"exnote", text:"Fictitious, read-only, not exported" }),
+    el("div", { class:"acts" }, toggle)));
+  if (exampleHidden) { tr.append(el("td", { class:"cell exhid", colspan:units.length, text:"Example row hidden" })); return el("tbody", { class:"ex" }, tr); }
+  units.forEach(u => {
+    if (u.folded) { tr.append(el("td", { class:"cell foldcell" })); return; }
+    tr.append(el("td", { class:"cell excell", "aria-readonly":"true", title:"Example (read-only)", text:u.c.example || "" }));
+  });
+  return el("tbody", { class:"ex" }, tr);
+}
+function buildRow(ds, index, units) {
+  const tr = el("tr", { class:"tone" + (index % 6), id:"row-" + ds.uid });
+  const num = el("span", { class:"num" }), ttl = el("span", { class:"ttl" }), badge = el("span", { class:"badge" });
+  const head = el("th", { class:"rowhead", scope:"row" }, num, ttl, badge,
+    el("div", { class:"acts" },
+      ibtn("copy", "Duplicate", { class:"outline", title:"Copy all values into a new row (the identifier is left empty)", onclick:() => duplicate(ds) }),
+      ibtn("trash", "Remove", { class:"outline danger", onclick:() => remove(ds) })));
+  tr.append(head);
+  const cells = new Map(), folds = [];
+  units.forEach(u => {
+    if (u.folded) {
+      const td = el("td", { class:"cell foldcell", title:"Folded: " + u.title }, el("span", { class:"fs" }));
+      folds.push({ u, td, fs:td.firstChild }); tr.append(td); return;
+    }
+    const c = u.c;
+    const td = el("td", { class:"cell", "data-key":c.key });
+    const input = makeInput(c, ds, refresh);
+    td.append(input, el("div", { class:"err", role:"alert" }));
+    const first = input.matches && input.matches("input,select,textarea") ? input : input.querySelector("input"); first && first.setAttribute("aria-label", c.label + ", dataset " + (index + 1));
+    cells.set(c.key, td); tr.append(td);
+  });
+  function refresh() {
+    num.textContent = "Dataset " + (datasets.indexOf(ds) + 1);
+    const t = ds.values["dct:title"];
+    ttl.textContent = t ? String(t) : ""; ttl.title = t ? String(t) : "";
+    const miss = missingFields(ds), iss = issues(ds);
+    if (!hasAnyValue(ds)) { badge.className = "badge empty"; badge.textContent = "Empty"; }
+    else if (miss.length) { badge.className = "badge bad"; badge.textContent = "Missing " + miss.length + " mandatory" + (iss.length ? " · " + iss.length + " to check" : ""); }
+    else if (iss.length) { badge.className = "badge bad"; badge.textContent = "Complete · " + iss.length + " to check"; }
+    else { badge.className = "badge ok"; badge.textContent = "Complete"; }
+    const anyMissing = miss.some(m => m.key === "__anyof");
+    for (const [key, td] of cells) {
+      const c = BYKEY[key], found = iss.find(x => x.c.key === key);
+      td.classList.toggle("need", (c.level === "mandatory" && !c.anyof || (c.anyof && anyMissing)) && isEmpty(ds.values[key]));
+      td.classList.toggle("invalid", !!found);
+      td.querySelector(".err").textContent = found ? found.m : "";
+      const main = td.querySelector("input:not([type=checkbox]),select,textarea"); if (main) { if (found) main.setAttribute("aria-invalid", "true"); else main.removeAttribute("aria-invalid"); }
+    }
+    folds.forEach(({ u, td, fs }) => {                // folded columns still show whether something is missing there
+      const filled = u.keys.filter(k => !isEmpty(ds.values[k])).length;
+      const needs = u.keys.filter(k => { const c = BYKEY[k]; return (c.level === "mandatory" && !c.anyof || (c.anyof && anyMissing)) && isEmpty(ds.values[k]); }).length;
+      const bad = u.keys.filter(k => iss.some(x => x.c.key === k)).length;
+      fs.textContent = filled + " of " + u.keys.length + " filled" + (needs ? " · " + needs + " mandatory missing" : "") + (bad ? " · " + bad + " to check" : "");
+      td.classList.toggle("need", needs > 0); td.classList.toggle("invalid", bad > 0);
+    });
+    updateSummary(); save();
+  }
+  tr._refresh = refresh; refresh();
+  return tr;
+}
+function sizeSheet() {                    // the sheet fills the window below the toolbar; the footer is reached by scrolling the page
+  const top = sheetEl.getBoundingClientRect().top;
+  sheetEl.style.height = Math.max(280, window.innerHeight - top - 70) + "px";
+}
+window.addEventListener("resize", sizeSheet);
+/* popup with the details of one field */
+let infoOpen = null;
+function closeInfo() {
+  if (!infoOpen) return;
+  const { dlg, opener, onKey } = infoOpen; infoOpen = null;
+  document.removeEventListener("keydown", onKey, true); document.documentElement.classList.remove("modal-is-open");
+  if (dlg.open && typeof dlg.close === "function") dlg.close();
+  dlg.remove(); if (opener && opener.isConnected) opener.focus();
+}
+function showInfo(c, opener) {
+  closeInfo();
+  const sec = (title, node) => node ? [el("h6", { text:title }), node] : [];
+  const levels = el("table", null, ...["public", "restricted", "non-public"].map((n, i) => el("tr", null, el("td", { text:n.charAt(0).toUpperCase() + n.slice(1) }), el("td", { text:LEVEL[c.req3[i]] }))));
+  const closeBtn = el("button", { type:"button", "aria-label":"Close", rel:"prev", onclick:closeInfo });
+  const dlg = el("dialog", { "aria-labelledby":"info-title" },
+    el("article", null,
+      el("header", null, closeBtn, el("h3", { id:"info-title", text:c.label })),
+      ...sec("Description", c.tooltip ? el("p", { text:c.tooltip }) : null),
+      ...sec("How to fill in", el("p", { text:c.how })),
+      ...sec("Usage note", c.usage && c.usage !== c.tooltip ? el("p", { text:c.usage }) : null),
+      ...sec("Example", c.example ? el("p", { text:c.example }) : null),
+      ...sec("Requirement by dataset access level", levels),
+      ...sec("Property", el("p", null, el("code", { text:c.key.replace(/>/g, " › ") }), "  ·  " + c.source))));
+  dlg.addEventListener("click", e => { if (e.target === dlg) closeInfo(); });      // click on the backdrop
+  dlg.addEventListener("close", closeInfo);                                          // native Esc
+  const onKey = e => { if (e.key === "Escape") { e.preventDefault(); closeInfo(); } };
+  document.addEventListener("keydown", onKey, true);
+  document.body.append(dlg);
+  if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+  document.documentElement.classList.add("modal-is-open");
+  infoOpen = { dlg, opener, onKey }; closeBtn.focus();
+}
+function refreshAll() { document.querySelectorAll("#list .card, #tbl tbody tr").forEach(c => c._refresh && c._refresh()); }
+function updateSummary() {
+  const n = datasets.length, done = datasets.filter(d => hasAnyValue(d) && !missingFields(d).length).length;
+  document.getElementById("summary").innerHTML = "";
+  document.getElementById("summary").append(el("b", { text:n + (n === 1 ? " dataset" : " datasets") }), " · ", el("b", { text:done }), " complete");
+  document.getElementById("b-download").disabled = n === 0; document.getElementById("b-json").disabled = n === 0;
+}
+
+/* ------------------------------------------------------------------ scroll behaviour
+   Each open dataset sits in a "slot" that is taller than the card by the distance its fields can scroll (R). The card is
+   position:sticky, so when the page is scrolled it stops below the action bar and stays there while the page scrolls through
+   the extra R pixels; that page movement is copied into the fields (scrollTop = distance past the pin). Afterwards the card
+   leaves with its slot and the page goes on. Because the page scroll stays the only real scroll, this works for mouse wheel,
+   trackpad, keyboard, touch and the scrollbar alike. If the browser moves the fields itself (e.g. Tab into a field) the page
+   is moved to match. */
+const PIN_GAP = 8;
+let innerStamp = 0, lastInner = null, layoutQueued = false;
+const barEl = document.querySelector(".bar");
+const pinTop = () => barEl.getBoundingClientRect().bottom + PIN_GAP;
+const slots = () => [...listEl.querySelectorAll(".slot")];
+const openSlots = () => slots().filter(sl => !sl.firstElementChild.classList.contains("collapsed"));
+const rangeOf = sl => { const sc = sl.querySelector(".panes"); return { sc, R:Math.max(0, sc.scrollHeight - sc.clientHeight) }; };
+function layoutSlots() {
+  layoutQueued = false;
+  document.documentElement.style.setProperty("--pin", (barEl.offsetHeight + PIN_GAP) + "px");
+  for (const sl of slots()) {
+    const card = sl.firstElementChild;
+    sl.style.height = "";
+    if (card.classList.contains("collapsed")) continue;
+    const { R } = rangeOf(sl);
+    if (R > 1) sl.style.height = (card.offsetHeight + R) + "px";
+  }
+  syncFromPage();
+}
+const queueLayout = () => { if (!layoutQueued) { layoutQueued = true; requestAnimationFrame(layoutSlots); } };
+function syncFromPage() {
+  const pin = pinTop();
+  for (const sl of openSlots()) {
+    const { sc, R } = rangeOf(sl); if (R <= 1) continue;
+    const d = pin - sl.getBoundingClientRect().top, t = Math.max(0, Math.min(R, d));
+    if (Math.abs(sc.scrollTop - t) > 0.5) setInner(sc, t);
+  }
+}
+function setInner(sc, v) { sc._mine = v; sc.scrollTop = v; }          // remember what we set, so the scroll event it causes is ignored
+function syncFromInner(sc) {                       // the browser moved the fields: move the page so that both agree again
+  const sl = sc.closest(".slot"); if (!sl) return;
+  const { R } = rangeOf(sl), d = pinTop() - sl.getBoundingClientRect().top;
+  if (Math.abs(sc.scrollTop - Math.max(0, Math.min(R, d))) > 1) window.scrollBy({ top:sc.scrollTop - d, behavior:"instant" });
+}
+function onInnerScroll(sc) {
+  if (sc._mine != null && Math.abs(sc.scrollTop - sc._mine) <= 1) return;       // caused by syncFromPage
+  innerStamp = performance.now(); lastInner = sc; syncFromInner(sc);
+}
+window.addEventListener("scroll", () => {
+  if (lastInner && performance.now() - innerStamp < 150) { syncFromInner(lastInner); return; }   // page moved because the browser revealed a field
+  syncFromPage();            // directly in the scroll event: it runs before the frame is painted, so the fields do not lag
+}, { passive:true });
+window.addEventListener("resize", queueLayout);
+const sizeObserver = typeof ResizeObserver === "function" ? new ResizeObserver(queueLayout) : null;
+
+/* ------------------------------------------------------------------ views: table (default) or one form per dataset */
+const VIEW_KEY = "ehds-dataset-view-" + MODEL.variant + "-v1";
+let view = "table";
+try { if (localStorage.getItem(VIEW_KEY) === "cards") view = "cards"; } catch (e) { /* default */ }
+if (location.hash === "#cards" || location.hash === "#table") view = location.hash.slice(1);      // a link can choose the view
+function renderAll() {
+  closeInfo();
+  const table = view === "table";
+  document.body.classList.toggle("v-table", table); document.body.classList.toggle("v-cards", !table);
+  listEl.hidden = table; sheetEl.hidden = !table;
+  applyHelp();
+  ["b-collapse"].forEach(i => document.getElementById(i).hidden = table);
+  document.getElementById("foldseg").hidden = !table;
+  [["v-table", table], ["v-cards", !table]].forEach(([i, on]) => { const b = document.getElementById(i); b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+  if (table) { if (sizeObserver) sizeObserver.disconnect(); listEl.replaceChildren(); renderTable(); }
+  else { tableEl.replaceChildren(); renderCards(); }
+  document.querySelector(".addrow").hidden = table && datasets.length > 0;     // in the table the button is the last row
+}
+/* the instructions are hidden by default; the Help button shows them */
+let helpOpen = false;
+function applyHelp() {
+  const table = view === "table";
+  document.getElementById("notice").hidden = table || !helpOpen; document.getElementById("notice-table").hidden = !table || !helpOpen;
+  const b = document.getElementById("b-help"); b.classList.toggle("on", helpOpen); b.setAttribute("aria-expanded", String(helpOpen)); b.querySelector(".lbl").textContent = helpOpen ? "Hide help" : "Help";
+  if (table) sizeSheet(); else queueLayout();
+}
+document.getElementById("b-help").addEventListener("click", () => { helpOpen = !helpOpen; applyHelp(); });
+function setView(v) {
+  if (v === view) return;
+  view = v; try { localStorage.setItem(VIEW_KEY, v); } catch (e) { /* ignore */ }
+  renderAll();
+  if (v === "cards") { const a = datasets.find(d => d.open); window.scrollTo({ top:0, behavior:"instant" }); if (a) scrollToCard(a, false); }
+  else { sheetEl.scrollTop = 0; sheetEl.scrollLeft = 0; }
+}
+document.getElementById("v-table").addEventListener("click", () => setView("table"));
+document.getElementById("v-cards").addEventListener("click", () => setView("cards"));
+
+/* ------------------------------------------------------------------ actions */
+/* only one dataset is open (active) at a time; all others are collapsed */
+function scrollToCard(ds, focusFirst) {
+  setTimeout(() => { const c = document.getElementById("card-" + ds.uid); if (c) { c.scrollIntoView({ behavior:"smooth", block:"start" }); if (focusFirst) { const i = c.querySelector("input,textarea,select"); i && i.focus({ preventScroll:true }); } } }, 30);
+}
+function activate(ds, scroll = true) {
+  datasets.forEach(d => d.open = d === ds); renderAll(); save();
+  if (scroll) scrollToCard(ds, false);
+}
+function collapse(ds) { ds.open = false; renderAll(); save(); }
+function scrollToRow(ds) {
+  setTimeout(() => {
+    const r = document.getElementById("row-" + ds.uid); if (!r) return;
+    sheetEl.scrollTo({ top:sheetEl.scrollHeight, left:0, behavior:"smooth" });
+    if (typeof r.scrollIntoView === "function") r.scrollIntoView({ block:"nearest" });
+    const i = r.querySelector("td input,td textarea,td select"); i && i.focus({ preventScroll:true });
+  }, 30);
+}
+function addDataset(values, scroll = true) {
+  const ds = newDataset(values); datasets.forEach(d => d.open = false); ds.open = true; datasets.push(ds); renderAll(); save();
+  if (scroll) { if (view === "table") scrollToRow(ds); else scrollToCard(ds, true); }
+  return ds;
+}
+function duplicate(ds) {
+  const copy = JSON.parse(JSON.stringify(ds.values)); copy["dct:identifier"] = ""; copy["dct:title"] = copy["dct:title"] ? copy["dct:title"] + " (copy)" : "";
+  addDataset(copy);
+}
+function remove(ds) {
+  if (hasAnyValue(ds)) {
+    const n = COLS.filter(c => !isEmpty(ds.values[c.key])).length;
+    const name = "Dataset " + (datasets.indexOf(ds) + 1) + (String(ds.values["dct:title"] || "").trim() ? " (“" + String(ds.values["dct:title"]).trim() + "”)" : "");
+    if (!confirm("⚠ Warning: remove " + name + "?\n\n" + n + (n === 1 ? " field contains" : " fields contain") + " entered data. It will be deleted and cannot be restored.\n\nTip: use “Export” (Excel) or “Save” (JSON) first if you want to keep it.\n\nOK = remove the dataset, Cancel = keep it.")) return;
+  }
+  const i = datasets.indexOf(ds), wasOpen = ds.open;
+  datasets = datasets.filter(d => d !== ds);
+  if (wasOpen && datasets.length) datasets[Math.min(i, datasets.length - 1)].open = true;     // keep one dataset open
+  renderAll(); refreshAll(); save();
+}
+document.getElementById("b-add").addEventListener("click", () => addDataset());
+const allFolded = () => MODEL.sections.every((n, si) => fold.sec.has(si));
+function updateFoldButton() {             // both buttons are always visible; the one that matches the current state is highlighted
+  const folded = allFolded(), shown = fold.sec.size === 0 && fold.grp.size === 0;
+  [["b-fold", folded], ["b-unfold", shown]].forEach(([i, on]) => { const b = document.getElementById(i); b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+}
+document.getElementById("b-fold").addEventListener("click", () => foldAll(true));
+document.getElementById("b-unfold").addEventListener("click", () => foldAll(false));
+/* Save menu: closes after a choice, on a click elsewhere and on Esc */
+const menus = [...document.querySelectorAll("details.export")];
+menus.forEach(m => m.addEventListener("click", e => { if (e.target.closest(".menu button")) m.open = false; }));
+document.addEventListener("mousedown", e => menus.forEach(m => { if (m.open && !m.contains(e.target)) m.open = false; }));
+document.addEventListener("keydown", e => { if (e.key !== "Escape") return; menus.forEach(m => { if (m.open) { m.open = false; m.querySelector("summary").focus(); } }); });
+document.getElementById("b-collapse").addEventListener("click", () => { datasets.forEach(d => d.open = false); renderAll(); save(); });
+document.getElementById("b-clear").addEventListener("click", () => {
+  if (datasets.some(hasAnyValue) && !confirm("Delete ALL datasets and everything entered? This cannot be undone. (Download the Excel file first if you want to keep it.)")) return;
+  datasets = [newDataset()]; renderAll(); save();
+});
+document.getElementById("b-download").addEventListener("click", async () => {
+  const incomplete = datasets.filter(d => hasAnyValue(d) && missingFields(d).length).length;
+  const toCheck = datasets.filter(d => issues(d).length).length;
+  let msg = "";
+  if (incomplete) msg += incomplete + " dataset(s) still miss mandatory fields. ";
+  if (toCheck) msg += toCheck + " dataset(s) contain values to check. ";
+  if (msg && !confirm(msg + "Download the Excel file anyway?")) return;
+  const btn = document.getElementById("b-download"); btn.disabled = true; btn.querySelector(".lbl").textContent = "Preparing…";
+  try {
+    const buf = await buildWorkbook(datasets);
+    const blob = new Blob([buf], { type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
+    const a = el("a", { href:URL.createObjectURL(blob), download:"EHDS_Dataset_Metadata_" + (MODEL.variant === "clinnova" ? "Clinnova_" : "") + new Date().toISOString().slice(0, 10) + ".xlsx" });
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  } catch (e) { console.error(e); alert("The Excel file could not be created: " + e.message); }
+  btn.querySelector(".lbl").textContent = "Export as Excel"; updateSummary();
+});
+
+/* JSON export: the entered values per dataset, keyed by property; controlled-list fields also carry their IRIs */
+function exportJson(list) {
+  const fileName = "EHDS_Dataset_Metadata_" + (MODEL.variant === "clinnova" ? "Clinnova_" : "") + new Date().toISOString().slice(0, 10) + ".json";
+  const out = {
+    format: "ehds-dataset-metadata-form",
+    formatVersion: 1,
+    model: "HealthDCAT-AP (EHDS Metadata Model Explorer), class Dataset",
+    variant: MODEL.variant,
+    exportedAt: new Date().toISOString(),
+    datasets: list.map(d => {
+      const values = {}, iris = {};
+      COLS.forEach(c => {
+        const raw = d.values[c.key];
+        const parts = (Array.isArray(raw) ? raw : [raw ?? ""]).map(x => String(x).trim()).filter(Boolean);
+        if (!parts.length) return;
+        const v = parts.join("; ");                       // several values separated by "; " as in the Excel file
+        values[c.key] = v;
+        if (c.vocab) {
+          const map = new Map(MODEL.vocabs[c.vocab].entries);
+          iris[c.key] = parts.map(x => map.get(x) || null);
+        }
+      });
+      return { values, iris };
+    }),
+  };
+  return { fileName, text: JSON.stringify(out, null, 2) };
+}
+document.getElementById("b-json").addEventListener("click", () => {
+  const incomplete = datasets.filter(d => hasAnyValue(d) && missingFields(d).length).length;
+  const toCheck = datasets.filter(d => issues(d).length).length;
+  let msg = "";
+  if (incomplete) msg += incomplete + " dataset(s) still miss mandatory fields. ";
+  if (toCheck) msg += toCheck + " dataset(s) contain values to check. ";
+  if (msg && !confirm(msg + "Download the JSON file anyway?")) return;
+  const { fileName, text } = exportJson(datasets);
+  const a = el("a", { href:URL.createObjectURL(new Blob([text], { type:"application/json" })), download:fileName });
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  jsonFp = entriesFingerprint();                       // from now on the JSON file matches what is in the form
+});
+
+/* leaving the page: warn while there are entries that were not saved as a JSON file since their last change */
+const entriesFingerprint = () => JSON.stringify(datasets.map(d => d.values));
+let jsonFp = null;
+function hasUnsavedEntries() { return datasets.some(hasAnyValue) && entriesFingerprint() !== jsonFp; }
+window.addEventListener("beforeunload", e => {
+  if (!hasUnsavedEntries()) return;
+  e.preventDefault(); e.returnValue = "";             // the browser shows its own wording: "Leave site? Changes you made may not be saved."
+});
+
+/* JSON import: reads a file written by "Download as JSON" and ADDS its datasets after the existing ones (nothing is overwritten) */
+const IMPORT_MAX_BYTES = 10 * 1024 * 1024, IMPORT_MAX_DATASETS = 1000;
+function parseImport(text) {
+  let data;
+  try { data = JSON.parse(text); } catch (e) { throw new Error("The file is not valid JSON."); }
+  if (!data || typeof data !== "object" || data.format !== "ehds-dataset-metadata-form" || !Array.isArray(data.datasets))
+    throw new Error("This is not a JSON file exported by this form (format “ehds-dataset-metadata-form” expected).");
+  if (data.formatVersion !== 1) throw new Error("Unsupported file version (" + data.formatVersion + ").");
+  if (data.datasets.length > IMPORT_MAX_DATASETS) throw new Error("The file contains more than " + IMPORT_MAX_DATASETS + " datasets.");
+  const notes = { variant:data.variant || "", unknownFields:new Set(), dropped:[], skippedEmpty:0, invalid:0 };
+  const list = [];
+  data.datasets.forEach((d, di) => {
+    if (!d || typeof d !== "object" || !d.values || typeof d.values !== "object" || Array.isArray(d.values)) { notes.invalid++; return; }
+    const iris = d.iris && typeof d.iris === "object" ? d.iris : {};
+    const values = {}; let any = false;
+    for (const key of Object.keys(d.values)) {
+      const c = BYKEY[key];
+      if (!c) { notes.unknownFields.add(key); continue; }
+      const raw = d.values[key];
+      if (raw == null || typeof raw === "object" && !Array.isArray(raw)) continue;
+      const parts = (Array.isArray(raw) ? raw : isMulti(c) ? String(raw).split(";") : [raw]).map(x => String(x).trim()).filter(Boolean);
+      if (!parts.length) continue;
+      const drop = v => notes.dropped.push({ ds:di + 1, field:c.label, value:v });
+      if (c.vocab) {                                   // controlled list: label, or the IRI that was exported with it
+        const entries = MODEL.vocabs[c.vocab].entries, labels = new Set(entries.map(e => e[0]));
+        const ir = Array.isArray(iris[key]) ? iris[key] : [];
+        const ok = [];
+        parts.forEach((v, i) => {
+          if (labels.has(v)) { if (!ok.includes(v)) ok.push(v); return; }
+          const hit = entries.find(e => e[1] === v || (ir[i] && e[1] === ir[i]));
+          if (hit) { if (!ok.includes(hit[0])) ok.push(hit[0]); } else drop(v);
+        });
+        if (!ok.length) continue;
+        values[key] = c.ui === "multiselect" ? ok : ok[0]; if (c.ui !== "multiselect" && ok.length > 1) ok.slice(1).forEach(drop);
+      } else if (c.ui === "bool") {
+        const v = parts[0].toLowerCase(); if (v === "yes" || v === "no") values[key] = v === "yes" ? "Yes" : "No"; else { drop(parts[0]); continue; }
+      } else if (isMulti(c)) values[key] = parts.filter((v, i) => parts.indexOf(v) === i);
+      else values[key] = parts.join("; ");
+      any = true;
+    }
+    if (!any) { notes.skippedEmpty++; return; }
+    list.push(values);
+  });
+  return { list, notes, total:data.datasets.length };
+}
+function importSummary(r, fileName) {
+  const n = r.notes; let m = "Import " + r.list.length + (r.list.length === 1 ? " dataset" : " datasets") + " from “" + fileName + "”?\n\nThey are ADDED after the " + datasets.length + " existing dataset(s); nothing existing is changed.";
+  if (n.variant && n.variant !== MODEL.variant) m += "\n\n⚠ The file was exported from a different form variant (“" + n.variant + "”, this is “" + MODEL.variant + "”). Fields that do not exist here are ignored.";
+  if (n.unknownFields.size) m += "\n\n⚠ " + n.unknownFields.size + " field(s) in the file do not exist in this form and are ignored: " + [...n.unknownFields].slice(0, 6).join(", ") + (n.unknownFields.size > 6 ? ", …" : "") + ".";
+  if (n.dropped.length) m += "\n\n⚠ " + n.dropped.length + " value(s) are not in the allowed list and are left out, e.g.: " + n.dropped.slice(0, 4).map(x => "dataset " + x.ds + ", " + x.field + " = “" + x.value + "”").join("; ") + (n.dropped.length > 4 ? "; …" : "") + ".";
+  if (n.skippedEmpty || n.invalid) m += "\n\n" + (n.skippedEmpty ? n.skippedEmpty + " empty dataset(s) are skipped. " : "") + (n.invalid ? n.invalid + " malformed entr" + (n.invalid === 1 ? "y is" : "ies are") + " skipped." : "");
+  return m;
+}
+function applyImport(list) {
+  datasets.forEach(d => d.open = false);
+  const added = list.map(v => newDataset(v));
+  added.forEach(d => d.open = false); added[added.length - 1].open = true;
+  datasets.push(...added);
+  // a single untouched placeholder row (empty) is replaced instead of left in front of the imported ones
+  const first = datasets[0];
+  if (first && added.length && !added.includes(first) && !hasAnyValue(first) && datasets.filter(d => !added.includes(d)).length === 1) datasets.splice(0, 1);
+  renderAll(); save();
+  return added;
+}
+function importFile(file) {
+  if (!file) return;
+  if (file.size > IMPORT_MAX_BYTES) { alert("The file is larger than 10 MB and is not imported."); return; }
+  const rd = new FileReader();
+  rd.onerror = () => alert("The file could not be read.");
+  rd.onload = () => {
+    let r; try { r = parseImport(String(rd.result)); } catch (e) { alert("Import failed: " + e.message); return; }
+    if (!r.list.length) { alert("The file contains no datasets with values that this form can import."); return; }
+    if (!confirm(importSummary(r, file.name))) return;
+    applyImport(r.list);
+  };
+  rd.readAsText(file);
+}
+const importInput = document.getElementById("f-import");
+document.getElementById("b-import").addEventListener("click", () => { importInput.value = ""; importInput.click(); });
+importInput.addEventListener("change", () => importFile(importInput.files[0]));
+
+/* ------------------------------------------------------------------ Excel export (same layout as the Excel template) */
+const NAVY = "FF1F3A5F", HDR = { mandatory:"FFB23B3B", recommended:"FF2E75B6", optional:"FF7F8C9B" };
+const SECTION_FILL = ["FF1F3A5F", "FF27567F", "FF2F6F8F", "FF1F3A5F", "FF27567F", "FF2F6F8F"];
+const INPUT_FILL = { mandatory:"FFFDF1F1", recommended:"FFF1F7FC", optional:"FFFFFFFF" };
+const WIDTH = { id:46, text:34, long:58, vocab1:36, vocabn:42, url:42, email:34, date:17, int:17, decimal:17, duration:17, bool:14 };
+const HOW_SHORT = { mandatory:"Mandatory", recommended:"Recommended", optional:"Optional" };
+const colL = n => { let s = ""; while (n > 0) { const m = (n - 1) % 26; s = String.fromCharCode(65 + m) + s; n = Math.floor((n - 1) / 26); } return s; };
+const solid = argb => ({ type:"pattern", pattern:"solid", fgColor:{ argb } });
+const thin = { style:"thin", color:{ argb:"FFBFC7D1" } };
+const BORDER = { top:thin, left:thin, bottom:thin, right:thin };
+const F = (o) => Object.assign({ name:"Arial", size:12 }, o);
+
+function cellValue(c, v) {
+  if (isEmpty(v)) return null;
+  if (Array.isArray(v)) return v.join("; ");
+  if (c.ui === "int") return /^\d+$/.test(v.trim()) ? Number(v.trim()) : v;
+  if (c.ui === "decimal") return /^\d+([.,]\d+)?$/.test(v.trim()) ? Number(v.trim().replace(",", ".")) : v;
+  if (c.ui === "date") { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v.trim()); return m ? new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])) : v; }
+  return String(v);
+}
+
+async function buildWorkbook(list) {
+  const wb = new ExcelJS.Workbook();
+  wb.creator = "metadata-catalogue web form"; wb.created = new Date();
+  const wsI = wb.addWorksheet("Instructions", { views:[{ showGridLines:false }], properties:{ tabColor:{ argb:NAVY } } });
+  const ws = wb.addWorksheet("Datasets", { properties:{ tabColor:{ argb:"FFB23B3B" } } });
+  const wsX = wb.addWorksheet("Example", { properties:{ tabColor:{ argb:"FF8497B0" } } });
+  const wsG = wb.addWorksheet("Field guide", { properties:{ tabColor:{ argb:"FF2E75B6" } } });
+  const wsL = wb.addWorksheet("Lists");
+  const H = MODEL.header_rows, FIRST = MODEL.first_row, NR = Math.max(MODEL.n_rows, list.length), LAST = H + NR, NC = COLS.length;
+
+  /* Lists + named ranges */
+  wsL.getCell(1, 1).value = "Controlled vocabularies used by the drop-downs in the 'Datasets' sheet. Do not edit. 'IRI' is the machine identifier that is exchanged with the EHDS catalogue.";
+  wsL.getCell(1, 1).font = F({ italic:true });
+  let lc = 1;
+  for (const [name, voc] of Object.entries(MODEL.vocabs)) {
+    [[lc, voc.title], [lc + 1, "IRI"]].forEach(([cc, t]) => { const x = wsL.getCell(3, cc); x.value = t; x.font = F({ size:13, color:{ argb:"FFFFFFFF" } }); x.fill = solid(NAVY); });
+    wsL.getCell(4, lc).value = "Label"; wsL.getCell(4, lc).font = F({});
+    voc.entries.forEach(([lab, iri], i) => { wsL.getCell(5 + i, lc).value = lab; wsL.getCell(5 + i, lc).font = F({}); wsL.getCell(5 + i, lc + 1).value = iri; wsL.getCell(5 + i, lc + 1).font = F({ name:"Courier New", size:11, color:{ argb:"FF6B7785" } }); });
+    wsL.getColumn(lc).width = 54; wsL.getColumn(lc + 1).width = 36; wsL.getColumn(lc + 2).width = 3;
+    wb.definedNames.add("'Lists'!$" + colL(lc) + "$5:$" + colL(lc) + "$" + (4 + voc.entries.length), NAME_OF[name]);
+    lc += 3;
+  }
+  wsL.views = [{ state:"frozen", ySplit:4 }];
+
+  /* Datasets: headers */
+  const hdrCell = (r, cc, value, font, fill) => { const x = ws.getCell(r, cc); x.value = value; x.font = font; x.fill = solid(fill); x.alignment = { horizontal:"center", vertical:"middle", wrapText:true }; x.border = BORDER; return x; };
+  ["Status", "Field", "Requirement", "Property"].forEach((t, i) => hdrCell(i + 1, 1, t, F({ size:13, color:{ argb:"FFFFFFFF" } }), "FF3B4A5A"));
+  ws.getColumn(1).width = 30;
+  MODEL.sections.forEach((name, si) => {
+    const idx = COLS.map((c, i) => c.section === si ? i + 2 : null).filter(Boolean); if (!idx.length) return;
+    const a = idx[0], b = idx[idx.length - 1];
+    for (let cc = a; cc <= b; cc++) { const x = ws.getCell(1, cc); x.fill = solid(SECTION_FILL[si]); x.font = F({ size:13, color:{ argb:"FFFFFFFF" } }); x.border = BORDER; x.alignment = { horizontal:"left", vertical:"middle", indent:1 }; }
+    ws.getCell(1, a).value = (si + 1) + " " + name; if (b > a) ws.mergeCells(1, a, 1, b);
+  });
+  COLS.forEach((c, i) => {
+    const cc = i + 2, lvl = c.level;
+    const h = hdrCell(2, cc, c.label + (lvl === "mandatory" ? " *" : ""), F({ size:13, color:{ argb:"FFFFFFFF" } }), HDR[lvl]);
+    if (c.tooltip) h.note = { texts:[{ text:c.tooltip, font:{ name:"Arial", size:10 } }] };
+    const rq = ws.getCell(3, cc);
+    rq.value = HOW_SHORT[lvl] + (c.anyof ? " (at least one of the two)" : c.cond ? " (if group used)" : "");
+    rq.font = F({ size:11, color:{ argb:HDR[lvl] } }); rq.fill = solid(lvl === "optional" ? "FFF2F4F7" : INPUT_FILL[lvl]); rq.alignment = { horizontal:"center", vertical:"middle", wrapText:true }; rq.border = BORDER;
+    const pr = ws.getCell(4, cc); pr.value = c.key.replace(/>/g, " › "); pr.font = { name:"Courier New", size:10, color:{ argb:"FF55606E" } }; pr.alignment = { horizontal:"center", vertical:"middle", wrapText:true }; pr.border = BORDER;
+    ws.getColumn(cc).width = WIDTH[c.kind] || 30;
+  });
+  [28, 66, 34, 36].forEach((h, i) => ws.getRow(i + 1).height = h);
+
+  /* status formula (same logic as the Excel template) */
+  const mand = COLS.map((c, i) => ({ c, col:i + 2 })).filter(x => x.c.level === "mandatory" && !x.c.anyof);
+  const anyof = COLS.map((c, i) => ({ c, col:i + 2 })).filter(x => x.c.anyof);
+  const lastCol = colL(NC + 1);
+  const statusFormula = r => {
+    let miss = mand.map(x => "COUNTBLANK(" + colL(x.col) + r + ")").join("+");
+    if (anyof.length) miss += "+IF(COUNTA(" + colL(anyof[0].col) + r + ":" + colL(anyof[anyof.length - 1].col) + r + ")=0,1,0)";
+    return 'IF(COUNTA(B' + r + ':' + lastCol + r + ')>0,IF((' + miss + ')=0,"Complete","Missing "&(' + miss + ')&" mandatory"),"")';
+  };
+  const statusResult = ds => { if (!ds || !hasAnyValue(ds)) return ""; const m = missingFields(ds).length; return m ? "Missing " + m + " mandatory" : "Complete"; };
+
+  /* body cells */
+  const base = { font:F({}), border:BORDER, alignment:{ vertical:"top", wrapText:true } };
+  for (let r = FIRST; r <= LAST; r++) {
+    const ds = list[r - FIRST];
+    const a = ws.getCell(r, 1); a.value = { formula:statusFormula(r), result:statusResult(ds) }; a.font = F({}); a.border = BORDER; a.alignment = { horizontal:"center", vertical:"top" };
+    COLS.forEach((c, i) => {
+      const x = ws.getCell(r, i + 2); x.fill = solid(INPUT_FILL[c.level]); x.font = base.font; x.border = BORDER; x.alignment = base.alignment;
+      if (c.ui === "date") x.numFmt = "yyyy-mm-dd"; else if (["text", "textarea", "url", "email", "duration", "tags"].includes(c.ui) ) x.numFmt = "@";
+      if (ds) { const val = cellValue(c, ds.values[c.key]); if (val !== null) x.value = val; }
+    });
+  }
+  /* validation (range level) */
+  COLS.forEach((c, i) => {
+    const L_ = colL(i + 2), rng = L_ + FIRST + ":" + L_ + LAST, tl = L_ + FIRST;
+    let dv = null;
+    if (c.ui === "select") dv = { type:"list", allowBlank:true, formulae:[NAME_OF[c.vocab]], showErrorMessage:true, errorStyle:"stop", errorTitle:"Not in list", error:"Please pick a value from the drop-down list." };
+    else if (c.ui === "multiselect") dv = { type:"list", allowBlank:true, formulae:[NAME_OF[c.vocab]], showErrorMessage:false, showInputMessage:true, promptTitle:c.label.slice(0, 32), prompt:"Pick from list; separate several with ';'" };
+    else if (c.ui === "bool") dv = { type:"list", allowBlank:true, formulae:['"Yes,No"'], showErrorMessage:true, errorTitle:"Yes or No", error:"Choose Yes or No." };
+    else if (c.ui === "int") dv = { type:"whole", operator:"greaterThanOrEqual", allowBlank:true, formulae:[0], showErrorMessage:true, errorTitle:"Whole number", error:"Enter a whole number, 0 or greater." };
+    else if (c.ui === "decimal") dv = { type:"decimal", operator:"greaterThanOrEqual", allowBlank:true, formulae:[0], showErrorMessage:true, errorTitle:"Number", error:"Enter a number, 0 or greater." };
+    else if (c.ui === "date") dv = { type:"date", operator:"between", allowBlank:true, formulae:[new Date(Date.UTC(1900, 0, 1)), new Date(Date.UTC(2100, 11, 31))], showErrorMessage:true, errorTitle:"Date", error:"Enter a valid date (YYYY-MM-DD)." };
+    else if (c.ui === "url" || (c.ui === "tags" && c.kind === "url")) dv = { type:"custom", allowBlank:true, formulae:['OR(LEFT(' + tl + ',7)="http://",LEFT(' + tl + ',8)="https://")'], showErrorMessage:true, errorStyle:"warning", errorTitle:"URL expected", error:"This field should be a web address starting with http:// or https://. Keep it anyway?" };
+    else if (c.ui === "email") dv = { type:"custom", allowBlank:true, formulae:['ISNUMBER(FIND("@",' + tl + '))'], showErrorMessage:true, errorStyle:"warning", errorTitle:"Email expected", error:"This does not look like an email address. Keep it anyway?" };
+    else if (c.ui === "duration") dv = { type:"custom", allowBlank:true, formulae:['LEFT(' + tl + ',1)="P"'], showErrorMessage:true, errorStyle:"warning", errorTitle:"ISO 8601 duration", error:"Use ISO 8601 durations such as P1D (1 day), P1M (1 month), P1Y (1 year). Keep it anyway?" };
+    else if (c.key === "dct:identifier") dv = { type:"custom", allowBlank:true, formulae:['COUNTIF($' + L_ + '$' + FIRST + ':$' + L_ + '$' + LAST + ',' + tl + ')=1'], showErrorMessage:true, errorStyle:"stop", errorTitle:"Duplicate identifier", error:"Each dataset needs a unique identifier (it is already used in another row)." };
+    if (dv) ws.dataValidations.add(rng, dv);
+    if (c.ui === "multiselect") {   // highlight parts that are not in the list (same rule as the Excel template)
+      const x = tl, n = "LEN(" + x + ")-LEN(SUBSTITUTE(" + x + ',";",""))+1';
+      const part = "TRIM(MID(SUBSTITUTE(" + x + ',";",REPT(" ",400)),(ROW($1:$60)-1)*400+1,400))';
+      const bad = "AND(LEN(TRIM(" + x + "))>0,SUMPRODUCT((ROW($1:$60)<=" + n + ")*(1-ISNUMBER(MATCH(" + part + "," + NAME_OF[c.vocab] + ",0))))>0)";
+      ws.addConditionalFormatting({ ref:rng, rules:[{ type:"expression", formulae:[bad], style:{ font:{ color:{ argb:"FF842029" } }, fill:{ type:"pattern", pattern:"solid", bgColor:{ argb:"FFF8D7DA" } } } }] });
+    }
+  });
+  ws.addConditionalFormatting({ ref:"A" + FIRST + ":A" + LAST, rules:[
+    { type:"expression", formulae:['LEFT($A' + FIRST + ',7)="Missing"'], style:{ font:{ color:{ argb:"FF842029" } }, fill:{ type:"pattern", pattern:"solid", bgColor:{ argb:"FFF8D7DA" } } } },
+    { type:"expression", formulae:['$A' + FIRST + '="Complete"'], style:{ font:{ color:{ argb:"FF0F5132" } }, fill:{ type:"pattern", pattern:"solid", bgColor:{ argb:"FFD4EDDA" } } } }] });
+  ws.views = [{ state:"frozen", xSplit:2, ySplit:H, topLeftCell:"C" + FIRST, zoomScale:90 }];
+  ws.autoFilter = { from:{ row:H, column:1 }, to:{ row:LAST, column:NC + 1 } };
+
+  /* Example sheet */
+  wsX.getCell(1, 1).value = "FICTITIOUS EXAMPLE – illustrates how one dataset is described. Do not submit this row."; wsX.getCell(1, 1).font = F({ size:13, color:{ argb:"FFB23B3B" } });
+  COLS.forEach((c, i) => {
+    hdrCellOn(wsX, 2, i + 1, c.label + (c.level === "mandatory" ? " *" : ""), HDR[c.level]);
+    const x = wsX.getCell(3, i + 1); x.value = c.example || null; x.font = F({}); x.alignment = { vertical:"top", wrapText:true }; x.border = BORDER;
+    wsX.getColumn(i + 1).width = WIDTH[c.kind] || 30;
+  });
+  wsX.getRow(2).height = 66; wsX.getRow(3).height = 110; wsX.views = [{ state:"frozen", xSplit:1, ySplit:2 }];
+  function hdrCellOn(sheet, r, cc, value, fill) { const x = sheet.getCell(r, cc); x.value = value; x.font = F({ size:13, color:{ argb:"FFFFFFFF" } }); x.fill = solid(fill); x.alignment = { horizontal:"center", vertical:"middle", wrapText:true }; x.border = BORDER; }
+
+  /* Field guide */
+  const GH = ["#", "Section", "Field (column in 'Datasets')", "Property (EHDS / HealthDCAT-AP)", "Requirement – public", "Requirement – restricted", "Requirement – non-public", "Cardinality (min..max)", "How to fill in", "Description", "Usage note", "Controlled vocabulary", "Example (fictitious)", "Defined in"];
+  GH.forEach((t, i) => hdrCellOn(wsG, 1, i + 1, t, NAVY));
+  const card = (mn, mx) => (mn == null ? 0 : mn) + ".." + (mx == null ? "n" : mx);
+  COLS.forEach((c, i) => {
+    const vals = [i + 1, MODEL.sections[c.section], c.label, c.key.replace(/>/g, " › "), ...c.req3.map(x => LEVEL[x]), card(c.min, c.max), c.how, c.tooltip || "", c.usage || "", c.vocab ? MODEL.vocabs[c.vocab].title : "", c.example || "", c.source];
+    vals.forEach((v, j) => { const x = wsG.getCell(i + 2, j + 1); x.value = (v === "" ? null : v); x.font = F(j >= 4 && j <= 6 ? { color:{ argb:HDR[String(v).toLowerCase()] || "FF000000" } } : {}); x.alignment = { vertical:"top", wrapText:true }; x.border = BORDER; });
+  });
+  const r0 = COLS.length + 3;
+  wsG.getCell(r0, 1).value = "Not in this template (other classes – to be added in later steps)"; wsG.getCell(r0, 1).font = F({ size:13, color:{ argb:NAVY } });
+  (MODEL.other_class_fields || []).forEach((p, k) => {
+    [[3, p.label], [4, p.path], [5, LEVEL[p.req3[0]]], [6, LEVEL[p.req3[1]]], [7, LEVEL[p.req3[2]]], [8, p.card], [9, "Describes the related class " + p.cls + "; hidden in the explorer's Dataset form"]].forEach(([cc, v]) => { const x = wsG.getCell(r0 + 1 + k, cc); x.value = v; x.font = F({}); });
+  });
+  [6, 28, 40, 42, 16, 16, 16, 13, 48, 60, 72, 30, 42, 16].forEach((w, i) => wsG.getColumn(i + 1).width = w);
+  wsG.views = [{ state:"frozen", xSplit:3, ySplit:1 }]; wsG.autoFilter = { from:{ row:1, column:1 }, to:{ row:COLS.length + 1, column:GH.length } };
+
+  /* Instructions */
+  wsI.getColumn(1).width = 3; wsI.getColumn(2).width = 36; wsI.getColumn(3).width = 130;
+  let r = 1;
+  for (const [kind, content] of MODEL.instructions) {
+    const b = wsI.getCell(r, 2), cc = wsI.getCell(r, 3);
+    if (kind === "title") { b.value = content; b.font = F({ size:22, color:{ argb:NAVY } }); wsI.getRow(r).height = 38; }
+    else if (kind === "sub") { b.value = content + "  ·  Exported from the web form on " + new Date().toISOString().slice(0, 10); b.font = F({ size:12, italic:true, color:{ argb:"FF55606E" } }); }
+    else if (kind === "h") { b.value = content; [b, cc].forEach(x => { x.fill = solid(NAVY); x.font = F({ size:13, color:{ argb:"FFFFFFFF" } }); }); }
+    else if (kind === "kv") { b.value = content[0]; b.font = F({}); b.alignment = { vertical:"top" }; cc.value = content[1]; cc.font = F({}); cc.alignment = { vertical:"top", wrapText:true }; wsI.getRow(r).height = Math.max(19, 17 * (Math.floor(content[1].length / 110) + 1)); }
+    else if (kind === "legend") { b.value = content[0]; b.font = F({ size:13, color:{ argb:"FFFFFFFF" } }); b.fill = solid("FF" + content[1]); cc.value = content[2]; cc.font = F({}); }
+    r++;
+  }
+  return await wb.xlsx.writeBuffer();
+}
+
+/* ------------------------------------------------------------------ start */
+[["b-help","help"],["b-collapse","collapse"],["b-fold","fold"],["b-unfold","unfold"],["b-clear","trash"],["b-import","upload"],["b-json","file"],["b-download","excel"],["b-add","plus"],["v-table","table"],["v-cards","form"]].forEach(([i, n]) => decorate(i, n));
+document.getElementById("h-title").textContent = "EHDS dataset metadata" + (MODEL.variant === "clinnova" ? " – Clinnova" : "");      // short page header; the full title stays in the Excel file
+{ const hs = document.getElementById("h-sub");
+  hs.textContent = MODEL.release9.release + " · EHDS Dataset class model retrieved " + MODEL.retrieved;
+  hs.title = "Fields come from a snapshot of the EHDS Metadata Model Explorer (acceptance environment) retrieved " + MODEL.retrieved + ". R9 marks the properties that are defined in " + MODEL.release9.release + "; the requirement levels of the snapshot can differ from that release."; }
+document.getElementById("foot").append(
+  el("div", { text:"Fields follow the EHDS Metadata Model Explorer (HealthDCAT-AP), Dataset class, retrieved " + MODEL.retrieved + ". All processing happens in your browser." }),
+  el("div", { class:"cite" }, el("b", { text:"Cite as " }), "Ghosh S, EHDS Dataset Metadata Form: an offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model, ",
+    el("a", { href:"https://doi.org/10.5281/zenodo.25168226", target:"_blank", rel:"noopener", text:"10.5281/zenodo.25168226" })),
+  el("div", { class:"ver" }, "Version " + BUILD + " · ", el("a", { href:"https://cti-lcsb.github.io/ehds-metadata-template/", target:"_blank", rel:"noopener", text:"Project page and other formats" }), " · ", el("a", { href:"https://github.com/CTI-LCSB/ehds-metadata-template", target:"_blank", rel:"noopener", text:"Source code" })));
+datasets = load();
+if (!datasets.length) datasets = [newDataset()];
+renderAll();
+window.EHDSForm = { MODEL, hasUnsavedEntries, parseImport, applyImport, importFile, setView, get view() { return view; }, get datasets() { return datasets; }, addDataset, newDataset, missingFields, issues, buildWorkbook, exportJson, renderAll, refreshAll };
+</script>
+</body>
+</html>

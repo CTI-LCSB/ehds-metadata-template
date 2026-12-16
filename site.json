@@ -1,0 +1,22 @@
+{
+  "title": "EHDS Dataset Metadata Form",
+  "repo": "https://github.com/CTI-LCSB/ehds-metadata-template",
+  "doi": "https://doi.org/10.5281/zenodo.25168226",
+  "forms": [
+    {
+      "id": "ehds",
+      "title": "EHDS – Standard Format",
+      "description": "The original EHDS model (HealthDCAT-AP Release 9 reference, Dataset class): 72 fields.",
+      "file": "forms/ehds.html",
+      "download_name": "EHDS_Dataset_Metadata_Form.html"
+    },
+    {
+      "id": "clinnova",
+      "title": "EHDS – Clinnova Format",
+      "description": "The EHDS model plus Clinnova project fields (\"Forecast\" number of individuals and records): 74 fields.",
+      "file": "forms/clinnova.html",
+      "download_name": "Clinnova_Dataset_Metadata_Form.html"
+    }
+  ],
+  "more": "Further project-specific formats will be listed here when they are created."
+}

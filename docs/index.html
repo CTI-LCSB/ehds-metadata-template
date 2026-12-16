@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EHDS Dataset Metadata Form</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model.">
+<style>
+:root { --navy:#1F3A5F; --blue:#2E75B6; --ink:#1d2733; --muted:#55606E; --line:#CBD3DC; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--ink); background:#E9EEF3; line-height:1.6; }
+header { background:var(--navy); color:#fff; padding:1.1rem 2rem; }
+header h1 { margin:0; font-size:1.25rem; font-weight:400; }
+main { max-width:60rem; margin:0; padding:2rem; }
+h2 { font-size:1.3rem; font-weight:400; color:var(--navy); margin:2.2rem 0 .6rem; }
+h3 { font-size:1.1rem; font-weight:400; color:var(--navy); margin:0 0 .3rem; }
+p { margin:0 0 1rem; }
+a { color:var(--blue); }
+img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:6px; box-shadow:0 1px 3px rgba(20,32,46,.15); margin:.5rem 0 1rem; }
+code { background:#fff; padding:.05rem .3rem; border-radius:4px; font-size:.9em; }
+pre { background:#fff; border:1px solid var(--line); border-radius:6px; padding:.8rem 1rem; overflow:auto; }
+pre code { padding:0; }
+.cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(25rem, 1fr)); gap:1rem; }
+.card { background:#fff; border:1px solid var(--line); border-left:6px solid var(--navy); border-radius:6px; padding:1rem 1.2rem; box-shadow:0 1px 3px rgba(20,32,46,.12); }
+.card p { margin:0 0 .8rem; color:var(--muted); }
+.card .actions { margin:0; display:flex; gap:.6rem; flex-wrap:wrap; }
+.btn { display:inline-block; padding:.45rem .9rem; background:var(--navy); color:#fff; border:1px solid var(--navy); border-radius:.4rem; text-decoration:none; font-size:.95rem; }
+.btn.ghost { background:#fff; color:var(--navy); }
+.btn:hover { filter:brightness(1.15); }
+.more { color:var(--muted); font-style:italic; margin-top:.8rem; }
+footer { background:var(--navy); color:#fff; padding:1.2rem 2rem 1.5rem; font-size:.9rem; }
+footer a { color:#BBD9F7; }
+</style>
+</head>
+<body>
+<header><h1>EHDS Dataset Metadata Form: an offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model</h1></header>
+<main>
+<p>The European Health Data Space (EHDS) requires data holders to describe their datasets with a common metadata model, HealthDCAT-AP. The forms refer to <a href="https://data.health.europa.eu/healthdcat-ap/releases/release-9/" target="_blank" rel="noopener">HealthDCAT-AP Release 9</a> (draft specification, 2026-05). This tool helps data holders prepare that description without installing software or sending data to a server.</p>
+<section class="forms" id="forms"><h2>Forms</h2><div class="cards"><article class="card">
+  <h3>EHDS – Standard Format</h3>
+  <p>The original EHDS model (HealthDCAT-AP Release 9 reference, Dataset class): 72 fields.</p>
+  <p class="actions"><a class="btn" href="forms/ehds.html">Open the form</a></p>
+</article>
+<article class="card">
+  <h3>EHDS – Clinnova Format</h3>
+  <p>The EHDS model plus Clinnova project fields (&quot;Forecast&quot; number of individuals and records): 74 fields.</p>
+  <p class="actions"><a class="btn" href="forms/clinnova.html">Open the form</a></p>
+</article></div><p class="more">Further project-specific formats will be listed here when they are created.</p></section>
+<h3>What it is</h3>
+<p>Each form is a single self-contained HTML file that runs in your browser. All processing happens locally: entries are autosaved in the browser and are never transmitted.</p>
+<h3>Two views</h3>
+<ul><li><strong>Table view (default):</strong> one row per dataset and one column per field, like a spreadsheet. Column sections can be folded, and a read-only <strong>Example</strong> row shows a fictitious dataset (never saved or exported).</li><li><strong>Form view:</strong> one form per dataset, with tabs for the sections. One dataset is open at a time.</li></ul>
+<h3>HealthDCAT-AP Release 9 marker</h3>
+<p>Next to the property name of a field, a small <strong>R9</strong> marker shows that the property is defined in <a href="https://data.health.europa.eu/healthdcat-ap/releases/release-9/" target="_blank" rel="noopener">HealthDCAT-AP Release 9</a> (draft specification, 2026-05). Only the presence of the property is checked, not its requirement level, which can differ (Release 9 is stricter for several fields). The model itself is a snapshot of the EHDS Metadata Model Explorer (acceptance environment) and was not changed. Fields without a marker are not confirmed in Release 9, including the Clinnova extension fields. The list and the method are in <code>src/webapp/release9.json</code>.</p>
+<h3>Saving, opening and exporting</h3>
+<ul><li><strong>Save &gt; Download as JSON</strong> writes everything you entered to a JSON file. <strong>Open &gt; Import JSON</strong> reads such a file later and adds its datasets to the form, so you can continue where you left off.</li><li><strong>Export &gt; Export as Excel</strong> creates an Excel workbook with drop-downs, validation and a field guide. An Excel file cannot be imported back into the form: use the JSON file to continue later.</li><li>The browser also keeps an autosaved copy, but clearing the browser data, using a private window or switching computer loses it. If you close the page without a JSON file of your latest changes, the browser asks you to confirm.</li></ul>
+<h3>Limits</h3>
+<p>The tool is not an official EHDS or European Commission product, and it does not submit anything to a catalogue. It covers the Dataset class only (no distributions yet). It was tested in a simulated browser and in headless Chrome rather than across all browsers. It bundles the ExcelJS library (MIT licence, see <code>THIRD-PARTY-NOTICES.md</code>).</p>
+<h3>Cite as</h3>
+<p>Ghosh S, EHDS Dataset Metadata Form: an offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model, <a href="https://doi.org/10.5281/zenodo.25168226" target="_blank" rel="noopener">10.5281/zenodo.25168226</a></p>
+</main>
+<footer>
+<div><a href="https://github.com/CTI-LCSB/ehds-metadata-template">Source code on GitHub</a> · <a href="https://github.com/CTI-LCSB/ehds-metadata-template/blob/main/LICENSE">MIT licence</a> · <a href="https://github.com/CTI-LCSB/ehds-metadata-template/blob/main/THIRD-PARTY-NOTICES.md">Third-party notices</a> · <a href="https://doi.org/10.5281/zenodo.25168226">DOI</a></div>
+</footer>
+</body>
+</html>

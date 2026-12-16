@@ -1,0 +1,5418 @@
+{
+ "retrieved": "2026-12-11",
+ "note": "language restricted to the 24 official EU languages; deprecated country entries kept here but excluded from the workbook",
+ "vocabularies": {
+  "country": {
+   "scheme": "http://publications.europa.eu/resource/authority/country",
+   "concepts": [
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/IDN",
+     "label": "Indonesia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/AUS",
+     "label": "Australia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/AUT",
+     "label": "Austria",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BEL",
+     "label": "Belgium",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BGR",
+     "label": "Bulgaria",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CYP",
+     "label": "Cyprus",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CZE",
+     "label": "Czechia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/DEU",
+     "label": "Germany",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/DNK",
+     "label": "Denmark",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ESP",
+     "label": "Spain",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/EST",
+     "label": "Estonia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/FIN",
+     "label": "Finland",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/FRA",
+     "label": "France",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GBR",
+     "label": "United Kingdom",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GRC",
+     "label": "Greece",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/HRV",
+     "label": "Croatia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/HUN",
+     "label": "Hungary",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/IRL",
+     "label": "Ireland",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ITA",
+     "label": "Italy",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LTU",
+     "label": "Lithuania",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LUX",
+     "label": "Luxembourg",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LVA",
+     "label": "Latvia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MCO",
+     "label": "Monaco",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MLT",
+     "label": "Malta",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NLD",
+     "label": "Netherlands",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/POL",
+     "label": "Poland",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PRT",
+     "label": "Portugal",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ROU",
+     "label": "Romania",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/RUS",
+     "label": "Russia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SVK",
+     "label": "Slovakia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SVN",
+     "label": "Slovenia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SWE",
+     "label": "Sweden",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/VNM",
+     "label": "Viet Nam",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BRA",
+     "label": "Brazil",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CSK",
+     "label": "Czechoslovakia",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SYC",
+     "label": "Seychelles",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MKD",
+     "label": "North Macedonia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NOR",
+     "label": "Norway",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CHE",
+     "label": "Switzerland",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CIV",
+     "label": "Côte d’Ivoire",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CMR",
+     "label": "Cameroon",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/EUR",
+     "label": "European Union",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GEO",
+     "label": "Georgia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GHA",
+     "label": "Ghana",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GNB",
+     "label": "Guinea-Bissau",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/KOR",
+     "label": "Republic of Korea",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MYS",
+     "label": "Malaysia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/OP_DATPRO",
+     "label": "Provisional data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SEN",
+     "label": "Senegal",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TGO",
+     "label": "Togo",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TTO",
+     "label": "Trinidad and Tobago",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LIE",
+     "label": "Liechtenstein",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/AZE",
+     "label": "Azerbaijan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LBN",
+     "label": "Lebanon",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/IND",
+     "label": "India",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MRT",
+     "label": "Mauritania",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PER",
+     "label": "Peru",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TUR",
+     "label": "Türkiye",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/DZA",
+     "label": "Algeria",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ISL",
+     "label": "Iceland",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/URY",
+     "label": "Uruguay",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BGD",
+     "label": "Bangladesh",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CAN",
+     "label": "Canada",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/EGY",
+     "label": "Egypt",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/UKR",
+     "label": "Ukraine",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GNQ",
+     "label": "Equatorial Guinea",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MUS",
+     "label": "Mauritius",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SRB",
+     "label": "Serbia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ALB",
+     "label": "Albania",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ARM",
+     "label": "Armenia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BDI",
+     "label": "Burundi",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BEN",
+     "label": "Benin",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BFA",
+     "label": "Burkina Faso",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CAF",
+     "label": "Central African Republic",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CHN",
+     "label": "China",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/COG",
+     "label": "Congo",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GAB",
+     "label": "Gabon",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/JPN",
+     "label": "Japan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/KAZ",
+     "label": "Kazakhstan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/KGZ",
+     "label": "Kyrgyzstan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MDA",
+     "label": "Moldova",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MDG",
+     "label": "Madagascar",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MLI",
+     "label": "Mali",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MNG",
+     "label": "Mongolia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NER",
+     "label": "Niger",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/RWA",
+     "label": "Rwanda",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SOM",
+     "label": "Somalia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TCD",
+     "label": "Chad",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TJK",
+     "label": "Tajikistan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TKM",
+     "label": "Turkmenistan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/USA",
+     "label": "United States",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ZAR",
+     "label": "Zaire",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/AGO",
+     "label": "Angola",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MAC",
+     "label": "Macao",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/YUG",
+     "label": "Yugoslavia",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/THA",
+     "label": "Thailand",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CHL",
+     "label": "Chile",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/JOR",
+     "label": "Jordan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/FJI",
+     "label": "Fiji",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PHL",
+     "label": "Philippines",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PNG",
+     "label": "Papua New Guinea",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GTM",
+     "label": "Guatemala",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NPL",
+     "label": "Nepal",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MAR",
+     "label": "Morocco",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/AND",
+     "label": "Andorra",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/UZB",
+     "label": "Uzbekistan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PAK",
+     "label": "Pakistan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ARG",
+     "label": "Argentina",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LKA",
+     "label": "Sri Lanka",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/HKG",
+     "label": "Hong Kong",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GIN",
+     "label": "Guinea",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MEX",
+     "label": "Mexico",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/IRN",
+     "label": "Iran",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/AFG",
+     "label": "Afghanistan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ARE",
+     "label": "United Arab Emirates",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ATG",
+     "label": "Antigua and Barbuda",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BHR",
+     "label": "Bahrain",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BHS",
+     "label": "Bahamas",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BLR",
+     "label": "Belarus",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BLZ",
+     "label": "Belize",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BOL",
+     "label": "Bolivia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BRB",
+     "label": "Barbados",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BRN",
+     "label": "Brunei",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BTN",
+     "label": "Bhutan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BWA",
+     "label": "Botswana",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/COL",
+     "label": "Colombia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/COM",
+     "label": "Comoros",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CPV",
+     "label": "Cabo Verde",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CRI",
+     "label": "Costa Rica",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CUB",
+     "label": "Cuba",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/DJI",
+     "label": "Djibouti",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/DMA",
+     "label": "Dominica",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/DOM",
+     "label": "Dominican Republic",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ECU",
+     "label": "Ecuador",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ETH",
+     "label": "Ethiopia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GMB",
+     "label": "The Gambia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GRD",
+     "label": "Grenada",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GUY",
+     "label": "Guyana",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/HND",
+     "label": "Honduras",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/HTI",
+     "label": "Haiti",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/IRQ",
+     "label": "Iraq",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ISR",
+     "label": "Israel",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/JAM",
+     "label": "Jamaica",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/KEN",
+     "label": "Kenya",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/KIR",
+     "label": "Kiribati",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/KNA",
+     "label": "Saint Kitts and Nevis",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/KWT",
+     "label": "Kuwait",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LAO",
+     "label": "Laos",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LBR",
+     "label": "Liberia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LBY",
+     "label": "Libya",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LCA",
+     "label": "Saint Lucia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MDV",
+     "label": "Maldives",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MMR",
+     "label": "Myanmar/Burma",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MOZ",
+     "label": "Mozambique",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MWI",
+     "label": "Malawi",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NGA",
+     "label": "Nigeria",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NIC",
+     "label": "Nicaragua",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NRU",
+     "label": "Naoero",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NZL",
+     "label": "New Zealand",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/OMN",
+     "label": "Oman",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PAN",
+     "label": "Panama",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PRY",
+     "label": "Paraguay",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/QAT",
+     "label": "Qatar",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SAU",
+     "label": "Saudi Arabia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SDN",
+     "label": "Sudan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SGP",
+     "label": "Singapore",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SLB",
+     "label": "Solomon Islands",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SLE",
+     "label": "Sierra Leone",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SLV",
+     "label": "El Salvador",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SMR",
+     "label": "San Marino",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/STP",
+     "label": "São Tomé and Príncipe",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SUN",
+     "label": "Soviet Union",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SUR",
+     "label": "Suriname",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SWZ",
+     "label": "Eswatini",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SYR",
+     "label": "Syria",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TON",
+     "label": "Tonga",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TUN",
+     "label": "Tunisia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TUV",
+     "label": "Tuvalu",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TZA",
+     "label": "Tanzania",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/UGA",
+     "label": "Uganda",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/VCT",
+     "label": "Saint Vincent and the Grenadines",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/VEN",
+     "label": "Venezuela",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/VUT",
+     "label": "Vanuatu",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/WSM",
+     "label": "Samoa",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/YEM",
+     "label": "Yemen",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ZAF",
+     "label": "South Africa",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ZMB",
+     "label": "Zambia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ZWE",
+     "label": "Zimbabwe",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NAM",
+     "label": "Namibia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BIH",
+     "label": "Bosnia and Herzegovina",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/COD",
+     "label": "Democratic Republic of the Congo",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/KHM",
+     "label": "Cambodia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/YMD",
+     "label": "North Yemen",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/VAT",
+     "label": "Holy See",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MNE",
+     "label": "Montenegro",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TWN",
+     "label": "Taiwan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PSE",
+     "label": "Palestine*",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XKX",
+     "label": "Kosovo*",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/DDR",
+     "label": "German Democratic Republic",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/FSM",
+     "label": "Micronesia",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/LSO",
+     "label": "Lesotho",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MHL",
+     "label": "Marshall Islands",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PLW",
+     "label": "Palau",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PRK",
+     "label": "North Korea",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/1A0",
+     "label": "Kosovo",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/AFI",
+     "label": "French Afar and Issas",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ATA",
+     "label": "Antarctica",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BUR",
+     "label": "Burma",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BYS",
+     "label": "Belarus",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CTE",
+     "label": "Canton and Enderbury Islands",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/DHY",
+     "label": "Dahomey",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ERI",
+     "label": "Eritrea",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/FXX",
+     "label": "Metropolitan France",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GEL",
+     "label": "Gilbert and Ellice Islands",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GGY",
+     "label": "Guernsey",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/HVO",
+     "label": "Upper Volta",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/IMN",
+     "label": "Isle of Man",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/JEY",
+     "label": "Jersey",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/JTN",
+     "label": "Johnston Island",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MID",
+     "label": "Midway Islands",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NHB",
+     "label": "New Hebrides",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NTZ",
+     "label": "Neutral Zone",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PCZ",
+     "label": "Panama Canal Zone",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PUS",
+     "label": "US Miscellaneous Pacific Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/USA"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/RHO",
+     "label": "Southern Rhodesia",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SCG",
+     "label": "Serbia and Montenegro",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SKM",
+     "label": "Sikkim",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SSD",
+     "label": "South Sudan",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TLS",
+     "label": "Timor-Leste",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TMP",
+     "label": "East Timor",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/VDR",
+     "label": "Democratic Republic of Vietnam",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/WAK",
+     "label": "Wake Island",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XBI",
+     "label": "Biafra",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XDST",
+     "label": "disputed region",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XKA",
+     "label": "Democratic Kampuchea",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XKM",
+     "label": "People’s Republic of Kampuchea",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XMAZ",
+     "label": "marine zone",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XUCT",
+     "label": "unclaimed territory",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ZR0",
+     "label": "Zaire",
+     "broader": [],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XAC",
+     "label": "Ashmore and Cartier Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/AUS"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/HMD",
+     "label": "Heard Island and McDonald Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/AUS"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NFK",
+     "label": "Norfolk Island",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/AUS"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CXR",
+     "label": "Christmas Island",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/AUS"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CCK",
+     "label": "Cocos (Keeling) Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/AUS"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XNC",
+     "label": "areas of the Republic of Cyprus in which the Government of the Republic of Cyprus does not exercise effective control",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/CYP"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XBH",
+     "label": "Büsingen",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/DEU"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XIH",
+     "label": "Heligoland",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/DEU"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GRL",
+     "label": "Greenland",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/DNK"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/FRO",
+     "label": "Faroes",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/DNK"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XIC",
+     "label": "Canary Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/ESP"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XSC",
+     "label": "Ceuta",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/ESP"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XSM",
+     "label": "Melilla",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/ESP"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ALA",
+     "label": "Åland Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FIN"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/WLF",
+     "label": "Wallis and Futuna",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SPM",
+     "label": "Saint Pierre and Miquelon",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PYF",
+     "label": "French Polynesia",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/REU",
+     "label": "Réunion",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MTQ",
+     "label": "Martinique",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MYT",
+     "label": "Mayotte",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NCL",
+     "label": "New Caledonia",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MAF",
+     "label": "Saint Martin",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/FQ0",
+     "label": "French Southern and Antarctic Lands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GLP",
+     "label": "Guadeloupe",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GUF",
+     "label": "French Guiana",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CPT",
+     "label": "Clipperton",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ATF",
+     "label": "French Southern and Antarctic Lands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BLM",
+     "label": "Saint Barthélemy",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/FRA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BMU",
+     "label": "Bermuda",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GIB",
+     "label": "Gibraltar",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXI",
+     "label": "Northern Ireland",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XNY",
+     "label": "Nyasaland",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/VGB",
+     "label": "British Virgin Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TCA",
+     "label": "Turks and Caicos Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XAD",
+     "label": "United Kingdom Sovereign Base Areas of Akrotiri and Dhekelia",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XBA",
+     "label": "Basutoland",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PCN",
+     "label": "Pitcairn Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SGS",
+     "label": "South Georgia and the South Sandwich Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SHN",
+     "label": "Saint Helena, Ascension and Tristan da Cunha",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/IOT",
+     "label": "British Indian Ocean Territory",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MSR",
+     "label": "Montserrat",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CYM",
+     "label": "Cayman Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/FLK",
+     "label": "Falkland Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/AIA",
+     "label": "Anguilla",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ATB",
+     "label": "British Antarctic Territory",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GBR"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XMA",
+     "label": "Mount Athos",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GRC"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XCI",
+     "label": "Campione d’Italia",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/ITA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XLI",
+     "label": "Livigno",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/ITA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XLL",
+     "label": "Italian waters of Lake Lugano",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/ITA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SXM",
+     "label": "Sint Maarten",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NLD"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BES",
+     "label": "Bonaire, Sint Eustatius and Saba",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NLD"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ABW",
+     "label": "Aruba",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NLD"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ANT",
+     "label": "Netherlands Antilles",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NLD"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CUW",
+     "label": "Curaçao",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NLD"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XPM",
+     "label": "Madeira",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/PRT"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XPA",
+     "label": "Azores",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/PRT"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/BVT",
+     "label": "Bouvet Island",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NOR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ATN",
+     "label": "Dronning Maud Land",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NOR"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/SJM",
+     "label": "Svalbard and Jan Mayen",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NOR"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XSL",
+     "label": "Somaliland",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/SOM"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PCI",
+     "label": "Trust Territory of the Pacific Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/USA"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/MNP",
+     "label": "Northern Mariana Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/USA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/GUM",
+     "label": "Guam",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/USA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ASM",
+     "label": "American Samoa",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/USA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/VIR",
+     "label": "US Virgin Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/USA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/UMI",
+     "label": "United States Minor Outlying Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/USA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/PRI",
+     "label": "Puerto Rico",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/USA"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XLF",
+     "label": "Fezzan",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/LBY"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/COK",
+     "label": "Cook Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NZL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/NIU",
+     "label": "Niue",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NZL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/TKL",
+     "label": "Tokelau",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NZL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XWS",
+     "label": "Western Samoa",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/NZL"
+     ],
+     "deprecated": true
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XGS",
+     "label": "Gaza Strip",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/PSE"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/CRQ",
+     "label": "Sark",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/GGY"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XJL",
+     "label": "Latrun no man’s land",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XZA",
+     "label": "Machias Seal Island",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XZB",
+     "label": "Rincón de Artigas",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XZC",
+     "label": "Brazilian Island",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXW",
+     "label": "Belize/Guatemala",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXY",
+     "label": "Essequibo",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXU",
+     "label": "Abyei region",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXZ",
+     "label": "disputed part of Kuril islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ",
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXN",
+     "label": "Senkaku Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST",
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXL",
+     "label": "Navassa Island",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ",
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXM",
+     "label": "Scarborough Reef",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ",
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXS",
+     "label": "Chagos Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXT",
+     "label": "Sapodilla Cayes",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXP",
+     "label": "China/Philippines/Viet Nam/Taiwan/Malaysia",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST",
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXR",
+     "label": "Gabon/Equatorial Guinea",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXD",
+     "label": "Arunachal Pradesh",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXE",
+     "label": "China/India",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXB",
+     "label": "Spratly Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ",
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXC",
+     "label": "Aksai Chin",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXH",
+     "label": "Jammu and Kashmir",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXJ",
+     "label": "Liancourt Rocks",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST",
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXF",
+     "label": "Hala’ib Triangle",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXG",
+     "label": "Ilemi Triangle",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXA",
+     "label": "Paracel Islands",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST",
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/ESH",
+     "label": "Western Sahara",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XDST"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XIN",
+     "label": "international waters",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XHS",
+     "label": "high seas",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XEU",
+     "label": "EU waters",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXO",
+     "label": "Juan de Nova, Glorioso, Europa, Tromelin, Bassas da India",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ",
+      "http://publications.europa.eu/resource/authority/country/ATF"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XSV",
+     "label": "Fisheries Protection Zone around Svalbard",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XSG",
+     "label": "Senegal/Guinea-Bissau",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XQP",
+     "label": "Colombia/Jamaica",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XQR",
+     "label": "Japan/South Korea",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XJM",
+     "label": "Fisheries zone around Jan Mayen",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XME",
+     "label": "Melanesia",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XMAZ"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/country/XXV",
+     "label": "Bir Tawil",
+     "broader": [
+      "http://publications.europa.eu/resource/authority/country/XUCT"
+     ],
+     "deprecated": false
+    }
+   ]
+  },
+  "language": {
+   "scheme": "http://publications.europa.eu/resource/authority/language",
+   "concepts": [
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/BUL",
+     "label": "Bulgarian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/CES",
+     "label": "Czech",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/DAN",
+     "label": "Danish",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/DEU",
+     "label": "German",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/ELL",
+     "label": "Greek",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/ENG",
+     "label": "English",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/EST",
+     "label": "Estonian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/FIN",
+     "label": "Finnish",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/FRA",
+     "label": "French",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/GLE",
+     "label": "Irish",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/HRV",
+     "label": "Croatian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/HUN",
+     "label": "Hungarian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/ITA",
+     "label": "Italian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/LAV",
+     "label": "Latvian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/LIT",
+     "label": "Lithuanian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/MLT",
+     "label": "Maltese",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/NLD",
+     "label": "Dutch",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/POL",
+     "label": "Polish",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/POR",
+     "label": "Portuguese",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/RON",
+     "label": "Romanian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/SLK",
+     "label": "Slovak",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/SLV",
+     "label": "Slovenian",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/SPA",
+     "label": "Spanish",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/language/SWE",
+     "label": "Swedish",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "frequency": {
+   "scheme": "http://publications.europa.eu/resource/authority/frequency",
+   "concepts": [
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/OTHER",
+     "label": "other",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/10MIN",
+     "label": "every ten minutes",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/12HRS",
+     "label": "every twelve hours",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/15MIN",
+     "label": "every fifteen minutes",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/1MIN",
+     "label": "every minute",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/30MIN",
+     "label": "every thirty minutes",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/5MIN",
+     "label": "every five minutes",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
+     "label": "annual",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/ANNUAL_2",
+     "label": "semiannual",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/ANNUAL_3",
+     "label": "three times a year",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/AS_NEEDED",
+     "label": "as needed",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/BIDECENNIAL",
+     "label": "bidecennial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/BIENNIAL",
+     "label": "biennial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/BIHOURLY",
+     "label": "bihourly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/BIMONTHLY",
+     "label": "bimonthly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/BIWEEKLY",
+     "label": "biweekly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/CONT",
+     "label": "continuous",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+     "label": "daily",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/DAILY_2",
+     "label": "twice a day",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/DECENNIAL",
+     "label": "decennial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/HOURLY",
+     "label": "hourly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+     "label": "irregular",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/MONTHLY",
+     "label": "monthly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/MONTHLY_2",
+     "label": "semimonthly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/MONTHLY_3",
+     "label": "three times a month",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/NEVER",
+     "label": "never",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/NOT_PLANNED",
+     "label": "not planned",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/OP_DATPRO",
+     "label": "Provisional data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/QUADRENNIAL",
+     "label": "quadrennial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/QUARTERLY",
+     "label": "quarterly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/QUINQUENNIAL",
+     "label": "quinquennial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/SEXENNIAL",
+     "label": "sexennial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/TRIDECENNIAL",
+     "label": "tridecennial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/TRIENNIAL",
+     "label": "triennial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/TRIHOURLY",
+     "label": "trihourly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/UNKNOWN",
+     "label": "unknown",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/UPDATE_CONT",
+     "label": "continuously updated",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/WEEKLY_2",
+     "label": "semiweekly",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/WEEKLY_3",
+     "label": "three times a week",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/WEEKLY_5",
+     "label": "five times a week",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/frequency/WEEKLY",
+     "label": "weekly",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "dataset-type": {
+   "scheme": "http://publications.europa.eu/resource/authority/dataset-type",
+   "concepts": [
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/ATTO_LEX",
+     "label": "ATTO table – EUR-Lex domain",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/ATTO_PUB",
+     "label": "ATTO table – Publications domain",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/NAL",
+     "label": "Named authority list",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/THESAURUS",
+     "label": "Thesaurus",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/ONTOLOGY",
+     "label": "Ontology",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/MAPPING",
+     "label": "Mapping",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/RELEASE",
+     "label": "Release",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/SCHEMA",
+     "label": "Schema",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/APROF",
+     "label": "Application profile",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST",
+     "label": "Code list",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/CORE_COMP",
+     "label": "Core component",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY",
+     "label": "Directory",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/DOMAIN_MODEL",
+     "label": "Domain model",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/DSCRP_SERV",
+     "label": "Service description",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/GEOSPATIAL",
+     "label": "Geospatial data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/GLOSSARY",
+     "label": "Glossary",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/HVD",
+     "label": "High-value dataset",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/IEPD",
+     "label": "Information exchange package description",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/OP_DATPRO",
+     "label": "Provisional data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/STATISTICAL",
+     "label": "Statistical data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/STYLES",
+     "label": "Style sheets",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/SYNTAX_ECD_SCHEME",
+     "label": "Syntax encoding scheme",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/SYNTHETIC_DATA",
+     "label": "Synthetic data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/TAXONOMY",
+     "label": "Taxonomy",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/TEST_DATA",
+     "label": "Test data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/dataset-type/ENVIRONMENTAL",
+     "label": "Environmental data",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "data-theme": {
+   "scheme": "http://publications.europa.eu/resource/authority/data-theme",
+   "concepts": [
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/AGRI",
+     "label": "Agriculture, fisheries, forestry and food",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/ECON",
+     "label": "Economy and finance",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/EDUC",
+     "label": "Education, culture and sport",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/ENER",
+     "label": "Energy",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+     "label": "Environment",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/GOVE",
+     "label": "Government and public sector",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/HEAL",
+     "label": "Health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/INTR",
+     "label": "International issues",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/JUST",
+     "label": "Justice, legal system and public safety",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/OP_DATPRO",
+     "label": "Provisional data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/REGI",
+     "label": "Regions and cities",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/SOCI",
+     "label": "Population and society",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/TECH",
+     "label": "Science and technology",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "http://publications.europa.eu/resource/authority/data-theme/TRAN",
+     "label": "Transport",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "healthcategories": {
+   "scheme": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories",
+   "concepts": [
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/RQSH",
+     "label": "Data from research cohorts, questionnaires and surveys related to health, after the first publication of the related results",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/HRAD",
+     "label": "Healthcare-related administrative data, including on dispensations, reimbursement claims and reimbursements",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/RMMD",
+     "label": "Data from registries for medicinal products and medical devices",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/EINS",
+     "label": "Health data from biobanks and associated databases",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/PGEH",
+     "label": "Personal electronic health data automatically generated through medical devices",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/NRPE",
+     "label": "Aggregated data on healthcare needs, resources allocated to healthcare, the provision of and access to healthcare, healthcare expenditure and financing",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/HPML",
+     "label": "Other human molecular data such as proteomic, transcriptomic, metabolomic, lipidomic and other omic data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/IDHP",
+     "label": "Data on professional status, and on the specialisation and institution of health professionals involved in the treatment of a natural person",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/EHRS",
+     "label": "Electronic health data from EHRs",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/RPDG",
+     "label": "Data on pathogens that impact human health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/PHDR",
+     "label": "Data from population-based health data registries such as public health registries",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/EMRD",
+     "label": "Other health data from medical devices",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/WELA",
+     "label": "Data from wellness applications",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/DIOH",
+     "label": "Data on factors impacting on health, including socio-economic, environmental and behavioural determinants of health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/MRMR",
+     "label": "Data from medical registries and mortality registries",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/EHCT",
+     "label": "Data from clinical trials, clinical studies, clinical investigations and performance studies subject to Regulation (EU) No 536/2014, Regulation (EU) 2024/1938 of the European Parliament and of the Council34, Regulation (EU) 2017/745 and Regulation (EU) 2017/746",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/healthcategories/HGPD",
+     "label": "Human genetic, epigenomic and genomic data",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "health-theme": {
+   "scheme": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme",
+   "concepts": [
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/LIFECOURSE_HEALTH",
+     "label": "Life-course health: maternal, newborn, child, adolescent & ageing",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/RESPIRATORY_DISEASES",
+     "label": "Respiratory infectious diseases",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/CANCER_DISEASE",
+     "label": "Cancer",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/IMMUNIZATION_DISEASES",
+     "label": "Immunization & vaccine-preventable diseases",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/TROPICAL_DISEASES",
+     "label": "Neglected tropical, parasitic & fungal skin diseases",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/BLOOD_INFECTIONS",
+     "label": "Blood-borne & sexually transmitted infections",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/REPRODUCTIVE_HEALTH",
+     "label": "Sexual & reproductive health and rights",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/MENTAL_HEALTH",
+     "label": "Mental, neurological & substance use",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/VECTOR_DISEASES",
+     "label": "Vector-borne & zoonotic viral diseases",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/SENSORY_HEALTH",
+     "label": "Oral, eye & sensory health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/ENVIRONMENTAL_HEALTH",
+     "label": "Environmental, occupational & radiation health (incl. WASH & urban)",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/NONCOMMUNICABLE_DISEASES",
+     "label": "Noncommunicable diseases – metabolic & cardiopulmonary",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/ENTERIC_INFECTIONS",
+     "label": "Enteric, water- & food-borne infections",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/NUTRITION_SECURITY",
+     "label": "Nutrition & food security",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/CLIMATE_HEALTH",
+     "label": "Climate & planetary health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/HEALTH_SYSTEMS",
+     "label": "Health systems, quality, care models & determinants",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/HEALTH_PRODUCTS",
+     "label": "Health products, technologies, data & research",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/INJURY_PREVENTION",
+     "label": "Injuries, envenoming & drowning",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/EMERGENCY_SETTINGS",
+     "label": "Emergencies, disasters, travel & humanitarian settings",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-theme/ANTIMICROBIAL_CONTROL",
+     "label": "Antimicrobial resistance & infection control",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "health-activity": {
+   "scheme": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity",
+   "concepts": [
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/HEALTHCARE_VISIT",
+     "label": "Healthcare visit",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/HEALTH_REGISTRIES",
+     "label": "National Health Registries",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/HEALTH_SURVEY",
+     "label": "Health survey",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/PROBABILITY_SURVEY",
+     "label": "Probability survey",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/GEOSPATIAL_MONITORING",
+     "label": "Geospatial monitoring",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/ADMISSION_DISCHARGE",
+     "label": "Patient admission, care and discharge",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/LABORATORY_TESTS",
+     "label": "Laboratory tests",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/PATIENT_OUTCOMES",
+     "label": "PROM (Patient-Reported Outcome Measures)",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MEDICAL_DEVICES",
+     "label": "Use of medical devices",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/CENSUS_DATA",
+     "label": "Census data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/ROUTINE_RECORDS",
+     "label": "Routine records (non-health)",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/DISEASE_MONITORING",
+     "label": "Infectious disease monitoring",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/BIOBANK_COLLECTION",
+     "label": "Biobank/sample collection",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MODELS_SIMULATIONS",
+     "label": "Models and simulations",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/RESEARCH_DATABASE",
+     "label": "Dedicated research database",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/EHEALTH_APPLICATION",
+     "label": "eHealth application",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/INSURANCE_CLAIMS",
+     "label": "Claims, insurances and reimbursement",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/CLINICAL_TRIAL",
+     "label": "Clinical trial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/PRESCRIBING_DISPENSING",
+     "label": "Prescribing or dispensing medicines",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MEDICAL_REGISTRY",
+     "label": "Medical registry",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MUNICIPAL_REPOSITORY",
+     "label": "Municipal health data repository",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/AUTOMATIC_GENERATION",
+     "label": "Automatically generated",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/RESEARCH_PROJECT",
+     "label": "Research project",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/OBSERVATIONAL_DATA",
+     "label": "Observational Data",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/SAMPLE_COLLECTIONS",
+     "label": "Sample collections",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/QUALITY_REGISTRIES",
+     "label": "National Medical Quality Registries",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/NONMEDICAL_APPLICATION",
+     "label": "Non-medical application",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/QUALITY_REGISTRY",
+     "label": "Quality Registry",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/ADMINISTRATIVE_PROCESSES",
+     "label": "Administrative processes",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/SURVEILLANCE",
+     "label": "Surveillance",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/HEALTH_SURVEILLANCE",
+     "label": "Public Health Surveillance",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/MEASUREMENTS",
+     "label": "Measurements",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/HOSPITAL_RECORDS",
+     "label": "Hospital records database",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/health-activity/COHORT",
+     "label": "Cohort",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "coding-system": {
+   "scheme": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system",
+   "concepts": [
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ATC",
+     "label": "Anatomical Therapeutic Chemical Classification System",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/EMA-SPOR",
+     "label": "European Medicines Agency Substances, Products, Organisations and Referentials",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICF",
+     "label": "International Classification of Functioning, Disability and Health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/OHDSI-VOCAB",
+     "label": "OHDSI Standardized Vocabularies",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICD-O",
+     "label": "International Classification of Diseases for Oncology",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ORPHACODE",
+     "label": "Orphanet Nomenclature for Rare Diseases",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/EDQM",
+     "label": "European Directorate for the Quality of Medicines & HealthCare Standard Terms",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/UCUM",
+     "label": "Unified Code for Units of Measure",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/NCIT",
+     "label": "National Cancer Institute Thesaurus",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/PROC-CODES-NAT",
+     "label": "National procedure codes",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/UMLS",
+     "label": "Unified Medical Language System",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICD-9-CM",
+     "label": "International Classification of Diseases, 9th Revision, Clinical Modification",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/HGNC",
+     "label": "HUGO Gene Nomenclature Committee Symbols",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/RXNORM",
+     "label": "RxNorm",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ORDO",
+     "label": "Orphanet Rare Disease Ontology",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/MESH",
+     "label": "Medical Subject Headings",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/EMDN",
+     "label": "European Medical Device Nomenclature",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/GMDN",
+     "label": "Global Medical Device Nomenclature",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/NPU",
+     "label": "Nomenclature for Properties and Units",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICPC-3",
+     "label": "International Classification of Primary Care, Third Revision",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/OPS",
+     "label": "Operations and Procedures Coding System",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/SNOMED-CT",
+     "label": "Systematized Nomenclature of Medicine — Clinical Terms",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICPC-2",
+     "label": "International Classification of Primary Care, Second Edition",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/DICOM-CT",
+     "label": "Digital Imaging and Communications in Medicine Controlled Terminology",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/WHODRUG",
+     "label": "WHODrug Global",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICD-11",
+     "label": "International Classification of Diseases, 11th Revision",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICHI",
+     "label": "International Classification of Health Interventions",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICD-10",
+     "label": "International Classification of Diseases, 10th Revision",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/ICD-10-NAT",
+     "label": "National ICD-10 variants",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/HPO",
+     "label": "Human Phenotype Ontology",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/LOINC",
+     "label": "Logical Observation Identifiers Names and Codes",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/coding-system/MEDDRA",
+     "label": "Medical Dictionary for Regulatory Activities",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "standard": {
+   "scheme": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard",
+   "concepts": [
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/FAIRSHARING",
+     "label": "FAIRsharing Application Schema",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL",
+     "label": "Information Model",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/ECRIN-CRMDR",
+     "label": "ECRIN Metadata Schemas",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/TERMINOLOGY-ONTOLOGY-STANDARD",
+     "label": "Terminology and ontology standard",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/CDA",
+     "label": "Clinical Document Architecture",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/DOCUMENT-FORMAT"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/IHE-XDS.b",
+     "label": "IHE Cross-Enterprise Document Sharing - IHE-XDS.b",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/DOCUMENT-FORMAT"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/MESSAGING-STANDARD",
+     "label": "Messaging Standard",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/CDISC-SDTM",
+     "label": "CDISC SDTM",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/ISO-13940",
+     "label": "ISO 13940:2015 (ContSys)",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/API",
+     "label": "API",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/ISO-13606-1",
+     "label": "ISO 13606-1 — EHR Reference Model",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/IEEE-11073-20702",
+     "label": "ISO/IEEE 11073-20702 — Medical DPWS",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/MESSAGING-STANDARD"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/FHIR",
+     "label": "Fast Healthcare Interoperability Resources",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/API"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/HL7",
+     "label": "Health Level Seven Standards",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/MESSAGING-STANDARD"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/DICOM",
+     "label": "Digital Imaging and Communications in Medicine",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/DOCUMENT-FORMAT"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/PHIRI",
+     "label": "PHIRI metadata template",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/DOCUMENT-FORMAT",
+     "label": "Document Format",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/OMOP-CDM",
+     "label": "OMOP CDM",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/IDMP",
+     "label": "ISO IDMP suite / EMA SPOR",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/TERMINOLOGY-ONTOLOGY-STANDARD"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/OPENEHR",
+     "label": "openEHR Specifications",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/HL7-CCOW",
+     "label": "HL7 Context Management Specification (CCOW)",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/API"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INSPIRE",
+     "label": "INSPIRE Metadata Technical Guidance",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/MIABIS",
+     "label": "BBMRI-MIABIS Core",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/INFORMATION-MODEL"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/BEACON",
+     "label": "Global Alliance for Genomics and Health (GA4GH) Beacon",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/API"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/MEDDRA",
+     "label": "Medical Dictionary for Regulatory Activities",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/standard/TERMINOLOGY-ONTOLOGY-STANDARD"
+     ],
+     "deprecated": false
+    }
+   ]
+  },
+  "publisher-type": {
+   "scheme": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type",
+   "concepts": [
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/public-health-institute",
+     "label": "Public health institute",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/administrative-institution",
+     "label": "Administrative institution",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/national-authority",
+     "label": "National authority",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/outpatient-institution",
+     "label": "Outpatient institution",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/healthcare-providers"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/public-health-registry",
+     "label": "Public health registry",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/pathology-registry",
+     "label": "Pathology registry",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/primary-care-org",
+     "label": "Primary care organisation",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/healthcare-providers"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/municipality-or-other-area",
+     "label": "Municipality or other area",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/healthcare-providers"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/healthcare-providers",
+     "label": "Healthcare Providers",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/research-academic-org",
+     "label": "Research and Academic organizations",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-company",
+     "label": "Private company",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/laboratory",
+     "label": "Laboratory",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/other-government-agency",
+     "label": "Other government agency",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/public-health-org",
+     "label": "Public health organisation",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/research-institute-org",
+     "label": "Research institute/organisation",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/research-academic-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/national-cancer-institute",
+     "label": "National Cancer Institute",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/research-academic-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/data-intermediary",
+     "label": "Data intermediary",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/other-company",
+     "label": "Other type of company that somehow collects health data",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/software-manufacturer",
+     "label": "Software manufacturer",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/pharmacy",
+     "label": "Pharmacy",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/quality-registry",
+     "label": "Quality registry",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/other-public-institute",
+     "label": "Other public institutes that collect health data",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/research-academic-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities",
+     "label": "Private Sector Entities",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/non-gov-org",
+     "label": "Non-Governmental Organizations",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/not-for-profit-org",
+     "label": "Not-for profit organisation",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/non-gov-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/university",
+     "label": "University",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/inpatient-institute",
+     "label": "Inpatient institution/Hospital",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/healthcare-providers"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/health-insurance-company-org",
+     "label": "Health insurance company/organisation",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/biobank",
+     "label": "Biobank",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/research-academic-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/regional-authority",
+     "label": "Regional authority",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/mental-health-org",
+     "label": "Mental health organisation",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/healthcare-providers"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/pharma-company",
+     "label": "Pharmaceutical companies",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org",
+     "label": "Government and Public Sector Organizations",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-health-insurance",
+     "label": "Private health insurance",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/research-infra",
+     "label": "Research Infrastructures",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/research-academic-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/stat-agency",
+     "label": "Statistics agency",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/gov-public-sector-org"
+     ],
+     "deprecated": false
+    },
+    {
+     "iri": "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/health-technology-manufacturer",
+     "label": "Health app/technology manufacturer",
+     "broader": [
+      "https://hdeu-dcat.data.health.europa.eu/resource/authority/publisher-type/private-sector-entities"
+     ],
+     "deprecated": false
+    }
+   ]
+  },
+  "personal-data": {
+   "scheme": "https://w3id.org/dpv/pd (DPV 2.2)",
+   "concepts": [
+    {
+     "iri": "https://w3id.org/dpv/pd#Accent",
+     "label": "Accent",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#AccountIdentifier",
+     "label": "Account Identifier",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Age",
+     "label": "Age",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#AgeExact",
+     "label": "Age Exact",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#AgeRange",
+     "label": "Age Range",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#ApartmentOwned",
+     "label": "Apartment Owned",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Association",
+     "label": "Association",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Authenticating",
+     "label": "Authenticating",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#BankAccount",
+     "label": "Bank Account",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Biometric",
+     "label": "Biometric",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#BirthCountry",
+     "label": "Birth Country",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#BirthDate",
+     "label": "Birth Date",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#BirthPlace",
+     "label": "Birth Place",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#BloodType",
+     "label": "Blood Type",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#BrowserFingerprint",
+     "label": "Browser Fingerprint",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CarOwned",
+     "label": "Car Owned",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Character",
+     "label": "Character",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Citizenship",
+     "label": "Citizenship",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#City",
+     "label": "City",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Communication",
+     "label": "Communication",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CommunicationsMetadata",
+     "label": "Communications Metadata",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Connection",
+     "label": "Connection",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Contact",
+     "label": "Contact",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Country",
+     "label": "Country",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Credit",
+     "label": "Credit",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CreditCapacity",
+     "label": "Credit Capacity",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CreditCardNumber",
+     "label": "Credit Card Number",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CreditRecord",
+     "label": "Credit Record",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CreditScore",
+     "label": "Credit Score",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CreditStanding",
+     "label": "Credit Standing",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CreditWorthiness",
+     "label": "Credit Worthiness",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Criminal",
+     "label": "Criminal",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CriminalCharge",
+     "label": "Criminal Charge",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CriminalConviction",
+     "label": "Criminal Conviction",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CriminalPardon",
+     "label": "Criminal Pardon",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#CurrentEmployment",
+     "label": "Current Employment",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#DNACode",
+     "label": "DNA Code",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Demographic",
+     "label": "Demographic",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#DeviceApplications",
+     "label": "Device Applications",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#DeviceBased",
+     "label": "Device Based",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#DeviceOperatingSystem",
+     "label": "Device Operating System",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#DeviceSoftware",
+     "label": "Device Software",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Dialect",
+     "label": "Dialect",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#DigitalFingerprint",
+     "label": "Digital Fingerprint",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Disability",
+     "label": "Disability",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#DisciplinaryAction",
+     "label": "Disciplinary Action",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Dislike",
+     "label": "Dislike",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Divorce",
+     "label": "Divorce",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#DrugTestResult",
+     "label": "Drug Test Result",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Education",
+     "label": "Education",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#EducationExperience",
+     "label": "Education Experience",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#EducationQualification",
+     "label": "Education Qualification",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#EmailAddress",
+     "label": "Email Address",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#EmailAddressPersonal",
+     "label": "Email Address Personal",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#EmailAddressWork",
+     "label": "Email Address Work",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#EmailContent",
+     "label": "Email Content",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Emotion",
+     "label": "Emotion",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#EmploymentHistory",
+     "label": "Employment History",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#EthnicOrigin",
+     "label": "Ethnic Origin",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Ethnicity",
+     "label": "Ethnicity",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#External",
+     "label": "External",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#FacialExpression",
+     "label": "Facial Expression",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#FacialPrint",
+     "label": "Facial Print",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Family",
+     "label": "Family",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#FamilyHealthHistory",
+     "label": "Family Health History",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#FamilyStructure",
+     "label": "Family Structure",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Fetish",
+     "label": "Fetish",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Financial",
+     "label": "Financial",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#FinancialAccount",
+     "label": "Financial Account",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#FinancialAccountNumber",
+     "label": "Financial Account Number",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#FinancialStatus",
+     "label": "Financial Status",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Fingerprint",
+     "label": "Fingerprint",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Friend",
+     "label": "Friend",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#GPSCoordinate",
+     "label": "GPS Coordinate",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Gender",
+     "label": "Gender",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#GeneralReputation",
+     "label": "General Reputation",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Genetic",
+     "label": "Genetic",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Geographic",
+     "label": "Geographic",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#GroupMembership",
+     "label": "Group Membership",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#GroupProfile",
+     "label": "Group Profile",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Health",
+     "label": "Health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#HealthHistory",
+     "label": "Health History",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#HealthRecord",
+     "label": "Health Record",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Height",
+     "label": "Height",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Historical",
+     "label": "Historical",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#HouseNumber",
+     "label": "House Number",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#HouseOwned",
+     "label": "House Owned",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Household",
+     "label": "Household",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#IPAddress",
+     "label": "IP Address",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Identifier",
+     "label": "Identifier",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Identifying",
+     "label": "Identifying",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Income",
+     "label": "Income",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#IncomeBracket",
+     "label": "Income Bracket",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#IndividualHealthHistory",
+     "label": "Individual Health History",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#IndividualProfile",
+     "label": "Individual Profile",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Insurance",
+     "label": "Insurance",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Intention",
+     "label": "Intention",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Interaction",
+     "label": "Interaction",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Interest",
+     "label": "Interest",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Internal",
+     "label": "Internal",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Job",
+     "label": "Job",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#KnowledgeBelief",
+     "label": "Knowledge and Beliefs",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Language",
+     "label": "Language",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#LifeHistory",
+     "label": "Life History",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Like",
+     "label": "Like",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#LoanRecord",
+     "label": "Loan Record",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Locality",
+     "label": "Locality",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Location",
+     "label": "Location",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#MACAddress",
+     "label": "MAC Address",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#MaritalStatus",
+     "label": "Marital Status",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Marriage",
+     "label": "Marriage",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#MedicalHealth",
+     "label": "Medical Health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#MentalHealth",
+     "label": "Mental Health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Mood",
+     "label": "Mood",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Name",
+     "label": "Name",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Nationality",
+     "label": "Nationality",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#OfficialID",
+     "label": "Official ID",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Offspring",
+     "label": "Offspring",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Opinion",
+     "label": "Opinion",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Ownership",
+     "label": "Ownership",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PINCode",
+     "label": "PIN Code",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Parent",
+     "label": "Parent",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Passport",
+     "label": "Passport",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Password",
+     "label": "Password",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PastEmployment",
+     "label": "Past Employment",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PaymentCard",
+     "label": "Payment Card",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PaymentCardExpiry",
+     "label": "Payment Card Expiry",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PaymentCardNumber",
+     "label": "Payment Card Number",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PersonalDocuments",
+     "label": "Personal Documents",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PersonalPossession",
+     "label": "Personal Possession",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PhilosophicalBelief",
+     "label": "Philosophical Belief",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PhysicalAddress",
+     "label": "Physical Address",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PhysicalCharacteristic",
+     "label": "Physical Characteristic",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PhysicalHealth",
+     "label": "Physical Health",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PhysicalTrait",
+     "label": "Physical Trait",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Picture",
+     "label": "Picture",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Piercing",
+     "label": "Piercing",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PoliticalAffiliation",
+     "label": "Political Affiliation",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PoliticalOpinion",
+     "label": "Political Opinion",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PostalCode",
+     "label": "Postal Code",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Preference",
+     "label": "Preference",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Prescription",
+     "label": "Prescription",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PrivacyPreference",
+     "label": "Privacy Preference",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Proclivity",
+     "label": "Proclivity",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Professional",
+     "label": "Professional",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#ProfessionalCertification",
+     "label": "Professional Certification",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#ProfessionalEvaluation",
+     "label": "Professional Evaluation",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#ProfessionalInterview",
+     "label": "Professional Interview",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Profile",
+     "label": "Profile",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PublicLife",
+     "label": "Public Life",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PubliclyAvailableSocialMedia",
+     "label": "Publicly Available Social Media",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Purchase",
+     "label": "Purchase",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#PurchasesAndSpendingHabit",
+     "label": "Purchases and Spending Habit",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Race",
+     "label": "Race",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Reference",
+     "label": "Reference",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Region",
+     "label": "Region",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Relationship",
+     "label": "Relationship",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Religion",
+     "label": "Religion",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#ReligiousBelief",
+     "label": "Religious Belief",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Retina",
+     "label": "Retina",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#RoomNumber",
+     "label": "Room Number",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Salary",
+     "label": "Salary",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Sale",
+     "label": "Sale",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#School",
+     "label": "School",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#SecretText",
+     "label": "Secret Text",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Sexual",
+     "label": "Sexual",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#SexualHistory",
+     "label": "Sexual History",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#SexualPreference",
+     "label": "Sexual Preference",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Sibling",
+     "label": "Sibling",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#SkinTone",
+     "label": "Skin Tone",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Social",
+     "label": "Social",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#SocialMedia",
+     "label": "Social Media",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#SocialMediaCommunication",
+     "label": "Social Media Communication",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#SocialNetwork",
+     "label": "Social Network",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#SocialStatus",
+     "label": "Social Status",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Street",
+     "label": "Street",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Tattoo",
+     "label": "Tattoo",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Tax",
+     "label": "Tax",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#TelephoneNumber",
+     "label": "Telephone Number",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Thought",
+     "label": "Thought",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Tracking",
+     "label": "Tracking",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#TradeUnionMembership",
+     "label": "Trade Union Membership",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Transaction",
+     "label": "Transaction",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Transactional",
+     "label": "Transactional",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#TravelHistory",
+     "label": "Travel History",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#UID",
+     "label": "UID",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#UserAgent",
+     "label": "User agent",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Username",
+     "label": "Username",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#VehicalLicenseNumber",
+     "label": "Vehicle License Number",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#VehicalLicenseRegistration",
+     "label": "Vehicle License Registration",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Vehicle",
+     "label": "Vehicle",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#VehicleLicense",
+     "label": "Vehicle License",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#VoiceCommunicationRecording",
+     "label": "Voice Communication Recording",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#VoiceMail",
+     "label": "Voice Mail",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#Weight",
+     "label": "Weight",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#WorkEnvironment",
+     "label": "Work Environment",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://w3id.org/dpv/pd#WorkHistory",
+     "label": "Work History",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  },
+  "role-code": {
+   "scheme": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml",
+   "concepts": [
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#resourceProvider",
+     "label": "Resource Provider – Party that supplies the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#custodian",
+     "label": "Custodian – Party that accepts accountability and responsibility for the resource and ensures appropriate care and maintenance of the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#owner",
+     "label": "Owner – Party that owns the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#user",
+     "label": "User – Party who uses the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#distributor",
+     "label": "Distributor – Party who distributes the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#originator",
+     "label": "Originator – Party who created the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#pointOfContact",
+     "label": "Point Of Contact – Party who can be contacted for acquiring knowledge about or acquisition of the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#principalInvestigator",
+     "label": "Principal Investigator – Key party responsible for gathering information and conducting research",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#processor",
+     "label": "Processor – Party who has processed the data in a manner such that the resource has been modified",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#publisher",
+     "label": "Publisher – Party who published the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#author",
+     "label": "Author – Party who authored the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#sponsor",
+     "label": "Sponsor – Party who speaks for the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#coAuthor",
+     "label": "Co Author – Party who jointly authors the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#collaborator",
+     "label": "Collaborator – Party who assists with the generation of the resource other than the principal investigator",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#editor",
+     "label": "Editor – Party who reviewed or modified the resource to improve the content",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#mediator",
+     "label": "Mediator – A class of entity that mediates access to the resource and for whom the resource is intended or useful",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#rightsHolder",
+     "label": "Rights Holder – Party owning or managing rights over the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#contributor",
+     "label": "Contributor – Party contributing to the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#funder",
+     "label": "Funder – Party providing monetary support for the resource",
+     "broader": [],
+     "deprecated": false
+    },
+    {
+     "iri": "https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml#stakeholder",
+     "label": "Stakeholder – Party who has an interest in the resource or the use of the resource",
+     "broader": [],
+     "deprecated": false
+    }
+   ]
+  }
+ }
+}
