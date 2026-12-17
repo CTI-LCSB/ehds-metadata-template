@@ -18,6 +18,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 site = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
+import shutil
+FONT_DIR = DOCS / "assets" / "fonts"; FONT_DIR.mkdir(parents=True, exist_ok=True)
+FONTS = [("Barlow", 400, "barlow-400"), ("Barlow", 500, "barlow-500"), ("Barlow", 600, "barlow-600"), ("Barlow", 700, "barlow-700"), ("Barlow Condensed", 600, "barlow-condensed-600")]
+for _f in {f for _, _, f in FONTS}:
+    shutil.copyfile(ROOT / "src" / "webapp" / "vendor" / "fonts" / f"{_f}.woff2", FONT_DIR / f"{_f}.woff2")
+font_css = "".join(f'@font-face {{ font-family:"{fam}"; font-style:normal; font-weight:{w}; font-display:swap; src:url(assets/fonts/{f}.woff2) format("woff2"); }}\n' for fam, w, f in FONTS)
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 
 # ---------------------------------------------------------------- Markdown subset
@@ -92,30 +98,31 @@ page = f'''<!DOCTYPE html>
 <link rel="icon" href="data:,">
 <meta name="description" content="Offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model.">
 <style>
-:root {{ --navy:#1F3A5F; --blue:#2E75B6; --ink:#1d2733; --muted:#55606E; --line:#CBD3DC; }}
+{font_css}:root {{ --navy:#1E3446; --blue:#354859; --ink:#1E3446; --muted:#4B5D6B; --line:#D2D6DA; --sky:#AFDEF6; --sky-bg:#E7F5FC; --display:"Barlow Condensed", "Arial Narrow", Arial, sans-serif; }}
 * {{ box-sizing:border-box; }}
-body {{ margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--ink); background:#E9EEF3; line-height:1.6; }}
+body {{ margin:0; font-family:"Barlow", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size:1.0625rem; color:var(--ink); background:#fff; line-height:1.65; }}
 header {{ background:var(--navy); color:#fff; padding:1.1rem 2rem; }}
-header h1 {{ margin:0; font-size:1.25rem; font-weight:400; }}
+header h1 {{ margin:0; font-family:var(--display); font-size:1.7rem; font-weight:600; line-height:1.2; }}
 main {{ max-width:60rem; margin:0; padding:2rem; }}
-h2 {{ font-size:1.3rem; font-weight:400; color:var(--navy); margin:2.2rem 0 .6rem; }}
-h3 {{ font-size:1.1rem; font-weight:400; color:var(--navy); margin:0 0 .3rem; }}
+h2, h3 {{ font-family:var(--display); font-weight:600; color:var(--navy); line-height:1.25; }}
+h2 {{ font-size:1.9rem; margin:2.4rem 0 .8rem; padding-bottom:.35rem; border-bottom:1px solid var(--line); }}
+h3 {{ font-size:1.4rem; margin:0 0 .3rem; }}
 p {{ margin:0 0 1rem; }}
-a {{ color:var(--blue); }}
-img {{ max-width:100%; height:auto; border:1px solid var(--line); border-radius:6px; box-shadow:0 1px 3px rgba(20,32,46,.15); margin:.5rem 0 1rem; }}
-code {{ background:#fff; padding:.05rem .3rem; border-radius:4px; font-size:.9em; }}
-pre {{ background:#fff; border:1px solid var(--line); border-radius:6px; padding:.8rem 1rem; overflow:auto; }}
-pre code {{ padding:0; }}
+a {{ color:var(--navy); text-decoration:underline; text-underline-offset:2px; }}
+img {{ max-width:100%; height:auto; border:1px solid var(--line); border-radius:6px; margin:.5rem 0 1rem; }}
+code {{ background:#E9EBED; padding:.05rem .3rem; border-radius:4px; font-size:.9em; }}
+pre {{ background:#E9EBED; border-radius:6px; padding:.8rem 1rem; overflow:auto; }}
+pre code {{ padding:0; background:none; }}
 .cards {{ display:grid; grid-template-columns:repeat(auto-fill, minmax(25rem, 1fr)); gap:1rem; }}
-.card {{ background:#fff; border:1px solid var(--line); border-left:6px solid var(--navy); border-radius:6px; padding:1rem 1.2rem; box-shadow:0 1px 3px rgba(20,32,46,.12); }}
+.card {{ background:var(--sky-bg); border-left:5px solid var(--sky); border-radius:6px; padding:1rem 1.2rem; }}
 .card p {{ margin:0 0 .8rem; color:var(--muted); }}
 .card .actions {{ margin:0; display:flex; gap:.6rem; flex-wrap:wrap; }}
-.btn {{ display:inline-block; padding:.45rem .9rem; background:var(--navy); color:#fff; border:1px solid var(--navy); border-radius:.4rem; text-decoration:none; font-size:.95rem; }}
-.btn.ghost {{ background:#fff; color:var(--navy); }}
-.btn:hover {{ filter:brightness(1.15); }}
+.btn {{ display:inline-block; padding:.45rem 1rem; background:var(--navy); color:#fff; border:1px solid var(--navy); border-radius:.4rem; text-decoration:none; font-weight:500; }}
+.btn:hover {{ background:#354859; }}
 .more {{ color:var(--muted); font-style:italic; margin-top:.8rem; }}
-footer {{ background:var(--navy); color:#fff; padding:1.2rem 2rem 1.5rem; font-size:.9rem; }}
-footer a {{ color:#BBD9F7; }}
+.forms h2 {{ margin-top:0; }}
+footer {{ background:var(--navy); color:#fff; padding:1.2rem 2rem 1.5rem; font-size:.95rem; }}
+footer a {{ color:#AFDEF6; }}
 </style>
 </head>
 <body>

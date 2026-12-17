@@ -16,6 +16,15 @@ model["release9"] = json.loads((HERE / "release9.json").read_text(encoding="utf-
 lib = (HERE / "vendor" / "exceljs.min.js").read_text(encoding="utf-8")
 html = (HERE / "app.template.html").read_text(encoding="utf-8")
 
+# Barlow / Barlow Condensed (SIL Open Font License) embedded as base64 so the form stays a single offline file
+import base64
+FONTS = [("Barlow", 400, "barlow-400"), ("Barlow", 500, "barlow-500"), ("Barlow", 600, "barlow-600"), ("Barlow", 700, "barlow-700"), ("Barlow Condensed", 600, "barlow-condensed-600")]
+font_css = "".join(
+    f'@font-face{{font-family:"{fam}";font-style:normal;font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,'
+    + base64.b64encode((HERE / "vendor" / "fonts" / f"{f}.woff2").read_bytes()).decode("ascii") + ') format("woff2")}\n'
+    for fam, w, f in FONTS)
+html = html.replace("/*__FONTS__*/", font_css)
+
 assert "</script" not in lib.lower(), "library contains a closing script tag"
 payload = json.dumps(model, ensure_ascii=False).replace("</", "<\\/")          # keep the JSON from ending the script block
 page_title = f"{model['title']}"
