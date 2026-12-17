@@ -1,5 +1,6 @@
 {
  "variant": "standard",
+ "auto_identifier": null,
  "title": "EHDS dataset metadata – template for data holders",
  "subtitle": "Class: Dataset · Model: HealthDCAT-AP (extension of DCAT-AP v3) · Source: EHDS Metadata Model Explorer, retrieved 2026-12-11",
  "retrieved": "2026-12-11",

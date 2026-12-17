@@ -180,6 +180,7 @@ table.sheet-table { border-collapse:separate; border-spacing:0; table-layout:fix
 .field .pl { margin-bottom:.25rem; }
 .sheet-table th .pl { margin-top:.2rem; }
 .pl .prop { flex:0 1 auto; min-width:0; margin:0 !important; }
+.cl { flex:none; font-family:Arial, Helvetica, sans-serif; font-size:.62rem; font-weight:700; letter-spacing:.03em; line-height:1; padding:.12rem .32rem; border-radius:3px; background:#163b54; color:#fff; border:1px solid #163b54; cursor:help; }
 .r9 { flex:none; font-family:Arial, Helvetica, sans-serif; font-size:.62rem; font-weight:700; letter-spacing:.03em; line-height:1; padding:.12rem .32rem; border-radius:3px; background:#E3EEF9; color:#1F4E79; border:1px solid #9CBFE3; cursor:help; }
 .sheet-table th .prop { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:.2rem; font-size:.68rem; color:#7a8794; font-family:"Courier New", monospace; font-weight:400; }
 .sheet-table .tag { font-size:.68rem; padding:0 .45rem; }
@@ -226,6 +227,7 @@ body.v-table .addrow { margin:.9rem 0 0; }
 .sheet-table th.s3 { --sec:#9A5F0E; --sec2:#B57A28; --tint:#F7EBDA; }
 .sheet-table th.s4 { --sec:#6A3F8E; --sec2:#855AA8; --tint:#EEE4F5; }
 .sheet-table th.s5 { --sec:#A23C3C; --sec2:#BC5656; --tint:#F7E3E3; }
+.sheet-table th.s6 { --sec:#8E3A6B; --sec2:#A85587; --tint:#F5E3EE; }
 .sheet-table thead tr.rA th[class*=" s"], .sheet-table thead tr.rA th.folded { background:var(--sec); }
 .sheet-table thead tr.rB th[class*="s"]:not(.corner) { background:var(--sec2); }
 .sheet-table thead tr.rC th[class*="s"]:not(.corner) { background:var(--tint); border-top:4px solid var(--sec); }
@@ -319,7 +321,7 @@ footer .ver a { color:#BBD9F7; }
 </div>
 <main class="container">
     <article class="notice" id="notice-table">
-    <p><b>One row per dataset, one column per field</b> &ndash; scroll sideways for more fields; the headers and the dataset name stay in view. Cells shaded red are <span class="tag mandatory">Mandatory</span> fields that are still empty; <span class="tag recommended">Recommended</span> and <span class="tag optional">Optional</span> improve quality. Click a section or group name in the header to fold its columns into one narrow column (and again to unfold); <b>?</b> in a column header gives help. A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (only its presence was checked). The grey <b>Example</b> row shows a fictitious dataset; it is read-only, is not exported, and can be hidden. <b>Your entries stay on this computer</b> (saved in this browser, never sent anywhere) &ndash; use Export (Excel) or Save (JSON) to keep or share them. Do not enter personal data of patients.</p>
+    <p><b>One row per dataset, one column per field</b> &ndash; scroll sideways for more fields; the headers and the dataset name stay in view. Cells shaded red are <span class="tag mandatory">Mandatory</span> fields that are still empty; <span class="tag recommended">Recommended</span> and <span class="tag optional">Optional</span> improve quality. Click a section or group name in the header to fold its columns into one narrow column (and again to unfold); <b>?</b> in a column header gives help. A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (only its presence was checked).<span class="cl-only"> A <span class="cl">Clinnova</span> tag marks fields that exist only in the Clinnova format.</span> The grey <b>Example</b> row shows a fictitious dataset; it is read-only, is not exported, and can be hidden. <b>Your entries stay on this computer</b> (saved in this browser, never sent anywhere) &ndash; use Export (Excel) or Save (JSON) to keep or share them. Do not enter personal data of patients.</p>
   </article>
   <article class="notice" id="notice">
     <h2>How this form works</h2>
@@ -327,6 +329,7 @@ footer .ver a { color:#BBD9F7; }
       <li>Describe <b>one dataset per box</b>. Use <b>+ Add another dataset</b> for as many as you need. Only <b>one dataset is open at a time</b> (the active one); click the header of another dataset to open it.</li>
       <li>Fields marked <span class="tag mandatory">Mandatory</span> are needed for a complete record; <span class="tag recommended">Recommended</span> and <span class="tag optional">Optional</span> improve quality. A box shows <i>Complete</i> once all mandatory fields are filled in.</li>
       <li><b>Your entries stay on this computer.</b> They are saved automatically in this browser and are never sent anywhere. Click <b>Export</b> (Excel) or <b>Save</b> (JSON) to keep or share them &ndash; please do this regularly, because clearing the browser data deletes the saved entries.</li>
+      <li class="cl-only">A <span class="cl">Clinnova</span> tag next to a property marks a field that exists only in the Clinnova format (project extension, not part of the EHDS model).</li>
       <li>A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (only its presence was checked, not the requirement level).</li>
       <li>Do not enter personal data of patients &ndash; only descriptive metadata about the dataset.</li>
     </ul>
@@ -348,6 +351,7 @@ function propLine(c, withTitle){
   const shown = c.key.replace(/>/g, " › ");
   const line = el("span", { class:"pl" }, el("span", { class:"prop", text:shown, title:withTitle ? shown : null }));
   if (R9.has(c.key)) line.append(el("span", { class:"r9", text:"R9", title:"Property defined in " + MODEL.release9.release + " (" + MODEL.release9.status + "). Only the presence of the property was checked, not its requirement level." }));
+  if (c.source && c.source.indexOf("Clinnova") === 0) line.append(el("span", { class:"cl", text:"Clinnova", title:"Field that exists only in the Clinnova format (project extension, not part of the EHDS model)" }));
   return line;
 }
 const COLS = MODEL.columns;
@@ -436,7 +440,11 @@ function issues(ds) {
   }
   return out;
 }
-const hasAnyValue = ds => COLS.some(c => !isEmpty(ds.values[c.key]));
+/* Default identifier (Clinnova format): PREFIX-LLL-DDDDD, e.g. CLN-GDT-25156. A dataset whose only entry is such an identifier still counts as untouched. */
+const AUTOID = MODEL.auto_identifier || null;
+const AUTOID_RE = AUTOID ? new RegExp("^" + AUTOID.prefix + "-[A-Z]{" + AUTOID.letters + "}-\\d{" + AUTOID.digits + "}$") : null;
+const isAutoId = (c, v) => !!AUTOID && c.key === AUTOID.key && AUTOID_RE.test(String(v).trim());
+const hasAnyValue = ds => COLS.some(c => !isEmpty(ds.values[c.key]) && !isAutoId(c, ds.values[c.key]));
 
 /* ------------------------------------------------------------------ state + persistence */
 let datasets = [];
@@ -444,6 +452,26 @@ let saveTimer = null;
 function newDataset(values) {
   const v = {}; COLS.forEach(c => v[c.key] = emptyValue(c));
   return { uid: uid(), open: true, tab: 0, values: Object.assign(v, values || {}) };
+}
+function randomInt(n) {            // uniform 0..n-1 from the browser's secure random source (rejection sampling, no modulo bias)
+  const lim = Math.floor(0x100000000 / n) * n, a = new Uint32Array(1);
+  do { crypto.getRandomValues(a); } while (a[0] >= lim);
+  return a[0] % n;
+}
+function generateIdentifier() {
+  if (!AUTOID) return "";
+  const used = new Set(datasets.map(d => String(d.values[AUTOID.key] || "").trim()));
+  for (let tries = 0; tries < 1000; tries++) {
+    let l = ""; for (let i = 0; i < AUTOID.letters; i++) l += String.fromCharCode(65 + randomInt(26));
+    const lo = Math.pow(10, AUTOID.digits - 1), id = AUTOID.prefix + "-" + l + "-" + (lo + randomInt(9 * lo));
+    if (!used.has(id)) return id;
+  }
+  return "";
+}
+function freshDataset(values) {       // a dataset created by the user: gets a default identifier when the format defines one and none is given
+  const ds = newDataset(values);
+  if (AUTOID && isEmpty(ds.values[AUTOID.key])) ds.values[AUTOID.key] = generateIdentifier();
+  return ds;
 }
 function save() {
   clearTimeout(saveTimer);
@@ -583,7 +611,7 @@ function buildCard(ds, index) {
   const badge = el("span", { class:"badge" });
   const head = el("header", { class:"head" }, num, ttl, badge,
     ibtn(ds.open ? "close" : "open", ds.open ? "Collapse" : "Expand", { class:"outline", onclick:() => ds.open ? collapse(ds) : activate(ds) }),
-    ibtn("copy", "Duplicate", { class:"outline", title:"Copy all values into a new dataset (the identifier is left empty)", onclick:() => duplicate(ds) }),
+    ibtn("copy", "Duplicate", { class:"outline", title:"Copy all values into a new dataset (" + (AUTOID ? "it gets a new identifier" : "the identifier is left empty") + ")", onclick:() => duplicate(ds) }),
     ibtn("trash", "Remove", { class:"outline danger", onclick:() => remove(ds) }));
   head.title = ds.open ? "" : "Click to open this dataset";
   head.addEventListener("click", e => { if (!ds.open && !e.target.closest("button")) activate(ds); });
@@ -763,7 +791,7 @@ function buildRow(ds, index, units) {
   const num = el("span", { class:"num" }), ttl = el("span", { class:"ttl" }), badge = el("span", { class:"badge" });
   const head = el("th", { class:"rowhead", scope:"row" }, num, ttl, badge,
     el("div", { class:"acts" },
-      ibtn("copy", "Duplicate", { class:"outline", title:"Copy all values into a new row (the identifier is left empty)", onclick:() => duplicate(ds) }),
+      ibtn("copy", "Duplicate", { class:"outline", title:"Copy all values into a new row (" + (AUTOID ? "it gets a new identifier" : "the identifier is left empty") + ")", onclick:() => duplicate(ds) }),
       ibtn("trash", "Remove", { class:"outline danger", onclick:() => remove(ds) })));
   tr.append(head);
   const cells = new Map(), folds = [];
@@ -961,7 +989,7 @@ function scrollToRow(ds) {
   }, 30);
 }
 function addDataset(values, scroll = true) {
-  const ds = newDataset(values); datasets.forEach(d => d.open = false); ds.open = true; datasets.push(ds); renderAll(); save();
+  const ds = freshDataset(values); datasets.forEach(d => d.open = false); ds.open = true; datasets.push(ds); renderAll(); save();
   if (scroll) { if (view === "table") scrollToRow(ds); else scrollToCard(ds, true); }
   return ds;
 }
@@ -996,7 +1024,7 @@ document.addEventListener("keydown", e => { if (e.key !== "Escape") return; menu
 document.getElementById("b-collapse").addEventListener("click", () => { datasets.forEach(d => d.open = false); renderAll(); save(); });
 document.getElementById("b-clear").addEventListener("click", () => {
   if (datasets.some(hasAnyValue) && !confirm("Delete ALL datasets and everything entered? This cannot be undone. (Download the Excel file first if you want to keep it.)")) return;
-  datasets = [newDataset()]; renderAll(); save();
+  datasets = [freshDataset()]; renderAll(); save();
 });
 document.getElementById("b-download").addEventListener("click", async () => {
   const incomplete = datasets.filter(d => hasAnyValue(d) && missingFields(d).length).length;
@@ -1147,7 +1175,7 @@ importInput.addEventListener("change", () => importFile(importInput.files[0]));
 
 /* ------------------------------------------------------------------ Excel export (same layout as the Excel template) */
 const NAVY = "FF1F3A5F", HDR = { mandatory:"FFB23B3B", recommended:"FF2E75B6", optional:"FF7F8C9B" };
-const SECTION_FILL = ["FF1F3A5F", "FF27567F", "FF2F6F8F", "FF1F3A5F", "FF27567F", "FF2F6F8F"];
+const SECTION_FILL = ["FF1F3A5F", "FF27567F", "FF2F6F8F", "FF1F3A5F", "FF27567F", "FF2F6F8F", "FF1F3A5F"];
 const INPUT_FILL = { mandatory:"FFFDF1F1", recommended:"FFF1F7FC", optional:"FFFFFFFF" };
 const WIDTH = { id:46, text:34, long:58, vocab1:36, vocabn:42, url:42, email:34, date:17, int:17, decimal:17, duration:17, bool:14 };
 const HOW_SHORT = { mandatory:"Mandatory", recommended:"Recommended", optional:"Optional" };
@@ -1306,6 +1334,7 @@ async function buildWorkbook(list) {
 /* ------------------------------------------------------------------ start */
 [["b-help","help"],["b-collapse","collapse"],["b-fold","fold"],["b-unfold","unfold"],["b-clear","trash"],["b-import","upload"],["b-json","file"],["b-download","excel"],["b-add","plus"],["v-table","table"],["v-cards","form"]].forEach(([i, n]) => decorate(i, n));
 document.getElementById("h-title").textContent = "EHDS dataset metadata" + (MODEL.variant === "clinnova" ? " – Clinnova" : "");      // short page header; the full title stays in the Excel file
+if (MODEL.variant !== "clinnova") document.querySelectorAll(".cl-only").forEach(x => x.remove());
 { const hs = document.getElementById("h-sub");
   hs.textContent = MODEL.release9.release + " · EHDS Dataset class model retrieved " + MODEL.retrieved;
   hs.title = "Fields come from a snapshot of the EHDS Metadata Model Explorer (acceptance environment) retrieved " + MODEL.retrieved + ". R9 marks the properties that are defined in " + MODEL.release9.release + "; the requirement levels of the snapshot can differ from that release."; }
@@ -1315,9 +1344,9 @@ document.getElementById("foot").append(
     el("a", { href:"https://doi.org/10.5281/zenodo.25168226", target:"_blank", rel:"noopener", text:"10.5281/zenodo.25168226" })),
   el("div", { class:"ver" }, "Version " + BUILD + " · ", el("a", { href:"https://cti-lcsb.github.io/ehds-metadata-template/", target:"_blank", rel:"noopener", text:"Project page and other formats" }), " · ", el("a", { href:"https://github.com/CTI-LCSB/ehds-metadata-template", target:"_blank", rel:"noopener", text:"Source code" })));
 datasets = load();
-if (!datasets.length) datasets = [newDataset()];
+if (!datasets.length) datasets = [freshDataset()];
 renderAll();
-window.EHDSForm = { MODEL, hasUnsavedEntries, parseImport, applyImport, importFile, setView, get view() { return view; }, get datasets() { return datasets; }, addDataset, newDataset, missingFields, issues, buildWorkbook, exportJson, renderAll, refreshAll };
+window.EHDSForm = { MODEL, freshDataset, generateIdentifier, hasUnsavedEntries, parseImport, applyImport, importFile, setView, get view() { return view; }, get datasets() { return datasets; }, addDataset, newDataset, missingFields, issues, buildWorkbook, exportJson, renderAll, refreshAll };
 </script>
 </body>
 </html>

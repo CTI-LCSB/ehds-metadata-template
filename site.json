@@ -13,7 +13,7 @@
     {
       "id": "clinnova",
       "title": "EHDS – Clinnova Format",
-      "description": "The EHDS model plus Clinnova project fields (\"Forecast\" number of individuals and records): 74 fields.",
+      "description": "The EHDS model plus Clinnova project fields (\"Forecast\" number of individuals and records, and a Computational environment section): 81 fields.",
       "file": "forms/clinnova.html",
       "download_name": "Clinnova_Dataset_Metadata_Form.html"
     }

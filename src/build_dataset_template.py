@@ -44,6 +44,14 @@ VOCABS["access-right"] = {"scheme": _AR.rstrip("/"), "concepts": [
     {"iri": _AR + "RESTRICTED", "label": "Restricted", "broader": [], "deprecated": False},
     {"iri": _AR + "NON_PUBLIC", "label": "Non-public", "broader": [], "deprecated": False},
 ]}
+if VARIANT == "clinnova":
+    # Local list for the Clinnova field "Network stability". These values come from the Clinnova project, not from an
+    # EHDS authority table, so they have no identifier (IRI) and the JSON export records null for them.
+    VOCABS["clinnova-network-risk"] = {"scheme": "", "concepts": [
+        {"iri": "", "label": "Low (probability <= 0.3)", "broader": [], "deprecated": False},
+        {"iri": "", "label": "Medium (0.3 < probability < 0.8)", "broader": [], "deprecated": False},
+        {"iri": "", "label": "High (probability >= 0.8)", "broader": [], "deprecated": False},
+    ]}
 props = shape["shape_def"]["properties"]
 
 # --------------------------------------------------------------------------- vocabularies
@@ -66,7 +74,7 @@ def vocab_entries(name):
         rows = [(c["label"], c["iri"]) for c in cs]
     labels = Counter(r[0] for r in rows)
     rows = [(f"{l} [{i.rsplit('/', 1)[-1].split('#')[-1]}]" if labels[l] > 1 else l, i) for l, i in rows]
-    return rows if name == "access-right" else sorted(rows, key=lambda r: r[0].lower())
+    return rows if name in ("access-right", "clinnova-network-risk") else sorted(rows, key=lambda r: r[0].lower())
 
 VOCAB_TITLES = {
     "language": "Language (EU official languages)", "country": "Country / territory", "frequency": "Update frequency",
@@ -75,11 +83,15 @@ VOCAB_TITLES = {
     "standard": "Standard", "publisher-type": "Organisation type", "personal-data": "Personal data category (DPV)",
     "role-code": "Attribution role (ISO 19115)", "access-right": "Access right (EHDS)",
 }
+if VARIANT == "clinnova":
+    VOCAB_TITLES["clinnova-network-risk"] = "Network stability: risk of disconnections (Clinnova)"
 
 # --------------------------------------------------------------------------- column model
 RANK = {"mandatory": 3, "recommended": 2, "optional": 1}
 SECTIONS = ["1 Identification & versioning", "2 Classification & purpose", "3 Content & coverage",
             "4 Organisations & contacts", "5 Legal basis, access & governance", "6 Quality & related resources"]
+if VARIANT == "clinnova":
+    SECTIONS.append("7 Computational environment")   # Clinnova project extension (federated learning readiness)
 SECTION_OF = {
     "dct:identifier": 0, "adms:identifier": 0, "dct:title": 0, "dct:alternative": 0, "dct:description": 0,
     "dcat:version": 0, "dcat:hasVersion": 0, "adms:versionNotes": 0, "dct:issued": 0, "dct:modified": 0,
@@ -129,6 +141,11 @@ EXAMPLE = {
     "healthdcatap:populationCoverage": "Adults (18+) with type 2 diabetes treated in the region.",
     "healthdcatap:numberOfUniqueIndividuals": "12500", "healthdcatap:numberOfRecords": "98000",
     "clinnova:numberOfUniqueIndividualsForecast": "15000", "clinnova:numberOfRecordsForecast": "120000",
+    "clinnova:gpuAvailable": "Yes", "clinnova:gpuTypeAndNumber": "4 x NVIDIA A100 (40 GB)",
+    "clinnova:externalSoftwareRestricted": "Yes",
+    "clinnova:softwareInUse": "Python 3.11, PyTorch, Docker; R for data preparation.",
+    "clinnova:bandwidth": "Download 1 Gbit/s, upload 200 Mbit/s",
+    "clinnova:networkStability": "Low (probability <= 0.3)", "clinnova:networkLatencyMs": "35",
     "healthdcatap:minTypicalAge": "18", "healthdcatap:maxTypicalAge": "95",
     "dpv:hasPersonalData": "Health; Age", "dcat:temporalResolution": "P1Y", "dcat:spatialResolutionInMeters": "",
     "dct:accrualPeriodicity": "annual", "healthdcatap:hasStructuredData": "Yes",
@@ -231,6 +248,9 @@ cols.sort(key=lambda c: (c["section"],))  # stable: preserves the order establis
 # project extension and are NOT part of the EHDS / HealthDCAT-AP model.
 if VARIANT == "clinnova":
     EXT_SRC = "Clinnova extension (not in the EHDS model)"
+    # New datasets in the Clinnova web form get a default identifier CLN-<3 letters>-<5 digits> (see "auto_identifier" in
+    # the model); the example shows the same pattern. The Excel template has no such default.
+    EXAMPLE["dct:identifier"] = "CLN-GDT-25156"
     for key, base, what in (("healthdcatap:numberOfUniqueIndividuals", "Number of Unique Individuals", "unique individuals"),
                             ("healthdcatap:numberOfRecords", "Number of Records", "records")):
         i = next(n for n, c in enumerate(cols) if c["key"] == key)
@@ -244,6 +264,28 @@ if VARIANT == "clinnova":
                           f"(Clinnova project field; not part of the EHDS model).",
                   usage=f"Clinnova project extension. Whole number; use together with '{base} (Actual)'.")
         cols.insert(i + 1, fc)
+
+    # Computational environment (section 7): information a federated-learning partner needs about the site
+    def comp(key, label, dtype, itype, vocab, tooltip, usage, mx=1):
+        add_col(f"clinnova:{key}", label, f"clinnova:{key}", None, 6, "recommended", False, 0, mx, dtype, itype, vocab,
+                tooltip, usage + " Clinnova project field; not part of the EHDS model.", EXT_SRC,
+                ("recommended", "recommended", "recommended"))
+    comp("gpuAvailable", "GPUs available for on-site training", "xsd:boolean", "checkbox", None,
+         "Are GPUs available for on-site training (yes/no)?", "Answer Yes or No. If Yes, describe the GPUs in 'GPU type and number'.")
+    comp("gpuTypeAndNumber", "GPU type and number", None, "text", None,
+         "Type and number of the GPUs available for on-site training.", "Free text, e.g. '4 x NVIDIA A100 (40 GB)'. Leave empty if there are no GPUs.")
+    comp("externalSoftwareRestricted", "Restrictions on installing or using external software", "xsd:boolean", "checkbox", None,
+         "Are there any restrictions to install or use external software (yes/no)?", "Answer Yes or No.")
+    comp("softwareInUse", "Software already in use", None, "textarea", None,
+         "Software already in use that could be helpful to design federated learning (FL) solutions, including for the data processing part.",
+         "Free text; list the software and, if useful, versions.")
+    comp("bandwidth", "Bandwidth availability", None, "text", None,
+         "Available bandwidth for upload and download.", "Free text, e.g. 'Download 1 Gbit/s, upload 200 Mbit/s'.")
+    comp("networkStability", "Network stability (risk of disconnections)", None, "select", "clinnova-network-risk",
+         "Risk of disconnections: High (probability >= 0.8), Medium (0.3 < probability < 0.8) or Low (probability <= 0.3).",
+         "Pick one value from the list.")
+    comp("networkLatencyMs", "Network latency (ms)", "xsd:decimal", "text", None,
+         "Delay between the sending of the model or data and its reception, in milliseconds.", "Number in milliseconds, e.g. 35.")
 
 # kinds drive validation + width
 def kind(c):
@@ -291,7 +333,7 @@ SHORT = {"mandatory": "Mandatory", "recommended": "Recommended", "optional": "Op
 # --------------------------------------------------------------------------- styling
 NAVY, TEAL, GREY = "1F3A5F", "2E75B6", "8497B0"
 HDR = {"mandatory": "B23B3B", "recommended": "2E75B6", "optional": "7F8C9B"}
-SECTION_FILL = ["1F3A5F", "27567F", "2F6F8F", "1F3A5F", "27567F", "2F6F8F"]
+SECTION_FILL = ["1F3A5F", "27567F", "2F6F8F", "1F3A5F", "27567F", "2F6F8F", "1F3A5F"]
 thin = Side(style="thin", color="BFC7D1")
 BORDER = Border(left=thin, right=thin, top=thin, bottom=thin)
 F_WHITE_B = Font(name="Arial", color="FFFFFF", size=13)
@@ -621,7 +663,7 @@ rows = [
     ("kv", ("Cardinality", "The model's formal cardinality (e.g. 1..n) is shown in the Field guide and can be stricter than the requirement level (a few 'Recommended' fields have a minimum of 1 in the formal model).")),
     ("kv", ("Health Data Access Body", "The HDAB columns ask which national Health Data Access Body the dataset is registered with. If you do not know it, ask your HDAB or national contact point.")),
     ("kv", ("Not included yet", "Distribution links (dcat:distribution, adms:sample, analytics) refer to the Distribution class and are therefore left for the next step. Dataset-level identifiers still need at least one distribution in the final catalogue record.")),
-    *([("kv", ("Clinnova fields", "This version differs from the standard EHDS template in two pairs of columns: 'Number of Unique Individuals' and 'Number of Records' are now '(Actual)', and a '(Forecast)' column sits next to each. The (Actual) columns are the EHDS fields (healthdcatap:numberOfUniqueIndividuals / numberOfRecords). The (Forecast) columns are Clinnova project fields that do not exist in the EHDS model, so they are optional and will not be exported to the EHDS catalogue."))]
+    *([("kv", ("Clinnova fields", "This version differs from the standard EHDS template in two pairs of columns and one extra section: 'Number of Unique Individuals' and 'Number of Records' are now '(Actual)', and a '(Forecast)' column sits next to each. The (Actual) columns are the EHDS fields (healthdcatap:numberOfUniqueIndividuals / numberOfRecords). The (Forecast) columns are Clinnova project fields that do not exist in the EHDS model, so they are optional and will not be exported to the EHDS catalogue. In addition, section 7 'Computational environment' collects seven recommended Clinnova fields about the site (GPUs, software restrictions and software in use, bandwidth, network stability and latency). They are not part of the EHDS model either."))]
       if VARIANT == "clinnova" else []),
     ("gap", ""),
     ("h", "Provenance of this template"),
@@ -755,6 +797,8 @@ FIELD_GROUPS = [
     (4, "Retention period", ["healthdcatap:retentionPeriod>dcat:startDate", "healthdcatap:retentionPeriod>dcat:endDate"]),
     (5, "Quality annotation", ["dqv:hasQualityAnnotation>oa:hasBody", "dqv:hasQualityAnnotation>oa:hasTarget", "dqv:hasQualityAnnotation>oa:motivatedBy"]),
     (5, "Related resources and links", ["dcat:landingPage", "foaf:page", "dct:relation", "dct:source", "dct:isReferencedBy"]),
+    (6, "Computational environment", ["clinnova:gpuAvailable", "clinnova:gpuTypeAndNumber", "clinnova:externalSoftwareRestricted",
+        "clinnova:softwareInUse", "clinnova:bandwidth", "clinnova:networkStability", "clinnova:networkLatencyMs"]),
 ]
 _by_key = {c["key"]: c for c in cols}
 _seen = set()
@@ -776,6 +820,7 @@ assert _seen == set(_by_key), f"fields without a group: {sorted(set(_by_key) - _
 
 model = {
     "variant": VARIANT,
+    "auto_identifier": {"key": "dct:identifier", "prefix": "CLN", "letters": 3, "digits": 5} if VARIANT == "clinnova" else None,
     "title": rows[0][1],
     "subtitle": rows[1][1],
     "retrieved": shape["retrieved"],

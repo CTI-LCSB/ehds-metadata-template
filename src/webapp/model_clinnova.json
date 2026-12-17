@@ -1,5 +1,11 @@
 {
  "variant": "clinnova",
+ "auto_identifier": {
+  "key": "dct:identifier",
+  "prefix": "CLN",
+  "letters": 3,
+  "digits": 5
+ },
  "title": "EHDS dataset metadata – template for data holders (Clinnova)",
  "subtitle": "Class: Dataset · Model: HealthDCAT-AP (extension of DCAT-AP v3) · Source: EHDS Metadata Model Explorer, retrieved 2026-12-11  ·  Project variant: Clinnova",
  "retrieved": "2026-12-11",
@@ -12,7 +18,8 @@
   "Content & coverage",
   "Organisations & contacts",
   "Legal basis, access & governance",
-  "Quality & related resources"
+  "Quality & related resources",
+  "Computational environment"
  ],
  "groups": [
   {
@@ -242,6 +249,20 @@
     "dct:source",
     "dct:isReferencedBy"
    ]
+  },
+  {
+   "section": 6,
+   "title": "Computational environment",
+   "note": "",
+   "keys": [
+    "clinnova:gpuAvailable",
+    "clinnova:gpuTypeAndNumber",
+    "clinnova:externalSoftwareRestricted",
+    "clinnova:softwareInUse",
+    "clinnova:bandwidth",
+    "clinnova:networkStability",
+    "clinnova:networkLatencyMs"
+   ]
   }
  ],
  "instructions": [
@@ -353,7 +374,7 @@
    [
     "Recommended",
     "2E75B6",
-    "36 columns. Strongly encouraged; improves findability and quality scoring."
+    "43 columns. Strongly encouraged; improves findability and quality scoring."
    ]
   ],
   [
@@ -404,7 +425,7 @@
    "kv",
    [
     "Clinnova fields",
-    "This version differs from the standard EHDS template in two pairs of columns: 'Number of Unique Individuals' and 'Number of Records' are now '(Actual)', and a '(Forecast)' column sits next to each. The (Actual) columns are the EHDS fields (healthdcatap:numberOfUniqueIndividuals / numberOfRecords). The (Forecast) columns are Clinnova project fields that do not exist in the EHDS model, so they are optional and will not be exported to the EHDS catalogue."
+    "This version differs from the standard EHDS template in two pairs of columns and one extra section: 'Number of Unique Individuals' and 'Number of Records' are now '(Actual)', and a '(Forecast)' column sits next to each. The (Actual) columns are the EHDS fields (healthdcatap:numberOfUniqueIndividuals / numberOfRecords). The (Forecast) columns are Clinnova project fields that do not exist in the EHDS model, so they are optional and will not be exported to the EHDS catalogue. In addition, section 7 'Computational environment' collects seven recommended Clinnova fields about the site (GPUs, software restrictions and software in use, bandwidth, network stability and latency). They are not part of the EHDS model either."
    ]
   ],
   [
@@ -532,7 +553,7 @@
    ],
    "how": "One value; globally unique, ideally a persistent URI",
    "suggestions": null,
-   "example": "https://example.org/datasets/diabetes-registry-2024"
+   "example": "CLN-GDT-25156"
   },
   {
    "key": "adms:identifier",
@@ -2354,6 +2375,174 @@
    "how": "Free text (sentences); several values separated by ';'",
    "suggestions": null,
    "example": ""
+  },
+  {
+   "key": "clinnova:gpuAvailable",
+   "label": "GPUs available for on-site training",
+   "section": 6,
+   "level": "recommended",
+   "cond": false,
+   "anyof": false,
+   "kind": "bool",
+   "ui": "bool",
+   "vocab": null,
+   "min": 0,
+   "max": 1,
+   "tooltip": "Are GPUs available for on-site training (yes/no)?",
+   "usage": "Answer Yes or No. If Yes, describe the GPUs in 'GPU type and number'. Clinnova project field; not part of the EHDS model.",
+   "source": "Clinnova extension (not in the EHDS model)",
+   "req3": [
+    "recommended",
+    "recommended",
+    "recommended"
+   ],
+   "how": "Yes / No",
+   "suggestions": null,
+   "example": "Yes"
+  },
+  {
+   "key": "clinnova:gpuTypeAndNumber",
+   "label": "GPU type and number",
+   "section": 6,
+   "level": "recommended",
+   "cond": false,
+   "anyof": false,
+   "kind": "text",
+   "ui": "text",
+   "vocab": null,
+   "min": 0,
+   "max": 1,
+   "tooltip": "Type and number of the GPUs available for on-site training.",
+   "usage": "Free text, e.g. '4 x NVIDIA A100 (40 GB)'. Leave empty if there are no GPUs. Clinnova project field; not part of the EHDS model.",
+   "source": "Clinnova extension (not in the EHDS model)",
+   "req3": [
+    "recommended",
+    "recommended",
+    "recommended"
+   ],
+   "how": "Free text",
+   "suggestions": null,
+   "example": "4 x NVIDIA A100 (40 GB)"
+  },
+  {
+   "key": "clinnova:externalSoftwareRestricted",
+   "label": "Restrictions on installing or using external software",
+   "section": 6,
+   "level": "recommended",
+   "cond": false,
+   "anyof": false,
+   "kind": "bool",
+   "ui": "bool",
+   "vocab": null,
+   "min": 0,
+   "max": 1,
+   "tooltip": "Are there any restrictions to install or use external software (yes/no)?",
+   "usage": "Answer Yes or No. Clinnova project field; not part of the EHDS model.",
+   "source": "Clinnova extension (not in the EHDS model)",
+   "req3": [
+    "recommended",
+    "recommended",
+    "recommended"
+   ],
+   "how": "Yes / No",
+   "suggestions": null,
+   "example": "Yes"
+  },
+  {
+   "key": "clinnova:softwareInUse",
+   "label": "Software already in use",
+   "section": 6,
+   "level": "recommended",
+   "cond": false,
+   "anyof": false,
+   "kind": "long",
+   "ui": "textarea",
+   "vocab": null,
+   "min": 0,
+   "max": 1,
+   "tooltip": "Software already in use that could be helpful to design federated learning (FL) solutions, including for the data processing part.",
+   "usage": "Free text; list the software and, if useful, versions. Clinnova project field; not part of the EHDS model.",
+   "source": "Clinnova extension (not in the EHDS model)",
+   "req3": [
+    "recommended",
+    "recommended",
+    "recommended"
+   ],
+   "how": "Free text (sentences)",
+   "suggestions": null,
+   "example": "Python 3.11, PyTorch, Docker; R for data preparation."
+  },
+  {
+   "key": "clinnova:bandwidth",
+   "label": "Bandwidth availability",
+   "section": 6,
+   "level": "recommended",
+   "cond": false,
+   "anyof": false,
+   "kind": "text",
+   "ui": "text",
+   "vocab": null,
+   "min": 0,
+   "max": 1,
+   "tooltip": "Available bandwidth for upload and download.",
+   "usage": "Free text, e.g. 'Download 1 Gbit/s, upload 200 Mbit/s'. Clinnova project field; not part of the EHDS model.",
+   "source": "Clinnova extension (not in the EHDS model)",
+   "req3": [
+    "recommended",
+    "recommended",
+    "recommended"
+   ],
+   "how": "Free text",
+   "suggestions": null,
+   "example": "Download 1 Gbit/s, upload 200 Mbit/s"
+  },
+  {
+   "key": "clinnova:networkStability",
+   "label": "Network stability (risk of disconnections)",
+   "section": 6,
+   "level": "recommended",
+   "cond": false,
+   "anyof": false,
+   "kind": "vocab1",
+   "ui": "select",
+   "vocab": "clinnova-network-risk",
+   "min": 0,
+   "max": 1,
+   "tooltip": "Risk of disconnections: High (probability >= 0.8), Medium (0.3 < probability < 0.8) or Low (probability <= 0.3).",
+   "usage": "Pick one value from the list. Clinnova project field; not part of the EHDS model.",
+   "source": "Clinnova extension (not in the EHDS model)",
+   "req3": [
+    "recommended",
+    "recommended",
+    "recommended"
+   ],
+   "how": "Pick ONE value from the drop-down",
+   "suggestions": null,
+   "example": "Low (probability <= 0.3)"
+  },
+  {
+   "key": "clinnova:networkLatencyMs",
+   "label": "Network latency (ms)",
+   "section": 6,
+   "level": "recommended",
+   "cond": false,
+   "anyof": false,
+   "kind": "decimal",
+   "ui": "decimal",
+   "vocab": null,
+   "min": 0,
+   "max": 1,
+   "tooltip": "Delay between the sending of the model or data and its reception, in milliseconds.",
+   "usage": "Number in milliseconds, e.g. 35. Clinnova project field; not part of the EHDS model.",
+   "source": "Clinnova extension (not in the EHDS model)",
+   "req3": [
+    "recommended",
+    "recommended",
+    "recommended"
+   ],
+   "how": "Number ≥ 0",
+   "suggestions": null,
+   "example": "35"
   }
  ],
  "vocabs": {
@@ -5606,6 +5795,23 @@
      "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
     ]
    ]
+  },
+  "clinnova-network-risk": {
+   "title": "Network stability: risk of disconnections (Clinnova)",
+   "entries": [
+    [
+     "Low (probability <= 0.3)",
+     ""
+    ],
+    [
+     "Medium (0.3 < probability < 0.8)",
+     ""
+    ],
+    [
+     "High (probability >= 0.8)",
+     ""
+    ]
+   ]
   }
  },
  "all_vocab_names": {
@@ -5622,7 +5828,8 @@
   "publisher-type": "L_publisher_type",
   "personal-data": "L_personal_data",
   "role-code": "L_role_code",
-  "access-right": "L_access_right"
+  "access-right": "L_access_right",
+  "clinnova-network-risk": "L_clinnova_network_risk"
  },
  "other_class_fields": [
   {

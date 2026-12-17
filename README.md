@@ -38,7 +38,7 @@ Next to the property name of a field, a small **R9** marker shows that the prope
 <!-- site:skip-start -->
 ## Variants
 
-Two variants are provided: the **EHDS – Standard Format** (the original EHDS model, 72 fields) and the **EHDS – Clinnova Format**, which adds "Forecast" fields for the number of individuals and records (74 fields). The Clinnova fields are an extension and not part of the EHDS model. Further project-specific formats can be added and will be listed on the project page.
+Two variants are provided: the **EHDS – Standard Format** (the original EHDS model, 72 fields) and the **EHDS – Clinnova Format**, which adds "Forecast" fields for the number of individuals and records and a section "Computational environment" with seven fields about the site's GPUs, software, bandwidth and network (81 fields). The Clinnova fields are an extension and not part of the EHDS model. In the Clinnova form every new dataset also gets a default identifier of the form `CLN-ABC-12345` (three random letters, five random digits), which can be overwritten. Further project-specific formats can be added and will be listed on the project page.
 <!-- site:skip-end -->
 
 ## Limits
