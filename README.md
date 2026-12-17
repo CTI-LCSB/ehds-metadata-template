@@ -47,7 +47,7 @@ The tool is not an official EHDS or European Commission product, and it does not
 
 ## Cite as
 
-Ghosh S, EHDS Dataset Metadata Form: an offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model, [10.5281/zenodo.25168226](https://doi.org/10.5281/zenodo.25168226)
+Ghosh, S. et al. (2026). EHDS Dataset Metadata Form: an offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25168226](https://doi.org/10.5281/zenodo.25168226)
 
 <!-- site:skip-start -->
 ## Building from source

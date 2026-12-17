@@ -1342,8 +1342,8 @@ if (MODEL.variant !== "clinnova") document.querySelectorAll(".cl-only").forEach(
   hs.title = "Fields come from a snapshot of the EHDS Metadata Model Explorer (acceptance environment) retrieved " + MODEL.retrieved + ". R9 marks the properties that are defined in " + MODEL.release9.release + "; the requirement levels and cardinalities of the Dataset properties follow that release."; }
 document.getElementById("foot").append(
   el("div", { text:"Fields follow the EHDS Metadata Model Explorer (HealthDCAT-AP), Dataset class, retrieved " + MODEL.retrieved + ". All processing happens in your browser." }),
-  el("div", { class:"cite" }, el("b", { text:"Cite as " }), "Ghosh S, EHDS Dataset Metadata Form: an offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model, ",
-    el("a", { href:"https://doi.org/10.5281/zenodo.25168226", target:"_blank", rel:"noopener", text:"10.5281/zenodo.25168226" })),
+  el("div", { class:"cite" }, el("b", { text:"Cite as " }), "Ghosh, S. et al. (2026). EHDS Dataset Metadata Form: an offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model [Computer software]. Zenodo. ",
+    el("a", { href:"https://doi.org/10.5281/zenodo.25168226", target:"_blank", rel:"noopener", text:"https://doi.org/10.5281/zenodo.25168226" })),
   el("div", { class:"ver" }, "Version " + BUILD + " · ", el("a", { href:"https://cti-lcsb.github.io/ehds-metadata-template/", target:"_blank", rel:"noopener", text:"Project page and other formats" }), " · ", el("a", { href:"https://github.com/CTI-LCSB/ehds-metadata-template", target:"_blank", rel:"noopener", text:"Source code" })));
 datasets = load();
 if (!datasets.length) datasets = [freshDataset()];
