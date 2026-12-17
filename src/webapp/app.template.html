@@ -323,7 +323,7 @@ footer .ver a { color:#AFDEF6; }
 </div>
 <main class="container">
     <article class="notice" id="notice-table">
-    <p><b>One row per dataset, one column per field</b> &ndash; scroll sideways for more fields; the headers and the dataset name stay in view. Cells shaded red are <span class="tag mandatory">Mandatory</span> fields that are still empty; <span class="tag recommended">Recommended</span> and <span class="tag optional">Optional</span> improve quality. Click a section or group name in the header to fold its columns into one narrow column (and again to unfold); <b>?</b> in a column header gives help. A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (only its presence was checked).<span class="cl-only"> A <span class="cl">Clinnova</span> tag marks fields that exist only in the Clinnova format.</span> The grey <b>Example</b> row shows a fictitious dataset; it is read-only, is not exported, and can be hidden. <b>Your entries stay on this computer</b> (saved in this browser, never sent anywhere) &ndash; use Export (Excel) or Save (JSON) to keep or share them. Do not enter personal data of patients.</p>
+    <p><b>One row per dataset, one column per field</b> &ndash; scroll sideways for more fields; the headers and the dataset name stay in view. Cells shaded red are <span class="tag mandatory">Mandatory</span> fields that are still empty; <span class="tag recommended">Recommended</span> and <span class="tag optional">Optional</span> improve quality. Click a section or group name in the header to fold its columns into one narrow column (and again to unfold); <b>?</b> in a column header gives help. A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (requirement levels and cardinalities follow Release 9).<span class="cl-only"> A <span class="cl">Clinnova</span> tag marks fields that exist only in the Clinnova format.</span> The grey <b>Example</b> row shows a fictitious dataset; it is read-only, is not exported, and can be hidden. <b>Your entries stay on this computer</b> (saved in this browser, never sent anywhere) &ndash; use Export (Excel) or Save (JSON) to keep or share them. Do not enter personal data of patients.</p>
   </article>
   <article class="notice" id="notice">
     <h2>How this form works</h2>
@@ -332,7 +332,7 @@ footer .ver a { color:#AFDEF6; }
       <li>Fields marked <span class="tag mandatory">Mandatory</span> are needed for a complete record; <span class="tag recommended">Recommended</span> and <span class="tag optional">Optional</span> improve quality. A box shows <i>Complete</i> once all mandatory fields are filled in.</li>
       <li><b>Your entries stay on this computer.</b> They are saved automatically in this browser and are never sent anywhere. Click <b>Export</b> (Excel) or <b>Save</b> (JSON) to keep or share them &ndash; please do this regularly, because clearing the browser data deletes the saved entries.</li>
       <li class="cl-only">A <span class="cl">Clinnova</span> tag next to a property marks a field that exists only in the Clinnova format (project extension, not part of the EHDS model).</li>
-      <li>A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (only its presence was checked, not the requirement level).</li>
+      <li>A small <span class="r9">R9</span> next to a property means that the property is defined in HealthDCAT-AP Release 9 (requirement levels and cardinalities of the Dataset properties follow that release).</li>
       <li>Do not enter personal data of patients &ndash; only descriptive metadata about the dataset.</li>
     </ul>
   </article>
@@ -352,7 +352,7 @@ const R9 = new Set((MODEL.release9 && MODEL.release9.keys) || []);
 function propLine(c, withTitle){
   const shown = c.key.replace(/>/g, " › ");
   const line = el("span", { class:"pl" }, el("span", { class:"prop", text:shown, title:withTitle ? shown : null }));
-  if (R9.has(c.key)) line.append(el("span", { class:"r9", text:"R9", title:"Property defined in " + MODEL.release9.release + " (" + MODEL.release9.status + "). Only the presence of the property was checked, not its requirement level." }));
+  if (R9.has(c.key)) line.append(el("span", { class:"r9", text:"R9", title:"Property defined in " + MODEL.release9.release + " (" + MODEL.release9.status + "). The requirement level and cardinality of the Dataset property follow that release." }));
   if (c.source && c.source.indexOf("Clinnova") === 0) line.append(el("span", { class:"cl", text:"Clinnova", title:"Field that exists only in the Clinnova format (project extension, not part of the EHDS model)" }));
   return line;
 }
@@ -1339,7 +1339,7 @@ document.getElementById("h-title").textContent = "EHDS dataset metadata" + (MODE
 if (MODEL.variant !== "clinnova") document.querySelectorAll(".cl-only").forEach(x => x.remove());
 { const hs = document.getElementById("h-sub");
   hs.textContent = MODEL.release9.release + " · EHDS Dataset class model retrieved " + MODEL.retrieved;
-  hs.title = "Fields come from a snapshot of the EHDS Metadata Model Explorer (acceptance environment) retrieved " + MODEL.retrieved + ". R9 marks the properties that are defined in " + MODEL.release9.release + "; the requirement levels of the snapshot can differ from that release."; }
+  hs.title = "Fields come from a snapshot of the EHDS Metadata Model Explorer (acceptance environment) retrieved " + MODEL.retrieved + ". R9 marks the properties that are defined in " + MODEL.release9.release + "; the requirement levels and cardinalities of the Dataset properties follow that release."; }
 document.getElementById("foot").append(
   el("div", { text:"Fields follow the EHDS Metadata Model Explorer (HealthDCAT-AP), Dataset class, retrieved " + MODEL.retrieved + ". All processing happens in your browser." }),
   el("div", { class:"cite" }, el("b", { text:"Cite as " }), "Ghosh S, EHDS Dataset Metadata Form: an offline browser tool for describing datasets with the HealthDCAT-AP (EHDS) metadata model, ",

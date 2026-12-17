@@ -3,7 +3,7 @@
  "url": "https://data.health.europa.eu/healthdcat-ap/releases/release-9/",
  "status": "European Commission Draft Specification published at 2026-05",
  "checked": "2026-12-16",
- "method": "A column is marked when every property of its key (e.g. dct:publisher and foaf:name for dct:publisher>foaf:name) is listed as '(prefix:name)' on the Release 9 specification page or as sh:path in the Release 9 SHACL shapes (public, restricted, non-public, recommended). The presence of a property is checked; requirement levels and cardinalities are not compared.",
+ "method": "A column is marked when every property of its key (e.g. dct:publisher and foaf:name for dct:publisher>foaf:name) is listed as '(prefix:name)' on the Release 9 specification page or as sh:path in the Release 9 SHACL shapes (public, restricted, non-public, recommended). The marker shows only that the property exists in Release 9. Requirement levels and cardinalities of the Dataset properties are aligned with Release 9 separately (see requirement_levels).",
  "keys": [
   "dct:title",
   "dct:alternative",
@@ -61,5 +61,33 @@
   "dct:isReferencedBy",
   "dcat:landingPage",
   "foaf:page"
- ]
+ ],
+ "requirement_levels": {
+  "checked": "2026-12-17",
+  "source": "https://data.health.europa.eu/healthdcat-ap/releases/release-9/context/healthdcat-cardinality-rules.json (the file the Release 9 page itself loads; Dataset properties per access level)",
+  "compared_properties": 55,
+  "identical_at_all_three_levels": 53,
+  "different": {
+   "dct:conformsTo": {
+    "restricted": "form optional, Release 9 recommended",
+    "non-public": "form recommended, Release 9 optional"
+   },
+   "healthdcatap:hasVariables": {
+    "public": "form optional, Release 9 recommended",
+    "restricted": "form optional, Release 9 recommended",
+    "non-public": "form optional, Release 9 recommended"
+   }
+  },
+  "release9_properties_not_in_form": [
+   "in series",
+   "qualified relation"
+  ],
+  "note": "Nested sub-properties (e.g. publisher name) are not covered by that file. Minimum/maximum cardinalities differ for 8 properties (e.g. purpose, spatial, minimum typical age, custodian: form 1..n, Release 9 0..*; keyword and contact point at non-public: Release 9 1..*).",
+  "status": "Aligned on 2026-12-17: build_dataset_template.py applies source/healthdcat-ap-release9-rules.json (requirement per access level; minimum and maximum count of the non-public level) to every Dataset property that Release 9 defines.",
+  "changes_made": [
+   "dct:conformsTo: restricted optional->recommended, non-public recommended->optional",
+   "healthdcatap:hasVariables: public/restricted/non-public optional->recommended",
+   "cardinality minimum: dpv:hasPurpose 1->0, dct:spatial 1->0, healthdcatap:minTypicalAge 1->0, dcat:keyword 0->1, dcat:contactPoint 0->1, geodcatap:custodian 1->0"
+  ]
+ }
 }

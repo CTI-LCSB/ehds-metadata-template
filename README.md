@@ -27,7 +27,7 @@ The form covers the Dataset class of HealthDCAT-AP (reference: Release 9), based
 
 ## HealthDCAT-AP Release 9 marker
 
-Next to the property name of a field, a small **R9** marker shows that the property is defined in [HealthDCAT-AP Release 9](https://data.health.europa.eu/healthdcat-ap/releases/release-9/) (draft specification, 2026-05). Only the presence of the property is checked, not its requirement level, which can differ (Release 9 is stricter for several fields). The model itself is a snapshot of the EHDS Metadata Model Explorer (acceptance environment) and was not changed. Fields without a marker are not confirmed in Release 9, including the Clinnova extension fields. The list and the method are in `src/webapp/release9.json`.
+Next to the property name of a field, a small **R9** marker shows that the property is defined in [HealthDCAT-AP Release 9](https://data.health.europa.eu/healthdcat-ap/releases/release-9/) (draft specification, 2026-05). The marker itself only shows that the property exists in Release 9. The requirement levels (Mandatory, Recommended, Optional, per access level) and the cardinalities of the Dataset properties follow the Release 9 rules file (`src/source/healthdcat-ap-release9-rules.json`), where the explorer snapshot differed. Sub-properties of a group (for example the publisher name) are not covered by that file. The fields, labels and vocabularies are a snapshot of the EHDS Metadata Model Explorer (acceptance environment) and were not changed. Fields without a marker are not confirmed in Release 9, including the Clinnova extension fields. The list and the method are in `src/webapp/release9.json`.
 
 ## Saving, opening and exporting
 
